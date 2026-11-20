@@ -1,12 +1,10 @@
 # 机会雷达（2026-11-20）
 
-## 竞赛赛事（10）
+## 竞赛赛事（9）
 - 🆕2026 年AI 赋能千行百业超级联赛“人工智能+ 气象” 创新应用 ...（时间待核实·97｜⚠入口待找）
   报道 https://difang.gmw.cn/gx/2026-06/24/content_38846710.htm
 - 🆕@全省科普达人:2026气象讲解大赛开锣,等你上台“讲天气”（时间待核实·65｜⚠入口待找）
   报道 https://mp.weixin.qq.com/s?__biz=MjM5ODIzMjQwMg==&mid=2650630889&idx=1&sn=d86671e18e2ae61f465fb9277d95f2ea&chksm=bf46154d6a30ff6483a10dbe190d203aeeb44dc3256bc8e6e7ddb27aa99efa96e2611ca02441&scene=27
-- 🆕首届厦门气象景观摄影大赛优秀作品展播(第二期)（时间待核实·53｜⚠入口待找）
-  报道 https://ai.so.com/search/so8b299cdb944ec4bb15ce19b3545d7fca?search=%E9%A6%96%E5%B1%8A%E5%8E%A6%E9%97%A8%E6%B0%94%E8%B1%A1%E6%99%AF%E8%A7%82%E6%91%84%E5%BD%B1%E5%A4%A7%E8%B5%9B%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%B1%95%E6%92%AD%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%89&src=so_result_natural_news&srcg=so_result_natural_news
 - 🆕海内外顶尖机构联合举办 NeurIPS 2026 竞赛，全球招募 AI for Physical Systems 顶尖团队!（时间待核实·15｜⚠入口待找）
   报道 https://mp.weixin.qq.com/s?src=11&timestamp=1784772311&ver=6859&signature=Ay11Jq%2A-m8HfTDG6XiZJIUkR8pcXzbJKn1fd8HEixt1TWGcwDnDsJedQyplYjWKLXqiTaa2ldoLzTeFB6o-HvPjra6UkKe%2A-jS25zg3l0Q4VmA-emony1rtYT5Mdsffe&new=1
 - “蒙知·浪潮杯”气象智能体开发挑战赛启动-内蒙古自治区气象局（报名中·78｜入口 https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shouye/tongzhigg/2114525360023527426.html）
@@ -15,16 +13,18 @@
   报道 https://www.fwwb.org.cn/news/show/599
 - 2026深圳“气象小主播”大赛启动啦！！快关注@SZMG谈天说地 公众号推文了解大赛详情！（来源：SZMG谈天说地）#气象小主播 #深圳天气 #青春深圳（时间待核实·56｜⚠入口待找）
   报道 https://www.douyin.com/video/7662564938002599187
+- 首届厦门气象景观摄影大赛优秀作品展播(第二期)（时间待核实·53｜⚠入口待找）
+  报道 https://ai.so.com/search/so8b299cdb944ec4bb15ce19b3545d7fca?search=%E9%A6%96%E5%B1%8A%E5%8E%A6%E9%97%A8%E6%B0%94%E8%B1%A1%E6%99%AF%E8%A7%82%E6%91%84%E5%BD%B1%E5%A4%A7%E8%B5%9B%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%B1%95%E6%92%AD%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%89&src=so_result_natural_news&srcg=so_result_natural_news
 - 广州市气象局 广州市总工会关于印发2026年“羊城工匠杯”广州市气象行业职业技能竞赛(综合气象探测)实施方案的通知（时间待核实·50｜入口 http://gd.cma.gov.cn/gzsqxj/zwgk_2386/gggs_2395/202608/t20260814_7986754.html）
   报道 http://gd.cma.gov.cn/gzsqxj/zwgk_2386/gggs_2395/202608/t20260814_7986754.html
 - 关于组织学生报名“2026亚洲青年学生气候变化与健康创新大赛”（ACTION 2026）的通知-信息公告栏（时间待核实·35｜入口 https://bulletin.nuist.edu.cn/info/1016/56216.htm）
   报道 https://bulletin.nuist.edu.cn/info/1016/56216.htm
-- 第十五届全国气象行业职业 技能竞赛(选拔赛)（时间待核实·35｜入口 https://rsj.ganzhou.gov.cn/c101389/202609/6bc8f21006a94703a6734b97ea9ed72b.shtml）
-  报道 http://kejian2.cmatc.cma.cn/2020/jingsai/needKnow.html
 
-## 申报征集（12）
+## 申报征集（13）
 - 🆕重庆市气象局关于公开征集重庆市气象专业标准化技术委员会委员的通知（报名中·57｜入口 https://cq.cma.gov.cn/sqxj/ggtz/202610/t20261008_8080402.html）
   报道 https://cq.cma.gov.cn/sqxj/ggtz/202610/t20261008_8080402.html
+- 🆕第十四届全国气象科普优秀作品征集活动启动,气象科普IP形象同步升级（时间待核实·49｜⚠入口待找）
+  报道 https://ai.so.com/search/so30a7a98e5929898a09e22f66c8a50c78?search=%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%85%A8%E5%9B%BD%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AEIP%E5%BD%A2%E8%B1%A1%E5%90%8C%E6%AD%A5%E5%8D%87%E7%BA%A7&src=so_result_natural_news&srcg=so_result_natural_news
 - 🆕四川省科学技术厅 四川省气象局 关于发布2027年四川省气象科技联合专项项目申报指南的通知-四川省气象局（报名中·41｜入口 http://sc.cma.gov.cn/xxgk/tzgg/202611/t20261117_8145669.html）
   报道 http://sc.cma.gov.cn/xxgk/tzgg/202611/t20261117_8145669.html
 - 关于征集2027年度西安市气象科技领域研究课题建议的通知 - 科研项目申报 - 泛研网（时间待核实·70｜⚠入口待找）

@@ -1,6 +1,23 @@
 {
-  "generated": "2026-11-20T17:33:52.263655",
+  "generated": "2026-11-26T12:48:16.216213",
   "active": [
+    {
+      "event_key": "competition:远景天机",
+      "title": "全球首个物理AI气象大模型登顶国际赛事！“远景天机”再夺全球第一",
+      "report_url": "https://www.ebrun.com/20261028/716692.shtml",
+      "official_url": null,
+      "category": "competition",
+      "category_label": "竞赛赛事",
+      "status": "ongoing",
+      "status_label": "报名中",
+      "platform": "web",
+      "score": 98.0,
+      "deadline": null,
+      "published_at": "2026-10-28",
+      "is_new": true,
+      "report_count": 1,
+      "audience": "general"
+    },
     {
       "event_key": "grant:人工智能+气象",
       "title": "2026 年AI 赋能千行百业超级联赛“人工智能+ 气象” 创新应用 ...",
@@ -121,14 +138,31 @@
       "audience": "business"
     },
     {
+      "event_key": "competition:a超",
+      "title": "国家气象信息中心参加广西“A超”联赛技术交流活动 - 搜狐",
+      "report_url": "https://www.sohu.com/a/1106268155_121107000",
+      "official_url": null,
+      "category": "competition",
+      "category_label": "竞赛赛事",
+      "status": "ongoing",
+      "status_label": "报名中",
+      "platform": "web",
+      "score": 65.0,
+      "deadline": null,
+      "published_at": "2026-11-25",
+      "is_new": true,
+      "report_count": 1,
+      "audience": "general"
+    },
+    {
       "event_key": "grant:重庆市气象局关于公开征集重庆市气象专业标准化技术委员会委员的通知",
       "title": "重庆市气象局关于公开征集重庆市气象专业标准化技术委员会委员的通知",
       "report_url": "https://cq.cma.gov.cn/sqxj/ggtz/202610/t20261008_8080402.html",
       "official_url": "https://cq.cma.gov.cn/sqxj/ggtz/202610/t20261008_8080402.html",
       "category": "grant",
       "category_label": "申报征集",
-      "status": "ongoing",
-      "status_label": "报名中",
+      "status": "unknown",
+      "status_label": "时间待核实",
       "platform": "web",
       "score": 57.0,
       "deadline": null,
@@ -223,18 +257,18 @@
       "audience": "business"
     },
     {
-      "event_key": "grant:四川省科学技术厅四川省气象局关于发布2027年四川省气象科技联合专项项目申报指南",
-      "title": "四川省科学技术厅 四川省气象局 关于发布2027年四川省气象科技联合专项项目申报指南的通知-四川省气象局",
-      "report_url": "http://sc.cma.gov.cn/xxgk/tzgg/202611/t20261117_8145669.html",
-      "official_url": "http://sc.cma.gov.cn/xxgk/tzgg/202611/t20261117_8145669.html",
+      "event_key": "grant:关于申报2027年四川省气象科技联合专项项目的通知宜宾学院科研处",
+      "title": "关于申报2027年四川省气象科技联合专项项目的通知-宜宾学院·科研处",
+      "report_url": "https://kjc.yibinu.edu.cn/info/1044/10444.htm",
+      "official_url": "https://kjc.yibinu.edu.cn/info/1044/10444.htm",
       "category": "grant",
       "category_label": "申报征集",
-      "status": "ongoing",
-      "status_label": "报名中",
+      "status": "unknown",
+      "status_label": "时间待核实",
       "platform": "web",
       "score": 41.0,
       "deadline": null,
-      "published_at": "2026-11-17",
+      "published_at": null,
       "is_new": true,
       "report_count": 1,
       "audience": "research"
@@ -339,6 +373,23 @@
       "published_at": "2026-11-13",
       "is_new": false,
       "report_count": 3,
+      "audience": "general"
+    },
+    {
+      "event_key": "other:结果揭晓!ecmwf人工智能气象竞赛最新赛段收官",
+      "title": "求数据集（AI Earth”人工智能创新挑战赛——AI助力精准气象和海洋预测竞赛）_天池技术圈-阿里云天池",
+      "report_url": "https://tianchi.aliyun.com/forum/issue/1042449",
+      "official_url": null,
+      "category": "competition",
+      "category_label": "竞赛赛事",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 75.0,
+      "deadline": null,
+      "published_at": "2026-08-01",
+      "is_new": false,
+      "report_count": 2,
       "audience": "general"
     },
     {
@@ -493,23 +544,6 @@
       "is_new": false,
       "report_count": 1,
       "audience": "business"
-    },
-    {
-      "event_key": "grant:关于组织申报四川省科技厅四川省气象局2027年四川省气象科技联合专项项目的通知西",
-      "title": "关于组织申报四川省科技厅 四川省气象局2027年四川省气象科技联合专项项目的通知-西南交通科学技术发展研究院",
-      "report_url": "https://sro.swjtu.edu.cn/info/1123/33855.htm",
-      "official_url": "https://sro.swjtu.edu.cn/info/1123/33855.htm",
-      "category": "grant",
-      "category_label": "申报征集",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 62.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 1,
-      "audience": "research"
     },
     {
       "event_key": "tender:山西省公路交通基础设施数字化转型",
@@ -667,7 +701,7 @@
     {
       "event_key": "competition:羊城工匠杯",
       "title": "广州市气象局 广州市总工会关于印发2026年“羊城工匠杯”广州市气象行业职业技能竞赛(综合气象探测)实施方案的通知",
-      "report_url": "http://gd.cma.gov.cn/gzsqxj/zwgk_2386/gggs_2395/202608/t20260814_7986754.html",
+      "report_url": "http://gd.cma.gov.cn/gzsqxj/zwgk_2386/202608/t20260814_7986754.html",
       "official_url": "http://gd.cma.gov.cn/gzsqxj/zwgk_2386/gggs_2395/202608/t20260814_7986754.html",
       "category": "competition",
       "category_label": "竞赛赛事",
@@ -784,5 +818,5 @@
       "audience": "student"
     }
   ],
-  "ended_count": 85
+  "ended_count": 89
 }

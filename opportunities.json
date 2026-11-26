@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-26T12:48:16.216213",
+  "generated": "2026-11-26T19:32:31.134706",
   "active": [
     {
       "event_key": "competition:远景天机",
@@ -16,23 +16,6 @@
       "published_at": "2026-10-28",
       "is_new": true,
       "report_count": 1,
-      "audience": "general"
-    },
-    {
-      "event_key": "grant:人工智能+气象",
-      "title": "2026 年AI 赋能千行百业超级联赛“人工智能+ 气象” 创新应用 ...",
-      "report_url": "https://difang.gmw.cn/gx/2026-06/24/content_38846710.htm",
-      "official_url": null,
-      "category": "competition",
-      "category_label": "竞赛赛事",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 97.0,
-      "deadline": null,
-      "published_at": "2026-06-24",
-      "is_new": true,
-      "report_count": 4,
       "audience": "general"
     },
     {
@@ -187,6 +170,23 @@
       "is_new": true,
       "report_count": 1,
       "audience": "business"
+    },
+    {
+      "event_key": "competition:全国青年气象科技创新大赛",
+      "title": "全国青年气象科技创新大赛- 中国气象学会",
+      "report_url": "https://youth.cms1924.org/cn/reg/info/32444",
+      "official_url": "https://youth.cms1924.org/cn/reg/info/32444",
+      "category": "competition",
+      "category_label": "竞赛赛事",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 50.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": true,
+      "report_count": 1,
+      "audience": "student"
     },
     {
       "event_key": "grant:第十四届全国气象科普优秀作品征集活动启动,气象科普ip形象同步升级",
@@ -818,5 +818,5 @@
       "audience": "student"
     }
   ],
-  "ended_count": 89
+  "ended_count": 88
 }

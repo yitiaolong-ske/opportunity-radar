@@ -1,6 +1,8 @@
 # 机会雷达（2026-11-27）
 
-## 竞赛赛事（11）
+## 竞赛赛事（12）
+- 🆕北航在第十五届“挑战杯”中国大学生创业计划竞赛中再次捧得竞赛“优胜杯”-新闻网（时间待核实·69｜入口 https://news.buaa.edu.cn/info/1002/70216.htm）
+  报道 https://news.buaa.edu.cn/info/1002/70216.htm
 - 🆕@全省科普达人:2026气象讲解大赛开锣,等你上台“讲天气”（时间待核实·65｜⚠入口待找）
   报道 https://mp.weixin.qq.com/s?__biz=MjM5ODIzMjQwMg==&mid=2650630889&idx=1&sn=d86671e18e2ae61f465fb9277d95f2ea&chksm=bf46154d6a30ff6483a10dbe190d203aeeb44dc3256bc8e6e7ddb27aa99efa96e2611ca02441&scene=27
 - 🆕国家气象信息中心参加广西“A超”联赛技术交流活动 - 搜狐（报名中·65｜⚠入口待找）

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T11:35:52.567316",
+  "generated": "2026-11-27T19:54:57.116634",
   "active": [
     {
       "event_key": "tender:洛阳市公共资源交易中心",
@@ -51,6 +51,23 @@
       "is_new": true,
       "report_count": 2,
       "audience": "business"
+    },
+    {
+      "event_key": "competition:挑战杯",
+      "title": "北航在第十五届“挑战杯”中国大学生创业计划竞赛中再次捧得竞赛“优胜杯”-新闻网",
+      "report_url": "https://news.buaa.edu.cn/info/1002/70216.htm",
+      "official_url": "https://news.buaa.edu.cn/info/1002/70216.htm",
+      "category": "competition",
+      "category_label": "竞赛赛事",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 69.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": true,
+      "report_count": 1,
+      "audience": "student"
     },
     {
       "event_key": "competition:讲天气",

@@ -1,4 +1,4 @@
-# 机会雷达（2026-11-27）
+# 机会雷达（2026-11-28）
 
 ## 竞赛赛事（12）
 - 🆕北航在第十五届“挑战杯”中国大学生创业计划竞赛中再次捧得竞赛“优胜杯”-新闻网（时间待核实·69｜入口 https://news.buaa.edu.cn/info/1002/70216.htm）
@@ -13,7 +13,7 @@
   报道 https://mp.weixin.qq.com/s?src=11&timestamp=1784772311&ver=6859&signature=Ay11Jq%2A-m8HfTDG6XiZJIUkR8pcXzbJKn1fd8HEixt1TWGcwDnDsJedQyplYjWKLXqiTaa2ldoLzTeFB6o-HvPjra6UkKe%2A-jS25zg3l0Q4VmA-emony1rtYT5Mdsffe&new=1
 - “蒙知·浪潮杯”气象智能体开发挑战赛启动-内蒙古自治区气象局（报名中·78｜入口 https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shouye/tongzhigg/2114525360023527426.html）
   报道 http://nm.cma.gov.cn/xwzx/gzdt/202611/t20261113_8141128.html
-- 求数据集（AI Earth”人工智能创新挑战赛——AI助力精准气象和海洋预测竞赛）_天池技术圈-阿里云天池（时间待核实·75｜⚠入口待找）
+- 求数据集（AI Earth&rdquo;人工智能创新挑战赛&mdash;&mdash;AI助力精准气象和海洋预测竞赛）_天池技术圈-阿里云天池（时间待核实·75｜⚠入口待找）
   报道 https://tianchi.aliyun.com/forum/issue/1042449
 - 大学生服务外包创新创业大赛--第十七届服创大赛A类赛题企业数据及资料（2026年4月8日更新）（时间待核实·70｜入口 https://aistudio.baidu.com/competition/detail/1125）
   报道 https://www.fwwb.org.cn/news/show/599
@@ -95,6 +95,8 @@
 ## 投融资（7）
 - 🆕商业气象综合解决方案提供商「九方科技」完成5000万元A轮融资_投...（融资情报·47｜⚠入口待找）
   报道 https://news.pedaily.cn/202107/474410.shtml
+- 江苏常州85后，做气象AI：融资数千万 - 搜狐时间线（融资情报·89｜⚠入口待找）
+  报道 https://timeline.sohu.com/news/ih3sCsuYOv
 - 商业气象服务提供商象辑科技完成C+轮融资 _创业_亚设网（融资情报·80｜⚠入口待找）
   报道 https://www.ashea.com.cn/chuangye/2021/0618/316931.html
 - 云遥宇航完成超5亿元B+轮融资 创商业气象卫星领域融资纪录_腾讯新闻（融资情报·70｜⚠入口待找）
@@ -103,7 +105,5 @@
   报道 https://finance.sina.com.cn/tech/roll/2026-04-02/doc-inhtcnfs0891484.shtml
 - 蓝图创投投资,商业气象服务提供商象辑科技完成D轮融资（融资情报·62｜⚠入口待找）
   报道 https://www.360kuai.com/pc/95d4194394eef733c?cota=3&kuai_so=1&sign=360_57c3bbd1&refer_scene=so_1
-- AI 气象公司 WindBorne Systems 完成 3700 万美元 B 轮融资（融资情报·57｜⚠入口待找）
-  报道 https://www.techflowpost.com/newsletter/130823
 - 商业气象服务商“象辑科技”完成1.16亿元B轮融资（融资情报·50｜⚠入口待找）
   报道 https://www.iyiou.com/p/64303

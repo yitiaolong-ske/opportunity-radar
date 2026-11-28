@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T19:54:57.116634",
+  "generated": "2026-11-28T08:55:06.538166",
   "active": [
     {
       "event_key": "tender:洛阳市公共资源交易中心",
@@ -291,6 +291,23 @@
       "audience": "research"
     },
     {
+      "event_key": "tender:江苏常州85后，做气象ai：融资数千万搜狐网",
+      "title": "江苏常州85后，做气象AI：融资数千万 - 搜狐时间线",
+      "report_url": "https://timeline.sohu.com/news/ih3sCsuYOv",
+      "official_url": null,
+      "category": "investment",
+      "category_label": "投融资",
+      "status": "investment",
+      "status_label": "融资情报",
+      "platform": "web",
+      "score": 89.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 2,
+      "audience": "business"
+    },
+    {
       "event_key": "grant:关于公布2025年合肥市新场景解决方案遴选认定结果的通知斯百德项目申报",
       "title": "关于公布2025年合肥市新场景解决方案遴选认定结果的通知 - 斯百德项目申报",
       "report_url": "https://www.ichuanghui.org/10002.html",
@@ -360,7 +377,7 @@
     },
     {
       "event_key": "other:结果揭晓!ecmwf人工智能气象竞赛最新赛段收官",
-      "title": "求数据集（AI Earth”人工智能创新挑战赛——AI助力精准气象和海洋预测竞赛）_天池技术圈-阿里云天池",
+      "title": "求数据集（AI Earth&rdquo;人工智能创新挑战赛&mdash;&mdash;AI助力精准气象和海洋预测竞赛）_天池技术圈-阿里云天池",
       "report_url": "https://tianchi.aliyun.com/forum/issue/1042449",
       "official_url": null,
       "category": "competition",
@@ -595,23 +612,6 @@
       "is_new": false,
       "report_count": 1,
       "audience": "general"
-    },
-    {
-      "event_key": "tender:江苏常州85后，做气象ai：融资数千万搜狐网",
-      "title": "AI 气象公司 WindBorne Systems 完成 3700 万美元 B 轮融资",
-      "report_url": "https://www.techflowpost.com/newsletter/130823",
-      "official_url": null,
-      "category": "investment",
-      "category_label": "投融资",
-      "status": "investment",
-      "status_label": "融资情报",
-      "platform": "web",
-      "score": 57.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 2,
-      "audience": "business"
     },
     {
       "event_key": "other:气象小主播",

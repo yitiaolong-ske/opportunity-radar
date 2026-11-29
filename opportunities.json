@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T19:32:08.749567",
+  "generated": "2026-11-29T08:56:39.577198",
   "active": [
     {
       "event_key": "grant:2026年科普进校园活动启动,小小天气预报员申报工作同步开展",
@@ -17,6 +17,23 @@
       "is_new": true,
       "report_count": 1,
       "audience": "student"
+    },
+    {
+      "event_key": "tender:新昌县城市气象安全保障项目",
+      "title": "新昌县城市气象安全保障项目招标公告",
+      "report_url": "http://www.zjxc.gov.cn/col/col1229425296/art/2026/art_85d67f808a1a4514b137d2571e959672.html",
+      "official_url": null,
+      "category": "tender",
+      "category_label": "招标采购",
+      "status": "tender_open",
+      "status_label": "招标中",
+      "platform": "web",
+      "score": 78.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": true,
+      "report_count": 1,
+      "audience": "business"
     },
     {
       "event_key": "tender:洛阳市公共资源交易中心",
@@ -50,23 +67,6 @@
       "published_at": null,
       "is_new": true,
       "report_count": 1,
-      "audience": "business"
-    },
-    {
-      "event_key": "tender:及备品备件采购项目",
-      "title": "云南省墨江哈尼族自治县气象局墨江县极端灾害性天气监测预报预警能力提升建设项目--自动气象观测设备及备品备件采购项目公开招标公告",
-      "report_url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202608/t20260812_27120702.htm",
-      "official_url": null,
-      "category": "tender",
-      "category_label": "招标采购",
-      "status": "tender_open",
-      "status_label": "招标中",
-      "platform": "web",
-      "score": 70.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": true,
-      "report_count": 2,
       "audience": "business"
     },
     {
@@ -153,6 +153,23 @@
       "is_new": true,
       "report_count": 1,
       "audience": "general"
+    },
+    {
+      "event_key": "tender:2393万！兰丰环境预中标株洲公用垃圾焚烧烟气净化改造项目",
+      "title": "2393万！兰丰环境预中标株洲公用垃圾焚烧烟气净化改造项目",
+      "report_url": "https://hjjc.hbzhan.com/news/203736.html",
+      "official_url": null,
+      "category": "tender",
+      "category_label": "招标采购",
+      "status": "tender_result",
+      "status_label": "已中标",
+      "platform": "web",
+      "score": 57.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": true,
+      "report_count": 1,
+      "audience": "business"
     },
     {
       "event_key": "tender:完善东北地区空管气象探测设施工程",
@@ -257,23 +274,6 @@
       "audience": "business"
     },
     {
-      "event_key": "grant:关于征集2027年度气象科技领域研究课题建议的通知调查征集西安市科学技术局",
-      "title": "关于征集2027年度气象科技领域研究课题建议的通知_调查征集_西安市科学技术局",
-      "report_url": "https://xakj.xa.gov.cn/zmhd/tczj/2122160611743305730.html",
-      "official_url": "https://sfrz.shaanxi.gov.cn/sysauth-v3/index/register?client_id=000000000&redirect_uri=null&loginflg=0&pass_ok=true",
-      "category": "grant",
-      "category_label": "申报征集",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 37.0,
-      "deadline": null,
-      "published_at": "2026-07-13",
-      "is_new": true,
-      "report_count": 1,
-      "audience": "research"
-    },
-    {
       "event_key": "competition:海内外顶尖机构联合举办neurips2026竞赛，全球招募aiforphysic",
       "title": "海内外顶尖机构联合举办 NeurIPS 2026 竞赛，全球招募 AI for Physical Systems 顶尖团队!",
       "report_url": "https://mp.weixin.qq.com/s?src=11&timestamp=1784772311&ver=6859&signature=Ay11Jq%2A-m8HfTDG6XiZJIUkR8pcXzbJKn1fd8HEixt1TWGcwDnDsJedQyplYjWKLXqiTaa2ldoLzTeFB6o-HvPjra6UkKe%2A-jS25zg3l0Q4VmA-emony1rtYT5Mdsffe&new=1",
@@ -359,6 +359,23 @@
       "audience": "business"
     },
     {
+      "event_key": "tender:山西省公路交通基础设施数字化转型",
+      "title": "气象 能见度 仪器 招标 采购 - 商品批发价格 - 百度爱采购",
+      "report_url": "https://b2b.baidu.com/ss?q=%E6%B0%94%E8%B1%A1%20%E8%83%BD%E8%A7%81%E5%BA%A6%20%E4%BB%AA%E5%99%A8%20%E6%8B%9B%E6%A0%87%20%E9%87%87%E8%B4%AD&from_restype=product&pi=baidu.b2b_straight.title...e3d825d8002aeff4&from=b2b_straight&srcid=5103",
+      "official_url": null,
+      "category": "tender",
+      "category_label": "招标采购",
+      "status": "tender_open",
+      "status_label": "招标中",
+      "platform": "web",
+      "score": 78.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 3,
+      "audience": "business"
+    },
+    {
       "event_key": "tender:保定市气象局气象灾害监测与预警中心",
       "title": "保定市气象局气象灾害监测与预警中心建设项目设备采购（气象灾害智能监测平台）中标结果公告",
       "report_url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202602/t20260228_26202574.htm",
@@ -374,23 +391,6 @@
       "is_new": false,
       "report_count": 2,
       "audience": "business"
-    },
-    {
-      "event_key": "competition:兰州大学选拔赛",
-      "title": "“蒙知·浪潮杯”气象智能体开发挑战赛启动-内蒙古自治区气象局",
-      "report_url": "http://nm.cma.gov.cn/xwzx/gzdt/202611/t20261113_8141128.html",
-      "official_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shouye/tongzhigg/2114525360023527426.html",
-      "category": "competition",
-      "category_label": "竞赛赛事",
-      "status": "ongoing",
-      "status_label": "报名中",
-      "platform": "web",
-      "score": 78.0,
-      "deadline": null,
-      "published_at": "2026-11-13",
-      "is_new": false,
-      "report_count": 3,
-      "audience": "general"
     },
     {
       "event_key": "other:结果揭晓!ecmwf人工智能气象竞赛最新赛段收官",
@@ -529,6 +529,23 @@
       "audience": "business"
     },
     {
+      "event_key": "tender:及备品备件采购项目",
+      "title": "滦州市气象局滦州国家基本气象观测站观测设备采购项目公开招标公告",
+      "report_url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202601/t20260114_26074137.htm",
+      "official_url": null,
+      "category": "tender",
+      "category_label": "招标采购",
+      "status": "tender_result",
+      "status_label": "已中标",
+      "platform": "web",
+      "score": 70.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 2,
+      "audience": "business"
+    },
+    {
       "event_key": "grant:浙江神仙天气照片征集活动启动,鼓励公众分享拍摄作品",
       "title": "浙江 神仙天气 照片征集活动启动,鼓励公众分享拍摄作品",
       "report_url": "https://ai.so.com/search/soa6851d13cce6df390e72fe49c9ec825a?search=%E6%B5%99%E6%B1%9F%22%E7%A5%9E%E4%BB%99%E5%A4%A9%E6%B0%94%22%E7%85%A7%E7%89%87%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E9%BC%93%E5%8A%B1%E5%85%AC%E4%BC%97%E5%88%86%E4%BA%AB%E6%8B%8D%E6%91%84%E4%BD%9C%E5%93%81&src=so_result_natural_news&srcg=so_result_natural_news",
@@ -611,23 +628,6 @@
       "published_at": null,
       "is_new": false,
       "report_count": 2,
-      "audience": "business"
-    },
-    {
-      "event_key": "tender:山西省公路交通基础设施数字化转型",
-      "title": "金华市气象服务中心能见度仪采购项目采购公告_通知公告_ 浙江气象局外网门户",
-      "report_url": "http://zj.cma.gov.cn/dsqx/jhsqxj/zwxx_8931/tzgg_8932/202603/t20260310_7642626.html",
-      "official_url": null,
-      "category": "tender",
-      "category_label": "招标采购",
-      "status": "tender_open",
-      "status_label": "招标中",
-      "platform": "web",
-      "score": 61.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 1,
       "audience": "business"
     },
     {
@@ -750,23 +750,6 @@
       "audience": "business"
     },
     {
-      "event_key": "competition:羊城工匠杯",
-      "title": "广州市气象局 广州市总工会关于印发2026年“羊城工匠杯”广州市气象行业职业技能竞赛(综合气象探测)实施方案的通知",
-      "report_url": "http://gd.cma.gov.cn/gzsqxj/zwgk_2386/202608/t20260814_7986754.html",
-      "official_url": "http://gd.cma.gov.cn/gzsqxj/zwgk_2386/gggs_2395/202608/t20260814_7986754.html",
-      "category": "competition",
-      "category_label": "竞赛赛事",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 50.0,
-      "deadline": null,
-      "published_at": "2026-08-14",
-      "is_new": false,
-      "report_count": 1,
-      "audience": "general"
-    },
-    {
       "event_key": "grant:三明市科学技术局关于做好2026年度气象行业联合资助项目申报工作...",
       "title": "三明市科学技术局关于做好2026年度气象行业联合资助项目申报工作的通知 - 科研项目申报 - 泛研网",
       "report_url": "https://www.funresearch.cn/grant/NTQxNjg3MGItMjFlMS00YTVjLWEzNWYtNGI4MjE5ZWJmMGNh",
@@ -813,23 +796,6 @@
       "score": 41.0,
       "deadline": null,
       "published_at": null,
-      "is_new": false,
-      "report_count": 1,
-      "audience": "research"
-    },
-    {
-      "event_key": "grant:四川省科学技术厅四川省气象局关于发布2027年四川省气象科技联合专项项目申报指南",
-      "title": "四川省科学技术厅 四川省气象局 关于发布2027年四川省气象科技联合专项项目申报指南的通知-四川省气象局",
-      "report_url": "http://sc.cma.gov.cn/xxgk/tzgg/202611/t20261117_8145669.html",
-      "official_url": "http://sc.cma.gov.cn/xxgk/tzgg/202611/t20261117_8145669.html",
-      "category": "grant",
-      "category_label": "申报征集",
-      "status": "ongoing",
-      "status_label": "报名中",
-      "platform": "web",
-      "score": 41.0,
-      "deadline": "2026-12-08",
-      "published_at": "2026-11-17",
       "is_new": false,
       "report_count": 1,
       "audience": "research"
@@ -886,6 +852,23 @@
       "audience": "general"
     },
     {
+      "event_key": "grant:关于征集2027年度气象科技领域研究课题建议的通知调查征集西安市科学技术局",
+      "title": "关于征集2027年度气象科技领域研究课题建议的通知_调查征集_西安市科学技术局",
+      "report_url": "https://xakj.xa.gov.cn/zmhd/tczj/2122160611743305730.html",
+      "official_url": "https://sfrz.shaanxi.gov.cn/sysauth-v3/index/register?client_id=000000000&redirect_uri=null&loginflg=0&pass_ok=true",
+      "category": "grant",
+      "category_label": "申报征集",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 37.0,
+      "deadline": null,
+      "published_at": "2026-07-13",
+      "is_new": false,
+      "report_count": 1,
+      "audience": "research"
+    },
+    {
       "event_key": "competition:2026亚洲青年学生气候变化与健康创新大赛",
       "title": "关于组织学生报名“2026亚洲青年学生气候变化与健康创新大赛”（ACTION 2026）的通知-信息公告栏",
       "report_url": "https://bulletin.nuist.edu.cn/info/1016/56216.htm",
@@ -903,5 +886,5 @@
       "audience": "student"
     }
   ],
-  "ended_count": 87
+  "ended_count": 91
 }

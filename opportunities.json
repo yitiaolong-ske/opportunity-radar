@@ -1,23 +1,6 @@
 {
-  "generated": "2026-11-29T08:56:39.577198",
+  "generated": "2026-11-29T19:28:01.109511",
   "active": [
-    {
-      "event_key": "grant:2026年科普进校园活动启动,小小天气预报员申报工作同步开展",
-      "title": "2026年科普进校园活动启动, 小小天气预报员 申报工作同步开展",
-      "report_url": "https://ai.so.com/search/so32d71878ecf54a26aa62f5ebd1f1c34e?search=2026%E5%B9%B4%E7%A7%91%E6%99%AE%E8%BF%9B%E6%A0%A1%E5%9B%AD%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E2%80%9C%E5%B0%8F%E5%B0%8F%E5%A4%A9%E6%B0%94%E9%A2%84%E6%8A%A5%E5%91%98%E2%80%9D%E7%94%B3%E6%8A%A5%E5%B7%A5%E4%BD%9C%E5%90%8C%E6%AD%A5%E5%BC%80%E5%B1%95&src=so_result_natural_news&srcg=so_result_natural_news",
-      "official_url": null,
-      "category": "grant",
-      "category_label": "申报征集",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 81.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": true,
-      "report_count": 1,
-      "audience": "student"
-    },
     {
       "event_key": "tender:新昌县城市气象安全保障项目",
       "title": "新昌县城市气象安全保障项目招标公告",
@@ -119,23 +102,6 @@
       "is_new": true,
       "report_count": 2,
       "audience": "business"
-    },
-    {
-      "event_key": "grant:四川省科技厅四川省气象局关于申报2027年四川省气象科技联合专项项目的通知科技管",
-      "title": "四川省科技厅四川省气象局关于申报2027年四川省气象科技联合专项项目的通知-科技管理处",
-      "report_url": "https://kjc.sicau.edu.cn/info/1019/4726.htm",
-      "official_url": "https://kjc.sicau.edu.cn/info/1019/4726.htm",
-      "category": "grant",
-      "category_label": "申报征集",
-      "status": "ongoing",
-      "status_label": "报名中",
-      "platform": "web",
-      "score": 61.0,
-      "deadline": "2028-12-31",
-      "published_at": null,
-      "is_new": true,
-      "report_count": 1,
-      "audience": "research"
     },
     {
       "event_key": "grant:重庆市气象局关于公开征集重庆市气象专业标准化技术委员会委员的通知",
@@ -323,6 +289,23 @@
       "is_new": false,
       "report_count": 2,
       "audience": "business"
+    },
+    {
+      "event_key": "grant:2026年科普进校园活动启动,小小天气预报员申报工作同步开展",
+      "title": "2026年科普进校园活动启动, 小小天气预报员 申报工作同步开展",
+      "report_url": "https://ai.so.com/search/so32d71878ecf54a26aa62f5ebd1f1c34e?search=2026%E5%B9%B4%E7%A7%91%E6%99%AE%E8%BF%9B%E6%A0%A1%E5%9B%AD%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E2%80%9C%E5%B0%8F%E5%B0%8F%E5%A4%A9%E6%B0%94%E9%A2%84%E6%8A%A5%E5%91%98%E2%80%9D%E7%94%B3%E6%8A%A5%E5%B7%A5%E4%BD%9C%E5%90%8C%E6%AD%A5%E5%BC%80%E5%B1%95&src=so_result_natural_news&srcg=so_result_natural_news",
+      "official_url": null,
+      "category": "grant",
+      "category_label": "申报征集",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 81.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 1,
+      "audience": "student"
     },
     {
       "event_key": "grant:关于公布2025年合肥市新场景解决方案遴选认定结果的通知斯百德项目申报",
@@ -648,6 +631,23 @@
       "audience": "general"
     },
     {
+      "event_key": "grant:四川省科技厅四川省气象局关于申报2027年四川省气象科技联合专项项目的通知科技管",
+      "title": "四川省科技厅四川省气象局关于申报2027年四川省气象科技联合专项项目的通知-科技管理处",
+      "report_url": "https://kjc.sicau.edu.cn/info/1019/4726.htm",
+      "official_url": "https://kjc.sicau.edu.cn/info/1019/4726.htm",
+      "category": "grant",
+      "category_label": "申报征集",
+      "status": "ongoing",
+      "status_label": "报名中",
+      "platform": "web",
+      "score": 61.0,
+      "deadline": "2028-12-31",
+      "published_at": null,
+      "is_new": false,
+      "report_count": 1,
+      "audience": "research"
+    },
+    {
       "event_key": "other:气象小主播",
       "title": "2026深圳“气象小主播”大赛启动啦！！快关注@SZMG谈天说地 公众号推文了解大赛详情！（来源：SZMG谈天说地）#气象小主播 #深圳天气 #青春深圳",
       "report_url": "https://www.douyin.com/video/7662564938002599187",
@@ -886,5 +886,5 @@
       "audience": "student"
     }
   ],
-  "ended_count": 91
+  "ended_count": 92
 }

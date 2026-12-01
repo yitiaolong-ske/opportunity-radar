@@ -1,23 +1,6 @@
 {
-  "generated": "2026-11-30T19:29:38.594067",
+  "generated": "2026-12-01T12:16:15.183501",
   "active": [
-    {
-      "event_key": "tender:新昌县城市气象安全保障项目",
-      "title": "新昌县城市气象安全保障项目招标公告",
-      "report_url": "http://www.zjxc.gov.cn/col/col1229425296/art/2026/art_85d67f808a1a4514b137d2571e959672.html",
-      "official_url": null,
-      "category": "tender",
-      "category_label": "招标采购",
-      "status": "tender_open",
-      "status_label": "招标中",
-      "platform": "web",
-      "score": 78.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": true,
-      "report_count": 1,
-      "audience": "business"
-    },
     {
       "event_key": "tender:洛阳市公共资源交易中心",
       "title": "洛阳市公共资源交易中心--[暗标][政府采购·货物]新安县气象局新安国家基本气象站基础设施建设项目设备采购项目-公开招标公告",
@@ -68,6 +51,23 @@
       "is_new": true,
       "report_count": 1,
       "audience": "student"
+    },
+    {
+      "event_key": "tender:广西2026年短临工程",
+      "title": "广西2026年短临工程多要素自动气象监测站采购项目（三包）更正公告",
+      "report_url": "https://www.chinaxdsb.com/biaoinfo/191082.html",
+      "official_url": null,
+      "category": "tender",
+      "category_label": "招标采购",
+      "status": "tender_open",
+      "status_label": "招标中",
+      "platform": "web",
+      "score": 69.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": true,
+      "report_count": 1,
+      "audience": "business"
     },
     {
       "event_key": "competition:讲天气",
@@ -257,6 +257,23 @@
       "audience": "business"
     },
     {
+      "event_key": "grant:新疆气象学会、新疆气象标准化技术委员会关于征集团体标准制修订项目的通知",
+      "title": "新疆气象学会、新疆气象标准化技术委员会关于征集团体标准制修订项目的通知",
+      "report_url": "https://mp.weixin.qq.com/mp/wappoc_appmsgcaptcha?poc_token=HJxJDmujEelfhI4eIgTXQe0UoKJZ38IdXJF1DNXw&target_url=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzg4ODYxOTcwMw%3D%3D%26mid%3D2247648196%26idx%3D1%26sn%3D469bde4db10d6815471d5aadda365939%26chksm%3Dce6c0ac6d4107bcfa9f7dbd49ce54dcbe78719a42946edc664b7e35173466a1f0e388db99ca4%26scene%3D27",
+      "official_url": null,
+      "category": "grant",
+      "category_label": "申报征集",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "weixin",
+      "score": 37.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": true,
+      "report_count": 1,
+      "audience": "general"
+    },
+    {
       "event_key": "competition:海内外顶尖机构联合举办neurips2026竞赛，全球招募aiforphysic",
       "title": "海内外顶尖机构联合举办 NeurIPS 2026 竞赛，全球招募 AI for Physical Systems 顶尖团队!",
       "report_url": "https://mp.weixin.qq.com/s?src=11&timestamp=1784772311&ver=6859&signature=Ay11Jq%2A-m8HfTDG6XiZJIUkR8pcXzbJKn1fd8HEixt1TWGcwDnDsJedQyplYjWKLXqiTaa2ldoLzTeFB6o-HvPjra6UkKe%2A-jS25zg3l0Q4VmA-emony1rtYT5Mdsffe&new=1",
@@ -342,6 +359,23 @@
       "audience": "business"
     },
     {
+      "event_key": "tender:山西省公路交通基础设施数字化转型",
+      "title": "气象 能见度 仪器 招标 采购 - 商品批发价格 - 百度爱采购",
+      "report_url": "https://b2b.baidu.com/ss?q=%E6%B0%94%E8%B1%A1%20%E8%83%BD%E8%A7%81%E5%BA%A6%20%E4%BB%AA%E5%99%A8%20%E6%8B%9B%E6%A0%87%20%E9%87%87%E8%B4%AD&from_restype=product&pi=baidu.b2b_straight.title...a298966a0008699a&from=b2b_straight&srcid=5103",
+      "official_url": null,
+      "category": "tender",
+      "category_label": "招标采购",
+      "status": "tender_open",
+      "status_label": "招标中",
+      "platform": "web",
+      "score": 78.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 3,
+      "audience": "business"
+    },
+    {
       "event_key": "tender:保定市气象局气象灾害监测与预警中心",
       "title": "保定市气象局气象灾害监测与预警中心建设项目设备采购（气象灾害智能监测平台）中标结果公告",
       "report_url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202602/t20260228_26202574.htm",
@@ -356,6 +390,23 @@
       "published_at": null,
       "is_new": false,
       "report_count": 2,
+      "audience": "business"
+    },
+    {
+      "event_key": "tender:新昌县城市气象安全保障项目",
+      "title": "新昌县城市气象安全保障项目招标公告",
+      "report_url": "http://www.zjxc.gov.cn/col/col1229425296/art/2026/art_85d67f808a1a4514b137d2571e959672.html",
+      "official_url": null,
+      "category": "tender",
+      "category_label": "招标采购",
+      "status": "tender_open",
+      "status_label": "招标中",
+      "platform": "web",
+      "score": 78.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 1,
       "audience": "business"
     },
     {
@@ -496,13 +547,13 @@
     },
     {
       "event_key": "tender:及备品备件采购项目",
-      "title": "滦州市气象局 滦州国家基本气象观测站观测设备采购项目公开招标公告",
-      "report_url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202602/t20260213_26179316.htm",
+      "title": "滦州市气象局滦州国家基本气象观测站观测设备采购项目公开招标公告",
+      "report_url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202601/t20260114_26074137.htm",
       "official_url": null,
       "category": "tender",
       "category_label": "招标采购",
-      "status": "tender_open",
-      "status_label": "招标中",
+      "status": "tender_result",
+      "status_label": "已中标",
       "platform": "web",
       "score": 70.0,
       "deadline": null,
@@ -594,23 +645,6 @@
       "published_at": null,
       "is_new": false,
       "report_count": 2,
-      "audience": "business"
-    },
-    {
-      "event_key": "tender:山西省公路交通基础设施数字化转型",
-      "title": "金华市气象服务中心能见度仪采购项目采购公告_通知公告_ 浙江气象局外网门户",
-      "report_url": "http://zj.cma.gov.cn/dsqx/jhsqxj/zwxx_8931/tzgg_8932/202603/t20260310_7642626.html",
-      "official_url": null,
-      "category": "tender",
-      "category_label": "招标采购",
-      "status": "tender_open",
-      "status_label": "招标中",
-      "platform": "web",
-      "score": 61.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 3,
       "audience": "business"
     },
     {

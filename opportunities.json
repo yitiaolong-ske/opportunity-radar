@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T12:16:15.183501",
+  "generated": "2026-12-01T19:46:20.055727",
   "active": [
     {
       "event_key": "tender:洛阳市公共资源交易中心",
@@ -682,23 +682,6 @@
       "audience": "research"
     },
     {
-      "event_key": "competition:兰州大学选拔赛",
-      "title": "“蒙知·浪潮杯”气象智能体开发挑战赛启动-内蒙古自治区气象局",
-      "report_url": "http://nm.cma.gov.cn/xwzx/gzdt/202611/t20261113_8141128.html",
-      "official_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shouye/tongzhigg/2114525360023527426.html",
-      "category": "competition",
-      "category_label": "竞赛赛事",
-      "status": "ongoing",
-      "status_label": "报名中",
-      "platform": "web",
-      "score": 58.0,
-      "deadline": null,
-      "published_at": "2026-11-13",
-      "is_new": false,
-      "report_count": 3,
-      "audience": "general"
-    },
-    {
       "event_key": "other:气象小主播",
       "title": "2026深圳“气象小主播”大赛启动啦！！快关注@SZMG谈天说地 公众号推文了解大赛详情！（来源：SZMG谈天说地）#气象小主播 #深圳天气 #青春深圳",
       "report_url": "https://www.douyin.com/video/7662564938002599187",
@@ -881,6 +864,23 @@
       "score": 41.0,
       "deadline": null,
       "published_at": null,
+      "is_new": false,
+      "report_count": 1,
+      "audience": "research"
+    },
+    {
+      "event_key": "grant:四川省科学技术厅四川省气象局关于发布2027年四川省气象科技联合专项项目申报指南",
+      "title": "四川省科学技术厅 四川省气象局 关于发布2027年四川省气象科技联合专项项目申报指南的通知-四川省气象局",
+      "report_url": "http://sc.cma.gov.cn/xxgk/tzgg/202611/t20261117_8145669.html",
+      "official_url": "http://sc.cma.gov.cn/xxgk/tzgg/202611/t20261117_8145669.html",
+      "category": "grant",
+      "category_label": "申报征集",
+      "status": "ongoing",
+      "status_label": "报名中",
+      "platform": "web",
+      "score": 41.0,
+      "deadline": "2026-12-04",
+      "published_at": "2026-11-17",
       "is_new": false,
       "report_count": 1,
       "audience": "research"

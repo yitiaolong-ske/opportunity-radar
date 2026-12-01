@@ -1,6 +1,6 @@
 # 机会雷达（2026-12-01）
 
-## 竞赛赛事（12）
+## 竞赛赛事（11）
 - 🆕北航在第十五届“挑战杯”中国大学生创业计划竞赛中再次捧得竞赛“优胜杯”-新闻网（时间待核实·69｜入口 https://news.buaa.edu.cn/info/1002/70216.htm）
   报道 https://news.buaa.edu.cn/info/1002/70216.htm
 - 🆕@全省科普达人:2026气象讲解大赛开锣,等你上台“讲天气”（时间待核实·65｜⚠入口待找）
@@ -15,8 +15,6 @@
   报道 https://www.fwwb.org.cn/news/show/599
 - 国家气象信息中心参加广西“A超”联赛技术交流活动 11月1 - 抖音（报名中·66｜⚠入口待找）
   报道 https://www.douyin.com/note/7712036298319723682
-- “蒙知·浪潮杯”气象智能体开发挑战赛启动-内蒙古自治区气象局（报名中·58｜入口 https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shouye/tongzhigg/2114525360023527426.html）
-  报道 http://nm.cma.gov.cn/xwzx/gzdt/202611/t20261113_8141128.html
 - 2026深圳“气象小主播”大赛启动啦！！快关注@SZMG谈天说地 公众号推文了解大赛详情！（来源：SZMG谈天说地）#气象小主播 #深圳天气 #青春深圳（时间待核实·56｜⚠入口待找）
   报道 https://www.douyin.com/video/7662564938002599187
 - 首届厦门气象景观摄影大赛优秀作品展播(第二期)（时间待核实·53｜⚠入口待找）
@@ -26,7 +24,7 @@
 - 关于组织学生报名“2026亚洲青年学生气候变化与健康创新大赛”（ACTION 2026）的通知-信息公告栏（时间待核实·35｜入口 https://bulletin.nuist.edu.cn/info/1016/56216.htm）
   报道 https://bulletin.nuist.edu.cn/info/1016/56216.htm
 
-## 申报征集（17）
+## 申报征集（18）
 - 🆕重庆市气象局关于公开征集重庆市气象专业标准化技术委员会委员的通知（时间待核实·57｜入口 https://cq.cma.gov.cn/sqxj/ggtz/202610/t20261008_8080402.html）
   报道 https://cq.cma.gov.cn/sqxj/ggtz/202610/t20261008_8080402.html
 - 🆕第十四届全国气象科普优秀作品征集活动启动,气象科普IP形象同步升级（时间待核实·49｜⚠入口待找）
@@ -53,6 +51,8 @@
   报道 https://hi.cma.gov.cn/tzgg/202611/t20261123_8155329.html
 - 南京市气象局 南京市科学技术局关于组织 开展2026年度南京市气象科技协同 创新项目申报工作的通知（时间待核实·41｜入口 http://js.cma.gov.cn/dsjwz/njs/njszfxxgk/sjfdzdgknr/sjtzgg/202610/t20261022_8103995.html）
   报道 http://js.cma.gov.cn/dsjwz/njs/njszfxxgk/sjfdzdgknr/sjtzgg/202610/t20261022_8103995.html
+- 四川省科学技术厅 四川省气象局 关于发布2027年四川省气象科技联合专项项目申报指南的通知-四川省气象局（报名中·41｜截止2026-12-04｜入口 http://sc.cma.gov.cn/xxgk/tzgg/202611/t20261117_8145669.html）
+  报道 http://sc.cma.gov.cn/xxgk/tzgg/202611/t20261117_8145669.html
 - 关于申报2027年四川省气象科技联合专项项目的通知-宜宾学院·科研处（时间待核实·41｜入口 https://kjc.yibinu.edu.cn/info/1044/10444.htm）
   报道 https://kjc.yibinu.edu.cn/info/1044/10444.htm
 - 中国气象局科技司关于开展气象科普资源征集暨2026年全国气象科普创作观摩活动的通知（时间待核实·37｜入口 https://www.cma.gov.cn/zfxxgk/gknr/wjgk/qtwj/202608/t20260812_7981746.html）

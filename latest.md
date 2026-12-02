@@ -1,4 +1,4 @@
-# 机会雷达（2026-12-01）
+# 机会雷达（2026-12-02）
 
 ## 竞赛赛事（11）
 - 🆕北航在第十五届“挑战杯”中国大学生创业计划竞赛中再次捧得竞赛“优胜杯”-新闻网（时间待核实·69｜入口 https://news.buaa.edu.cn/info/1002/70216.htm）
@@ -24,7 +24,7 @@
 - 关于组织学生报名“2026亚洲青年学生气候变化与健康创新大赛”（ACTION 2026）的通知-信息公告栏（时间待核实·35｜入口 https://bulletin.nuist.edu.cn/info/1016/56216.htm）
   报道 https://bulletin.nuist.edu.cn/info/1016/56216.htm
 
-## 申报征集（18）
+## 申报征集（17）
 - 🆕重庆市气象局关于公开征集重庆市气象专业标准化技术委员会委员的通知（时间待核实·57｜入口 https://cq.cma.gov.cn/sqxj/ggtz/202610/t20261008_8080402.html）
   报道 https://cq.cma.gov.cn/sqxj/ggtz/202610/t20261008_8080402.html
 - 🆕第十四届全国气象科普优秀作品征集活动启动,气象科普IP形象同步升级（时间待核实·49｜⚠入口待找）
@@ -51,8 +51,6 @@
   报道 https://hi.cma.gov.cn/tzgg/202611/t20261123_8155329.html
 - 南京市气象局 南京市科学技术局关于组织 开展2026年度南京市气象科技协同 创新项目申报工作的通知（时间待核实·41｜入口 http://js.cma.gov.cn/dsjwz/njs/njszfxxgk/sjfdzdgknr/sjtzgg/202610/t20261022_8103995.html）
   报道 http://js.cma.gov.cn/dsjwz/njs/njszfxxgk/sjfdzdgknr/sjtzgg/202610/t20261022_8103995.html
-- 四川省科学技术厅 四川省气象局 关于发布2027年四川省气象科技联合专项项目申报指南的通知-四川省气象局（报名中·41｜截止2026-12-04｜入口 http://sc.cma.gov.cn/xxgk/tzgg/202611/t20261117_8145669.html）
-  报道 http://sc.cma.gov.cn/xxgk/tzgg/202611/t20261117_8145669.html
 - 关于申报2027年四川省气象科技联合专项项目的通知-宜宾学院·科研处（时间待核实·41｜入口 https://kjc.yibinu.edu.cn/info/1044/10444.htm）
   报道 https://kjc.yibinu.edu.cn/info/1044/10444.htm
 - 中国气象局科技司关于开展气象科普资源征集暨2026年全国气象科普创作观摩活动的通知（时间待核实·37｜入口 https://www.cma.gov.cn/zfxxgk/gknr/wjgk/qtwj/202608/t20260812_7981746.html）
@@ -62,7 +60,7 @@
 - 关于征集2027年度气象科技领域研究课题建议的通知_调查征集_西安市科学技术局（时间待核实·37｜入口 https://sfrz.shaanxi.gov.cn/sysauth-v3/index/register?client_id=000000000&redirect_uri=null&loginflg=0&pass_ok=true）
   报道 https://xakj.xa.gov.cn/zmhd/tczj/2122160611743305730.html
 
-## 招标采购（21）
+## 招标采购（22）
 - 🆕洛阳市公共资源交易中心--[暗标][政府采购·货物]新安县气象局新安国家基本气象站基础设施建设项目设备采购项目-公开招标公告（招标中·76｜⚠入口待找）
   报道 https://lyggzyjy.ly.gov.cn/jyxx/003002/003002002/20260908/6f3c788c-885f-47a0-ae65-9b7dbbc4de3d.html
 - 🆕河北海事局船舶交通管理系统改扩建工程中标公告（已中标·70｜⚠入口待找）
@@ -77,6 +75,8 @@
   报道 https://www.ccgp.gov.cn/cggg/zygg/zbgg/202512/t20251226_25997773.htm
 - 🆕中国气象局政府采购中心-首页（招标中·50｜⚠入口待找）
   报道 https://www.zbytb.com/c-KWIYk/
+- 🆕浙江省、江苏省2026年短临工程采购项目(高风险领域地面加密气象...（招标中·50｜⚠入口待找）
+  报道 http://www.ccgp.gov.cn/cggg/zygg/zbgg/202611/t20261123_27737905.htm
 - 🆕能见度仪价格受哪些因素影响，采购避坑指南（招标中·46｜⚠入口待找）
   报道 http://www.bokeny.com/Article-1119740.html
 - 🆕防爆气象仪采购必看：2026年2大主流品牌型号对比（招标中·41｜⚠入口待找）
@@ -84,7 +84,7 @@
 - 关于公布2025年合肥市新场景解决方案遴选认定结果的通知 - 斯百德项目申报（招标动态·80｜⚠入口待找）
   报道 https://www.ichuanghui.org/10002.html
 - 气象 能见度 仪器 招标 采购 - 商品批发价格 - 百度爱采购（招标中·78｜⚠入口待找）
-  报道 https://b2b.baidu.com/ss?q=%E6%B0%94%E8%B1%A1%20%E8%83%BD%E8%A7%81%E5%BA%A6%20%E4%BB%AA%E5%99%A8%20%E6%8B%9B%E6%A0%87%20%E9%87%87%E8%B4%AD&from_restype=product&pi=baidu.b2b_straight.title...a298966a0008699a&from=b2b_straight&srcid=5103
+  报道 https://b2b.baidu.com/ss?q=%E6%B0%94%E8%B1%A1%20%E8%83%BD%E8%A7%81%E5%BA%A6%20%E4%BB%AA%E5%99%A8%20%E6%8B%9B%E6%A0%87%20%E9%87%87%E8%B4%AD&from_restype=product&pi=baidu.b2b_straight.title...820669ef0022d71a&from=b2b_straight&srcid=5103
 - 保定市气象局气象灾害监测与预警中心建设项目设备采购（气象灾害智能监测平台）中标结果公告（已中标·78｜⚠入口待找）
   报道 https://www.ccgp.gov.cn/cggg/zygg/zbgg/202602/t20260228_26202574.htm
 - 新昌县城市气象安全保障项目招标公告（招标中·78｜⚠入口待找）
@@ -93,8 +93,8 @@
   报道 http://www.ccgp.gov.cn/cggg/zygg/zbgg/202604/t20260409_26382897.htm
 - 2026年综合气象观测业务地面观测经费备品备件(第二批)购置项目中标公告（已中标·70｜⚠入口待找）
   报道 http://www.ccgp.gov.cn/cggg/zygg/zbgg/202608/t20260817_27146671.htm
-- 气象仪器招标信息-气象仪器招标采购-采招网（招标中·70｜⚠入口待找）
-  报道 https://www.bidcenter.com.cn/zhaobiao/zbkeyw-15230.html
+- 气象仪器招标采购（已中标·70｜⚠入口待找）
+  报道 https://www.qianlima.com/gjxx/400052_2703_4
 - 滦州市气象局滦州国家基本气象观测站观测设备采购项目公开招标公告（已中标·70｜⚠入口待找）
   报道 http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202601/t20260114_26074137.htm
 - 项目名称:丰县乡镇空气质量网格化监测及省 ...（招标中·65｜⚠入口待找）
@@ -106,9 +106,15 @@
 - 北京市气象局(本级)2026年1至12月政府采购意向（采购意向·41｜⚠入口待找）
   报道 http://www.ccgp-beijing.gov.cn/yxgk/sjcgyx/2026/4/2050d7e8bccd45d1ba22ab2e6414bf2a.htm
 
-## 投融资（7）
+## 投融资（9）
+- 🆕气象大数据服务商心知天气获A轮数千万人民币融资 | 界面新闻（融资情报·81｜⚠入口待找）
+  报道 https://m.jiemian.com/article/2085226.html
 - 🆕商业气象综合解决方案提供商「九方科技」完成5000万元A轮融资_投...（融资情报·47｜⚠入口待找）
   报道 https://news.pedaily.cn/202107/474410.shtml
+- 🆕原标题:KuWeather获数千万人民币Pre-A轮融资,商业气象服务又是一片新蓝海?（融资情报·42｜⚠入口待找）
+  报道 http://news.jstv.com/a/20170609/1497002928673.shtml
+- 投融资|商业气象行业领跑者，象辑科技完成C轮融资_商道创投网（融资情报·95｜⚠入口待找）
+  报道 https://www.shangdaovc.cn/h-nd-5319.html
 - 江苏常州85后，做气象AI：融资数千万 - 搜狐时间线（融资情报·89｜⚠入口待找）
   报道 https://timeline.sohu.com/news/ih3sCsuYOv
 - 商业气象服务提供商象辑科技完成C+轮融资 _创业_亚设网（融资情报·80｜⚠入口待找）
@@ -117,7 +123,5 @@
   报道 https://news.qq.com/rain/a/20260403A02SQK00
 - ​卫星企业云遥宇航完成B+轮战略融资，金额超5亿元|卫星|宇航_新浪科技_新浪网（融资情报·70｜⚠入口待找）
   报道 https://finance.sina.com.cn/tech/roll/2026-04-02/doc-inhtcnfs0891484.shtml
-- 蓝图创投投资,商业气象服务提供商象辑科技完成D轮融资（融资情报·62｜⚠入口待找）
-  报道 https://www.360kuai.com/pc/95d4194394eef733c?cota=3&kuai_so=1&sign=360_57c3bbd1&refer_scene=so_1
 - 商业气象服务商“象辑科技”完成1.16亿元B轮融资（融资情报·50｜⚠入口待找）
   报道 https://www.iyiou.com/p/64303

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T19:44:27.420600",
+  "generated": "2026-12-04T14:40:44.243970",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -19,23 +19,6 @@
       "audience": "business"
     },
     {
-      "event_key": "tender:洛阳市公共资源交易中心",
-      "title": "洛阳市公共资源交易中心--[暗标][政府采购·货物]新安县气象局新安国家基本气象站基础设施建设项目设备采购项目-公开招标公告",
-      "report_url": "https://lyggzyjy.ly.gov.cn/jyxx/003002/003002002/20260908/6f3c788c-885f-47a0-ae65-9b7dbbc4de3d.html",
-      "official_url": null,
-      "category": "tender",
-      "category_label": "招标采购",
-      "status": "tender_open",
-      "status_label": "招标中",
-      "platform": "web",
-      "score": 76.0,
-      "deadline": null,
-      "published_at": "2026-09-08",
-      "is_new": true,
-      "report_count": 1,
-      "audience": "business"
-    },
-    {
       "event_key": "tender:河北海事局船舶交通管理系统",
       "title": "河北海事局船舶交通管理系统改扩建工程中标公告",
       "report_url": "https://www.china-tender.com.cn/jghw/101367.jhtml",
@@ -44,6 +27,23 @@
       "category_label": "招标采购",
       "status": "tender_result",
       "status_label": "已中标",
+      "platform": "web",
+      "score": 70.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": true,
+      "report_count": 1,
+      "audience": "business"
+    },
+    {
+      "event_key": "tender:河北省2026年短临工程",
+      "title": "河北省2026年短临工程集成式交通气象监测仪采购项目公开招标公告",
+      "report_url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202609/t20260929_27421652.htm",
+      "official_url": null,
+      "category": "tender",
+      "category_label": "招标采购",
+      "status": "tender_open",
+      "status_label": "招标中",
       "platform": "web",
       "score": 70.0,
       "deadline": null,
@@ -206,23 +206,6 @@
       "audience": "business"
     },
     {
-      "event_key": "tender:江苏省2026年短临工程",
-      "title": "浙江省、江苏省2026年短临工程采购项目(高风险领域地面加密气象...",
-      "report_url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202611/t20261123_27737905.htm",
-      "official_url": null,
-      "category": "tender",
-      "category_label": "招标采购",
-      "status": "tender_open",
-      "status_label": "招标中",
-      "platform": "web",
-      "score": 50.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": true,
-      "report_count": 1,
-      "audience": "business"
-    },
-    {
       "event_key": "grant:第十四届全国气象科普优秀作品征集活动启动,气象科普ip形象同步升级",
       "title": "第十四届全国气象科普优秀作品征集活动启动,气象科普IP形象同步升级",
       "report_url": "https://ai.so.com/search/so30a7a98e5929898a09e22f66c8a50c78?search=%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%85%A8%E5%9B%BD%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AEIP%E5%BD%A2%E8%B1%A1%E5%90%8C%E6%AD%A5%E5%8D%87%E7%BA%A7&src=so_result_natural_news&srcg=so_result_natural_news",
@@ -274,23 +257,6 @@
       "audience": "research"
     },
     {
-      "event_key": "investment:原标题:kuweather获数千万人民币prea轮融资,商业气象服务又是一片新蓝",
-      "title": "原标题:KuWeather获数千万人民币Pre-A轮融资,商业气象服务又是一片新蓝海?",
-      "report_url": "http://news.jstv.com/a/20170609/1497002928673.shtml",
-      "official_url": null,
-      "category": "investment",
-      "category_label": "投融资",
-      "status": "investment",
-      "status_label": "融资情报",
-      "platform": "web",
-      "score": 42.0,
-      "deadline": null,
-      "published_at": "2017-06-09",
-      "is_new": true,
-      "report_count": 1,
-      "audience": "business"
-    },
-    {
       "event_key": "tender:防爆气象仪采购必看：2026年2大主流品牌型号对比",
       "title": "防爆气象仪采购必看：2026年2大主流品牌型号对比",
       "report_url": "https://www.thqxjc.com/jishu/1332.html",
@@ -340,23 +306,6 @@
       "is_new": true,
       "report_count": 1,
       "audience": "general"
-    },
-    {
-      "event_key": "investment:投融资|商业气象行业领跑者，象辑科技完成c轮融资商道创投网",
-      "title": "投融资|商业气象行业领跑者，象辑科技完成C轮融资_商道创投网",
-      "report_url": "https://www.shangdaovc.cn/h-nd-5319.html",
-      "official_url": null,
-      "category": "investment",
-      "category_label": "投融资",
-      "status": "investment",
-      "status_label": "融资情报",
-      "platform": "web",
-      "score": 95.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 2,
-      "audience": "business"
     },
     {
       "event_key": "tender:江苏常州85后，做气象ai：融资数千万搜狐网",
@@ -429,7 +378,7 @@
     {
       "event_key": "tender:山西省公路交通基础设施数字化转型",
       "title": "气象 能见度 仪器 招标 采购 - 商品批发价格 - 百度爱采购",
-      "report_url": "https://b2b.baidu.com/ss?q=%E6%B0%94%E8%B1%A1%20%E8%83%BD%E8%A7%81%E5%BA%A6%20%E4%BB%AA%E5%99%A8%20%E6%8B%9B%E6%A0%87%20%E9%87%87%E8%B4%AD&from_restype=product&pi=baidu.b2b_straight.title...820669ef0022d71a&from=b2b_straight&srcid=5103",
+      "report_url": "https://b2b.baidu.com/ss?q=%E6%B0%94%E8%B1%A1%20%E8%83%BD%E8%A7%81%E5%BA%A6%20%E4%BB%AA%E5%99%A8%20%E6%8B%9B%E6%A0%87%20%E9%87%87%E8%B4%AD&from_restype=product&pi=baidu.b2b_straight.title...ad60c0ea00014f95&from=b2b_straight&srcid=5103",
       "official_url": null,
       "category": "tender",
       "category_label": "招标采购",
@@ -440,7 +389,7 @@
       "deadline": null,
       "published_at": null,
       "is_new": false,
-      "report_count": 5,
+      "report_count": 7,
       "audience": "business"
     },
     {
@@ -479,7 +428,7 @@
     },
     {
       "event_key": "other:结果揭晓!ecmwf人工智能气象竞赛最新赛段收官",
-      "title": "求数据集（AI Earth&rdquo;人工智能创新挑战赛&mdash;&mdash;AI助力精准气象和海洋预测竞赛）_天池技术圈-阿里云天池",
+      "title": "求数据集（AI Earth&rdquo;人工智能创新挑战赛&mdash - 天池",
       "report_url": "https://tianchi.aliyun.com/forum/issue/1042449",
       "official_url": null,
       "category": "competition",
@@ -546,23 +495,6 @@
       "audience": "student"
     },
     {
-      "event_key": "investment:云遥宇航",
-      "title": "云遥宇航完成超5亿元B+轮融资 创商业气象卫星领域融资纪录_腾讯新闻",
-      "report_url": "https://news.qq.com/rain/a/20260403A02SQK00",
-      "official_url": null,
-      "category": "investment",
-      "category_label": "投融资",
-      "status": "investment",
-      "status_label": "融资情报",
-      "platform": "web",
-      "score": 70.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 2,
-      "audience": "business"
-    },
-    {
       "event_key": "grant:关于征集2027年度西安市气象科技领域研究课题建议的通知科研项目申报泛研网",
       "title": "关于征集2027年度西安市气象科技领域研究课题建议的通知 - 科研项目申报 - 泛研网",
       "report_url": "https://www.funresearch.cn/grant/MTE3ZGViMjctNjViNy00MmIxLWFhMTctMjY1NDg0NTI0MGIw",
@@ -627,7 +559,7 @@
       "deadline": null,
       "published_at": null,
       "is_new": false,
-      "report_count": 2,
+      "report_count": 4,
       "audience": "business"
     },
     {
@@ -646,6 +578,23 @@
       "is_new": false,
       "report_count": 1,
       "audience": "general"
+    },
+    {
+      "event_key": "tender:洛阳市公共资源交易中心",
+      "title": "洛阳市公共资源交易中心--[暗标][政府采购·货物]伊川县气象局升级老旧区域气象站仪器项目-竞争性磋商公告",
+      "report_url": "https://lyggzyjy.ly.gov.cn/jyxx/003002/003002002/20260907/dd5d1200-2dc5-4860-82bb-4684495c98f0.html",
+      "official_url": null,
+      "category": "tender",
+      "category_label": "招标采购",
+      "status": "tender_open",
+      "status_label": "招标中",
+      "platform": "web",
+      "score": 67.0,
+      "deadline": null,
+      "published_at": "2026-09-07",
+      "is_new": false,
+      "report_count": 1,
+      "audience": "business"
     },
     {
       "event_key": "competition:a超",
@@ -733,6 +682,23 @@
       "audience": "research"
     },
     {
+      "event_key": "investment:云遥宇航",
+      "title": "专注商业气象卫星，云遥宇航完成超5亿元B+轮战略融资 - 腾讯新闻",
+      "report_url": "https://news.qq.com/rain/a/20260402A05RBK00",
+      "official_url": null,
+      "category": "investment",
+      "category_label": "投融资",
+      "status": "investment",
+      "status_label": "融资情报",
+      "platform": "web",
+      "score": 60.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 2,
+      "audience": "business"
+    },
+    {
       "event_key": "other:气象小主播",
       "title": "2026深圳“气象小主播”大赛启动啦！！快关注@SZMG谈天说地 公众号推文了解大赛详情！（来源：SZMG谈天说地）#气象小主播 #深圳天气 #青春深圳",
       "report_url": "https://www.douyin.com/video/7662564938002599187",
@@ -818,6 +784,23 @@
       "audience": "business"
     },
     {
+      "event_key": "investment:投融资|商业气象行业领跑者，象辑科技完成c轮融资商道创投网",
+      "title": "蓝图创投投资,商业气象服务提供商象辑科技完成D轮融资_行业_数据_资本",
+      "report_url": "https://www.sohu.com/a/912509390_118792",
+      "official_url": null,
+      "category": "investment",
+      "category_label": "投融资",
+      "status": "investment",
+      "status_label": "融资情报",
+      "platform": "web",
+      "score": 50.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 2,
+      "audience": "business"
+    },
+    {
       "event_key": "investment:象辑科技",
       "title": "商业气象服务商“象辑科技”完成1.16亿元B轮融资",
       "report_url": "https://www.iyiou.com/p/64303",
@@ -869,6 +852,23 @@
       "audience": "general"
     },
     {
+      "event_key": "tender:江苏省2026年短临工程",
+      "title": "浙江省、江苏省2026年短临工程采购项目(高风险领域地面加密气象...",
+      "report_url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202611/t20261123_27737905.htm",
+      "official_url": null,
+      "category": "tender",
+      "category_label": "招标采购",
+      "status": "tender_open",
+      "status_label": "招标中",
+      "platform": "web",
+      "score": 50.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 1,
+      "audience": "business"
+    },
+    {
       "event_key": "grant:揭榜挂帅",
       "title": "海南省气象局关于发布2026年度科技项目“揭榜挂帅”榜单的通知",
       "report_url": "https://hi.cma.gov.cn/tzgg/202611/t20261123_8155329.html",
@@ -884,6 +884,23 @@
       "is_new": false,
       "report_count": 2,
       "audience": "research"
+    },
+    {
+      "event_key": "investment:原标题:kuweather获数千万人民币prea轮融资,商业气象服务又是一片新蓝",
+      "title": "原标题:KuWeather获数千万人民币Pre-A轮融资,商业气象服务又是一片新蓝海?",
+      "report_url": "http://news.jstv.com/a/20170609/1497002928673.shtml",
+      "official_url": null,
+      "category": "investment",
+      "category_label": "投融资",
+      "status": "investment",
+      "status_label": "融资情报",
+      "platform": "web",
+      "score": 42.0,
+      "deadline": null,
+      "published_at": "2017-06-09",
+      "is_new": false,
+      "report_count": 1,
+      "audience": "business"
     },
     {
       "event_key": "tender:北京市气象局(本级)2026年1至12月政府采购意向",
@@ -1005,5 +1022,5 @@
       "audience": "student"
     }
   ],
-  "ended_count": 95
+  "ended_count": 94
 }

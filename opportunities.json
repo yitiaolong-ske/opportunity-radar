@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T14:40:44.243970",
+  "generated": "2026-12-04T19:34:38.579402",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -121,23 +121,6 @@
       "audience": "business"
     },
     {
-      "event_key": "grant:重庆市气象局关于公开征集重庆市气象专业标准化技术委员会委员的通知",
-      "title": "重庆市气象局关于公开征集重庆市气象专业标准化技术委员会委员的通知",
-      "report_url": "https://cq.cma.gov.cn/sqxj/ggtz/202610/t20261008_8080402.html",
-      "official_url": "https://cq.cma.gov.cn/sqxj/ggtz/202610/t20261008_8080402.html",
-      "category": "grant",
-      "category_label": "申报征集",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 57.0,
-      "deadline": null,
-      "published_at": "2026-10-08",
-      "is_new": true,
-      "report_count": 1,
-      "audience": "general"
-    },
-    {
       "event_key": "tender:2393万！兰丰环境预中标株洲公用垃圾焚烧烟气净化改造项目",
       "title": "2393万！兰丰环境预中标株洲公用垃圾焚烧烟气净化改造项目",
       "report_url": "https://hjjc.hbzhan.com/news/203736.html",
@@ -204,6 +187,23 @@
       "is_new": true,
       "report_count": 1,
       "audience": "business"
+    },
+    {
+      "event_key": "competition:2026年宝山区中小学生气象科普创作比赛",
+      "title": "国潮绘节气·气象护家园 2026年宝山区中小学生气象科普创作比赛来了,快来报名吧_网上征集_上海市宝山区人民政府",
+      "report_url": "https://www.so.com/link?m=eIinsxy%2F0ngRdhPa6J4xPJxm3aKt7NPBkIUDvk%2BZwcMB%2FK5aSurZonMWkKIWmF4DV3%2BS6cNQBTUEqNRC0EOCfwhh5D6pnOA1iVlj861%2BXXD0vlZJz2cbNVm1IhFGlFwHIIGCKhySEashu9qBTFYzT6Xl7rJT74hvSfLcWFrDHbyT0Qreyhy4CsqPDeBfJkV8ixGiU2TWmj140gNV7T%2FrvVXRgE%2BZTVE0BZv2pag%3D%3D",
+      "official_url": null,
+      "category": "competition",
+      "category_label": "竞赛赛事",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 50.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": true,
+      "report_count": 1,
+      "audience": "student"
     },
     {
       "event_key": "grant:第十四届全国气象科普优秀作品征集活动启动,气象科普ip形象同步升级",
@@ -428,7 +428,7 @@
     },
     {
       "event_key": "other:结果揭晓!ecmwf人工智能气象竞赛最新赛段收官",
-      "title": "求数据集（AI Earth&rdquo;人工智能创新挑战赛&mdash - 天池",
+      "title": "求数据集（AI Earth&rdquo;人工智能创新挑战赛&mdash;&mdash;AI助力精准气象和海洋预测竞赛）_天池技术圈-阿里云天池",
       "report_url": "https://tianchi.aliyun.com/forum/issue/1042449",
       "official_url": null,
       "category": "competition",
@@ -493,23 +493,6 @@
       "is_new": false,
       "report_count": 2,
       "audience": "student"
-    },
-    {
-      "event_key": "grant:关于征集2027年度西安市气象科技领域研究课题建议的通知科研项目申报泛研网",
-      "title": "关于征集2027年度西安市气象科技领域研究课题建议的通知 - 科研项目申报 - 泛研网",
-      "report_url": "https://www.funresearch.cn/grant/MTE3ZGViMjctNjViNy00MmIxLWFhMTctMjY1NDg0NTI0MGIw",
-      "official_url": null,
-      "category": "grant",
-      "category_label": "申报征集",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 70.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 2,
-      "audience": "research"
     },
     {
       "event_key": "investment:​卫星企业云遥宇航完成b+轮战略融资，金额超5亿元|卫星|宇航新浪科技新浪网",
@@ -954,6 +937,23 @@
       "audience": "research"
     },
     {
+      "event_key": "grant:关于征集2027年度西安市气象科技领域研究课题建议的通知科研项目申报泛研网",
+      "title": "关于征集2027年度气象科技领域研究课题建议的通知--西安市科学技术局",
+      "report_url": "https://xakj.xa.gov.cn/kjdt/tzgg/2076512893601316866.html",
+      "official_url": "https://sfrz.shaanxi.gov.cn/sysauth-v3/index/register?client_id=000000000&redirect_uri=null&loginflg=0&pass_ok=true",
+      "category": "grant",
+      "category_label": "申报征集",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 37.0,
+      "deadline": null,
+      "published_at": "2026-07-13",
+      "is_new": false,
+      "report_count": 2,
+      "audience": "research"
+    },
+    {
       "event_key": "grant:中国气象局科技司关于开展气象科普资源征集暨2026年全国气象科普创作观摩活动的通",
       "title": "中国气象局科技司关于开展气象科普资源征集暨2026年全国气象科普创作观摩活动的通知",
       "report_url": "https://zyzk.jcrb.com/fl/zyfl/contentsimple.html?gid=A383704",
@@ -1022,5 +1022,5 @@
       "audience": "student"
     }
   ],
-  "ended_count": 94
+  "ended_count": 95
 }

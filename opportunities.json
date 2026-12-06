@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T12:34:39.292254",
+  "generated": "2026-12-06T21:42:03.642598",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -17,23 +17,6 @@
       "is_new": true,
       "report_count": 1,
       "audience": "business"
-    },
-    {
-      "event_key": "grant:北京发布ai+气象揭榜挂帅专项榜单",
-      "title": "北京发布AI+气象 揭榜挂帅 专项榜单",
-      "report_url": "https://www.360kuai.com/pc/936fa76a034e91252?cota=3&kuai_so=1&sign=360_57c3bbd1&refer_scene=so_1",
-      "official_url": null,
-      "category": "grant",
-      "category_label": "申报征集",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 81.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": true,
-      "report_count": 1,
-      "audience": "research"
     },
     {
       "event_key": "tender:河北海事局船舶交通管理系统",
@@ -274,23 +257,6 @@
       "audience": "business"
     },
     {
-      "event_key": "grant:国家气象信息中心关于发布中国气象局气象软件重点开放实验室开放研究课题2026年度",
-      "title": "国家气象信息中心关于发布中国气象局气象软件重点开放实验室开放研究课题2026年度申报指南的通知",
-      "report_url": "https://sci.cma.cn/cmaOld/site/article/id/43051.html",
-      "official_url": null,
-      "category": "grant",
-      "category_label": "申报征集",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 41.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": true,
-      "report_count": 1,
-      "audience": "research"
-    },
-    {
       "event_key": "grant:新疆气象学会、新疆气象标准化技术委员会关于征集团体标准制修订项目的通知",
       "title": "新疆气象学会、新疆气象标准化技术委员会关于征集团体标准制修订项目的通知",
       "report_url": "https://mp.weixin.qq.com/mp/wappoc_appmsgcaptcha?poc_token=HJxJDmujEelfhI4eIgTXQe0UoKJZ38IdXJF1DNXw&target_url=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzg4ODYxOTcwMw%3D%3D%26mid%3D2247648196%26idx%3D1%26sn%3D469bde4db10d6815471d5aadda365939%26chksm%3Dce6c0ac6d4107bcfa9f7dbd49ce54dcbe78719a42946edc664b7e35173466a1f0e388db99ca4%26scene%3D27",
@@ -357,6 +323,23 @@
       "is_new": false,
       "report_count": 1,
       "audience": "student"
+    },
+    {
+      "event_key": "grant:北京发布ai+气象揭榜挂帅专项榜单",
+      "title": "北京发布AI+气象 揭榜挂帅 专项榜单",
+      "report_url": "https://www.360kuai.com/pc/936fa76a034e91252?cota=3&kuai_so=1&sign=360_57c3bbd1&refer_scene=so_1",
+      "official_url": null,
+      "category": "grant",
+      "category_label": "申报征集",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 81.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 1,
+      "audience": "research"
     },
     {
       "event_key": "grant:关于公布2025年合肥市新场景解决方案遴选认定结果的通知斯百德项目申报",
@@ -890,6 +873,23 @@
       "title": "关于申报2027年四川省气象科技联合专项项目的通知-宜宾学院·科研处",
       "report_url": "https://kjc.yibinu.edu.cn/info/1044/10444.htm",
       "official_url": "https://kjc.yibinu.edu.cn/info/1044/10444.htm",
+      "category": "grant",
+      "category_label": "申报征集",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 41.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 1,
+      "audience": "research"
+    },
+    {
+      "event_key": "grant:国家气象信息中心关于发布中国气象局气象软件重点开放实验室开放研究课题2026年度",
+      "title": "国家气象信息中心关于发布中国气象局气象软件重点开放实验室开放研究课题2026年度申报指南的通知",
+      "report_url": "https://sci.cma.cn/cmaOld/site/article/id/43051.html",
+      "official_url": null,
       "category": "grant",
       "category_label": "申报征集",
       "status": "unknown",

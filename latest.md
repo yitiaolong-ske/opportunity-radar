@@ -25,16 +25,14 @@
   报道 https://bulletin.nuist.edu.cn/info/1016/56216.htm
 
 ## 申报征集（17）
-- 🆕北京发布AI+气象 揭榜挂帅 专项榜单（时间待核实·81｜⚠入口待找）
-  报道 https://www.360kuai.com/pc/936fa76a034e91252?cota=3&kuai_so=1&sign=360_57c3bbd1&refer_scene=so_1
 - 🆕第十四届全国气象科普优秀作品征集活动启动,气象科普IP形象同步升级（时间待核实·49｜⚠入口待找）
   报道 https://ai.so.com/search/so30a7a98e5929898a09e22f66c8a50c78?search=%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%85%A8%E5%9B%BD%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AEIP%E5%BD%A2%E8%B1%A1%E5%90%8C%E6%AD%A5%E5%8D%87%E7%BA%A7&src=so_result_natural_news&srcg=so_result_natural_news
-- 🆕国家气象信息中心关于发布中国气象局气象软件重点开放实验室开放研究课题2026年度申报指南的通知（时间待核实·41｜⚠入口待找）
-  报道 https://sci.cma.cn/cmaOld/site/article/id/43051.html
 - 🆕新疆气象学会、新疆气象标准化技术委员会关于征集团体标准制修订项目的通知（时间待核实·37｜⚠入口待找）
   报道 https://mp.weixin.qq.com/mp/wappoc_appmsgcaptcha?poc_token=HJxJDmujEelfhI4eIgTXQe0UoKJZ38IdXJF1DNXw&target_url=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzg4ODYxOTcwMw%3D%3D%26mid%3D2247648196%26idx%3D1%26sn%3D469bde4db10d6815471d5aadda365939%26chksm%3Dce6c0ac6d4107bcfa9f7dbd49ce54dcbe78719a42946edc664b7e35173466a1f0e388db99ca4%26scene%3D27
 - 2026年科普进校园活动启动, 小小天气预报员 申报工作同步开展（时间待核实·81｜⚠入口待找）
   报道 https://ai.so.com/search/so32d71878ecf54a26aa62f5ebd1f1c34e?search=2026%E5%B9%B4%E7%A7%91%E6%99%AE%E8%BF%9B%E6%A0%A1%E5%9B%AD%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E2%80%9C%E5%B0%8F%E5%B0%8F%E5%A4%A9%E6%B0%94%E9%A2%84%E6%8A%A5%E5%91%98%E2%80%9D%E7%94%B3%E6%8A%A5%E5%B7%A5%E4%BD%9C%E5%90%8C%E6%AD%A5%E5%BC%80%E5%B1%95&src=so_result_natural_news&srcg=so_result_natural_news
+- 北京发布AI+气象 揭榜挂帅 专项榜单（时间待核实·81｜⚠入口待找）
+  报道 https://www.360kuai.com/pc/936fa76a034e91252?cota=3&kuai_so=1&sign=360_57c3bbd1&refer_scene=so_1
 - 浙江 神仙天气 照片征集活动启动,鼓励公众分享拍摄作品（时间待核实·69｜⚠入口待找）
   报道 https://ai.so.com/search/soa6851d13cce6df390e72fe49c9ec825a?search=%E6%B5%99%E6%B1%9F%22%E7%A5%9E%E4%BB%99%E5%A4%A9%E6%B0%94%22%E7%85%A7%E7%89%87%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E9%BC%93%E5%8A%B1%E5%85%AC%E4%BC%97%E5%88%86%E4%BA%AB%E6%8B%8D%E6%91%84%E4%BD%9C%E5%93%81&src=so_result_natural_news&srcg=so_result_natural_news
 - 气象科普征文活动启动,面向公众征集气象知识相关作品（时间待核实·61｜⚠入口待找）
@@ -53,6 +51,8 @@
   报道 http://js.cma.gov.cn/dsjwz/njs/njszfxxgk/sjfdzdgknr/sjtzgg/202610/t20261022_8103995.html
 - 关于申报2027年四川省气象科技联合专项项目的通知-宜宾学院·科研处（时间待核实·41｜入口 https://kjc.yibinu.edu.cn/info/1044/10444.htm）
   报道 https://kjc.yibinu.edu.cn/info/1044/10444.htm
+- 国家气象信息中心关于发布中国气象局气象软件重点开放实验室开放研究课题2026年度申报指南的通知（时间待核实·41｜⚠入口待找）
+  报道 https://sci.cma.cn/cmaOld/site/article/id/43051.html
 - 关于征集2027年度气象科技领域研究课题建议的通知--西安市科学技术局（时间待核实·37｜入口 https://sfrz.shaanxi.gov.cn/sysauth-v3/index/register?client_id=000000000&redirect_uri=null&loginflg=0&pass_ok=true）
   报道 https://xakj.xa.gov.cn/kjdt/tzgg/2076512893601316866.html
 - 中国气象局科技司关于开展气象科普资源征集暨2026年全国气象科普创作观摩活动的通知（时间待核实·37｜入口 https://www.cma.gov.cn/zfxxgk/gknr/wjgk/qtwj/202608/t20260812_7981746.html）

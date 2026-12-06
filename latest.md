@@ -1,6 +1,6 @@
-# 机会雷达（2026-12-04）
+# 机会雷达（2026-12-06）
 
-## 竞赛赛事（12）
+## 竞赛赛事（11）
 - 🆕北航在第十五届“挑战杯”中国大学生创业计划竞赛中再次捧得竞赛“优胜杯”-新闻网（时间待核实·69｜入口 https://news.buaa.edu.cn/info/1002/70216.htm）
   报道 https://news.buaa.edu.cn/info/1002/70216.htm
 - 🆕@全省科普达人:2026气象讲解大赛开锣,等你上台“讲天气”（时间待核实·65｜⚠入口待找）
@@ -17,8 +17,6 @@
   报道 https://www.fwwb.org.cn/news/show/599
 - 国家气象信息中心参加广西“A超”联赛技术交流活动 11月1 - 抖音（报名中·66｜⚠入口待找）
   报道 https://www.douyin.com/note/7712036298319723682
-- 2026深圳“气象小主播”大赛启动啦！！快关注@SZMG谈天说地 公众号推文了解大赛详情！（来源：SZMG谈天说地）#气象小主播 #深圳天气 #青春深圳（时间待核实·56｜⚠入口待找）
-  报道 https://www.douyin.com/video/7662564938002599187
 - 首届厦门气象景观摄影大赛优秀作品展播(第二期)（时间待核实·53｜⚠入口待找）
   报道 https://ai.so.com/search/so8b299cdb944ec4bb15ce19b3545d7fca?search=%E9%A6%96%E5%B1%8A%E5%8E%A6%E9%97%A8%E6%B0%94%E8%B1%A1%E6%99%AF%E8%A7%82%E6%91%84%E5%BD%B1%E5%A4%A7%E8%B5%9B%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%B1%95%E6%92%AD%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%89&src=so_result_natural_news&srcg=so_result_natural_news
 - 2026年黑龙江省气象行业服务职业技能竞赛（时间待核实·50｜⚠入口待找）
@@ -26,9 +24,13 @@
 - 关于组织学生报名“2026亚洲青年学生气候变化与健康创新大赛”（ACTION 2026）的通知-信息公告栏（时间待核实·35｜入口 https://bulletin.nuist.edu.cn/info/1016/56216.htm）
   报道 https://bulletin.nuist.edu.cn/info/1016/56216.htm
 
-## 申报征集（16）
+## 申报征集（17）
+- 🆕北京发布AI+气象 揭榜挂帅 专项榜单（时间待核实·81｜⚠入口待找）
+  报道 https://www.360kuai.com/pc/936fa76a034e91252?cota=3&kuai_so=1&sign=360_57c3bbd1&refer_scene=so_1
 - 🆕第十四届全国气象科普优秀作品征集活动启动,气象科普IP形象同步升级（时间待核实·49｜⚠入口待找）
   报道 https://ai.so.com/search/so30a7a98e5929898a09e22f66c8a50c78?search=%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%85%A8%E5%9B%BD%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AEIP%E5%BD%A2%E8%B1%A1%E5%90%8C%E6%AD%A5%E5%8D%87%E7%BA%A7&src=so_result_natural_news&srcg=so_result_natural_news
+- 🆕国家气象信息中心关于发布中国气象局气象软件重点开放实验室开放研究课题2026年度申报指南的通知（时间待核实·41｜⚠入口待找）
+  报道 https://sci.cma.cn/cmaOld/site/article/id/43051.html
 - 🆕新疆气象学会、新疆气象标准化技术委员会关于征集团体标准制修订项目的通知（时间待核实·37｜⚠入口待找）
   报道 https://mp.weixin.qq.com/mp/wappoc_appmsgcaptcha?poc_token=HJxJDmujEelfhI4eIgTXQe0UoKJZ38IdXJF1DNXw&target_url=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzg4ODYxOTcwMw%3D%3D%26mid%3D2247648196%26idx%3D1%26sn%3D469bde4db10d6815471d5aadda365939%26chksm%3Dce6c0ac6d4107bcfa9f7dbd49ce54dcbe78719a42946edc664b7e35173466a1f0e388db99ca4%26scene%3D27
 - 2026年科普进校园活动启动, 小小天气预报员 申报工作同步开展（时间待核实·81｜⚠入口待找）
@@ -57,10 +59,8 @@
   报道 https://zyzk.jcrb.com/fl/zyfl/contentsimple.html?gid=A383704
 - 宁晋县人民政府 - 关于征集第一批公共数据资源授权运营应用场景的公告（报名中·37｜入口 https://www.ningjin.gov.cn/single/24/89459.html）
   报道 https://www.ningjin.gov.cn/single/24/89459.html
-- 关于征集2027年度气象科技领域研究课题建议的通知_调查征集_西安市科学技术局（时间待核实·37｜入口 https://sfrz.shaanxi.gov.cn/sysauth-v3/index/register?client_id=000000000&redirect_uri=null&loginflg=0&pass_ok=true）
-  报道 https://xakj.xa.gov.cn/zmhd/tczj/2122160611743305730.html
 
-## 招标采购（23）
+## 招标采购（20）
 - 🆕河北海事局船舶交通管理系统改扩建工程中标公告（已中标·70｜⚠入口待找）
   报道 https://www.china-tender.com.cn/jghw/101367.jhtml
 - 🆕河北省2026年短临工程集成式交通气象监测仪采购项目公开招标公告（招标中·70｜⚠入口待找）
@@ -71,8 +71,6 @@
   报道 https://www.tongxinzhaobiao.com/news-2983e0633c6c12c654b33563a2bcc930
 - 🆕2393万！兰丰环境预中标株洲公用垃圾焚烧烟气净化改造项目（已中标·57｜⚠入口待找）
   报道 https://hjjc.hbzhan.com/news/203736.html
-- 🆕完善东北地区空管气象探测设施工程配套设施及设备安装工程中标公告（已中标·50｜⚠入口待找）
-  报道 https://www.ccgp.gov.cn/cggg/zygg/zbgg/202512/t20251226_25997773.htm
 - 🆕中国气象局政府采购中心-首页（招标中·50｜⚠入口待找）
   报道 https://www.zbytb.com/c-KWIYk/
 - 🆕能见度仪价格受哪些因素影响，采购避坑指南（招标中·46｜⚠入口待找）
@@ -83,12 +81,8 @@
   报道 https://www.ichuanghui.org/10002.html
 - 气象 能见度 仪器 招标 采购 - 商品批发价格 - 百度爱采购（招标中·78｜⚠入口待找）
   报道 https://b2b.baidu.com/ss?q=%E6%B0%94%E8%B1%A1%20%E8%83%BD%E8%A7%81%E5%BA%A6%20%E4%BB%AA%E5%99%A8%20%E6%8B%9B%E6%A0%87%20%E9%87%87%E8%B4%AD&from_restype=product&pi=baidu.b2b_straight.title...ad60c0ea00014f95&from=b2b_straight&srcid=5103
-- 保定市气象局气象灾害监测与预警中心建设项目设备采购（气象灾害智能监测平台）中标结果公告（已中标·78｜⚠入口待找）
-  报道 https://www.ccgp.gov.cn/cggg/zygg/zbgg/202602/t20260228_26202574.htm
 - 新昌县城市气象安全保障项目招标公告（招标中·78｜⚠入口待找）
   报道 http://www.zjxc.gov.cn/col/col1229425296/art/2026/art_85d67f808a1a4514b137d2571e959672.html
-- 中国气象局上海气象装备保障中心上海市人工影响天气水资源保障工程（作业装备系统建设）中标公告（已中标·70｜⚠入口待找）
-  报道 http://www.ccgp.gov.cn/cggg/zygg/zbgg/202604/t20260409_26382897.htm
 - 2026年综合气象观测业务地面观测经费备品备件(第二批)购置项目中标公告（已中标·70｜⚠入口待找）
   报道 http://www.ccgp.gov.cn/cggg/zygg/zbgg/202608/t20260817_27146671.htm
 - 气象仪器招标采购（已中标·70｜⚠入口待找）

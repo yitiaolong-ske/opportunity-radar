@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T19:34:38.579402",
+  "generated": "2026-12-06T12:34:39.292254",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -17,6 +17,23 @@
       "is_new": true,
       "report_count": 1,
       "audience": "business"
+    },
+    {
+      "event_key": "grant:北京发布ai+气象揭榜挂帅专项榜单",
+      "title": "北京发布AI+气象 揭榜挂帅 专项榜单",
+      "report_url": "https://www.360kuai.com/pc/936fa76a034e91252?cota=3&kuai_so=1&sign=360_57c3bbd1&refer_scene=so_1",
+      "official_url": null,
+      "category": "grant",
+      "category_label": "申报征集",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 81.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": true,
+      "report_count": 1,
+      "audience": "research"
     },
     {
       "event_key": "tender:河北海事局船舶交通管理系统",
@@ -131,23 +148,6 @@
       "status_label": "已中标",
       "platform": "web",
       "score": 57.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": true,
-      "report_count": 1,
-      "audience": "business"
-    },
-    {
-      "event_key": "tender:完善东北地区空管气象探测设施工程",
-      "title": "完善东北地区空管气象探测设施工程配套设施及设备安装工程中标公告",
-      "report_url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202512/t20251226_25997773.htm",
-      "official_url": null,
-      "category": "tender",
-      "category_label": "招标采购",
-      "status": "tender_result",
-      "status_label": "已中标",
-      "platform": "web",
-      "score": 50.0,
       "deadline": null,
       "published_at": null,
       "is_new": true,
@@ -274,6 +274,23 @@
       "audience": "business"
     },
     {
+      "event_key": "grant:国家气象信息中心关于发布中国气象局气象软件重点开放实验室开放研究课题2026年度",
+      "title": "国家气象信息中心关于发布中国气象局气象软件重点开放实验室开放研究课题2026年度申报指南的通知",
+      "report_url": "https://sci.cma.cn/cmaOld/site/article/id/43051.html",
+      "official_url": null,
+      "category": "grant",
+      "category_label": "申报征集",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 41.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": true,
+      "report_count": 1,
+      "audience": "research"
+    },
+    {
       "event_key": "grant:新疆气象学会、新疆气象标准化技术委员会关于征集团体标准制修订项目的通知",
       "title": "新疆气象学会、新疆气象标准化技术委员会关于征集团体标准制修订项目的通知",
       "report_url": "https://mp.weixin.qq.com/mp/wappoc_appmsgcaptcha?poc_token=HJxJDmujEelfhI4eIgTXQe0UoKJZ38IdXJF1DNXw&target_url=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzg4ODYxOTcwMw%3D%3D%26mid%3D2247648196%26idx%3D1%26sn%3D469bde4db10d6815471d5aadda365939%26chksm%3Dce6c0ac6d4107bcfa9f7dbd49ce54dcbe78719a42946edc664b7e35173466a1f0e388db99ca4%26scene%3D27",
@@ -393,23 +410,6 @@
       "audience": "business"
     },
     {
-      "event_key": "tender:保定市气象局气象灾害监测与预警中心",
-      "title": "保定市气象局气象灾害监测与预警中心建设项目设备采购（气象灾害智能监测平台）中标结果公告",
-      "report_url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202602/t20260228_26202574.htm",
-      "official_url": null,
-      "category": "tender",
-      "category_label": "招标采购",
-      "status": "tender_result",
-      "status_label": "已中标",
-      "platform": "web",
-      "score": 78.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 2,
-      "audience": "business"
-    },
-    {
       "event_key": "tender:新昌县城市气象安全保障项目",
       "title": "新昌县城市气象安全保障项目招标公告",
       "report_url": "http://www.zjxc.gov.cn/col/col1229425296/art/2026/art_85d67f808a1a4514b137d2571e959672.html",
@@ -442,23 +442,6 @@
       "is_new": false,
       "report_count": 2,
       "audience": "general"
-    },
-    {
-      "event_key": "tender:中国气象局上海气象装备保障中心",
-      "title": "中国气象局上海气象装备保障中心上海市人工影响天气水资源保障工程（作业装备系统建设）中标公告",
-      "report_url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202604/t20260409_26382897.htm",
-      "official_url": null,
-      "category": "tender",
-      "category_label": "招标采购",
-      "status": "tender_result",
-      "status_label": "已中标",
-      "platform": "web",
-      "score": 70.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 3,
-      "audience": "business"
     },
     {
       "event_key": "tender:洋气象研究所空气负离子观测仪计量校准实验室",
@@ -680,23 +663,6 @@
       "is_new": false,
       "report_count": 2,
       "audience": "business"
-    },
-    {
-      "event_key": "other:气象小主播",
-      "title": "2026深圳“气象小主播”大赛启动啦！！快关注@SZMG谈天说地 公众号推文了解大赛详情！（来源：SZMG谈天说地）#气象小主播 #深圳天气 #青春深圳",
-      "report_url": "https://www.douyin.com/video/7662564938002599187",
-      "official_url": null,
-      "category": "competition",
-      "category_label": "竞赛赛事",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "douyin",
-      "score": 56.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 2,
-      "audience": "general"
     },
     {
       "event_key": "grant:粤港澳大湾区及长三角启动气象指数(系列)应用场景方案征集活动",
@@ -950,7 +916,7 @@
       "deadline": null,
       "published_at": "2026-07-13",
       "is_new": false,
-      "report_count": 2,
+      "report_count": 3,
       "audience": "research"
     },
     {
@@ -988,23 +954,6 @@
       "audience": "general"
     },
     {
-      "event_key": "grant:关于征集2027年度气象科技领域研究课题建议的通知调查征集西安市科学技术局",
-      "title": "关于征集2027年度气象科技领域研究课题建议的通知_调查征集_西安市科学技术局",
-      "report_url": "https://xakj.xa.gov.cn/zmhd/tczj/2122160611743305730.html",
-      "official_url": "https://sfrz.shaanxi.gov.cn/sysauth-v3/index/register?client_id=000000000&redirect_uri=null&loginflg=0&pass_ok=true",
-      "category": "grant",
-      "category_label": "申报征集",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 37.0,
-      "deadline": null,
-      "published_at": "2026-07-13",
-      "is_new": false,
-      "report_count": 1,
-      "audience": "research"
-    },
-    {
       "event_key": "competition:2026亚洲青年学生气候变化与健康创新大赛",
       "title": "关于组织学生报名“2026亚洲青年学生气候变化与健康创新大赛”（ACTION 2026）的通知-信息公告栏",
       "report_url": "https://bulletin.nuist.edu.cn/info/1016/56216.htm",
@@ -1022,5 +971,5 @@
       "audience": "student"
     }
   ],
-  "ended_count": 95
+  "ended_count": 100
 }

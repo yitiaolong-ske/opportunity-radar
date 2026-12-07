@@ -1,6 +1,6 @@
 # 机会雷达（2026-12-07）
 
-## 竞赛赛事（11）
+## 竞赛赛事（10）
 - 🆕北航在第十五届“挑战杯”中国大学生创业计划竞赛中再次捧得竞赛“优胜杯”-新闻网（时间待核实·69｜入口 https://news.buaa.edu.cn/info/1002/70216.htm）
   报道 https://news.buaa.edu.cn/info/1002/70216.htm
 - 🆕@全省科普达人:2026气象讲解大赛开锣,等你上台“讲天气”（时间待核实·65｜⚠入口待找）
@@ -11,8 +11,6 @@
   报道 https://www.so.com/link?m=eIinsxy%2F0ngRdhPa6J4xPJxm3aKt7NPBkIUDvk%2BZwcMB%2FK5aSurZonMWkKIWmF4DV3%2BS6cNQBTUEqNRC0EOCfwhh5D6pnOA1iVlj861%2BXXD0vlZJz2cbNVm1IhFGlFwHIIGCKhySEashu9qBTFYzT6Xl7rJT74hvSfLcWFrDHbyT0Qreyhy4CsqPDeBfJkV8ixGiU2TWmj140gNV7T%2FrvVXRgE%2BZTVE0BZv2pag%3D%3D
 - 🆕海内外顶尖机构联合举办 NeurIPS 2026 竞赛，全球招募 AI for Physical Systems 顶尖团队!（时间待核实·15｜⚠入口待找）
   报道 https://mp.weixin.qq.com/s?src=11&timestamp=1784772311&ver=6859&signature=Ay11Jq%2A-m8HfTDG6XiZJIUkR8pcXzbJKn1fd8HEixt1TWGcwDnDsJedQyplYjWKLXqiTaa2ldoLzTeFB6o-HvPjra6UkKe%2A-jS25zg3l0Q4VmA-emony1rtYT5Mdsffe&new=1
-- 求数据集（AI Earth&rdquo;人工智能创新挑战赛&mdash;&mdash;AI助力精准气象和海洋预测竞赛）_天池技术圈-阿里云天池（时间待核实·75｜⚠入口待找）
-  报道 https://tianchi.aliyun.com/forum/issue/1042449
 - 大学生服务外包创新创业大赛--第十七届服创大赛A类赛题企业数据及资料（2026年4月8日更新）（时间待核实·70｜入口 https://aistudio.baidu.com/competition/detail/1125）
   报道 https://www.fwwb.org.cn/news/show/599
 - 国家气象信息中心参加广西“A超”联赛技术交流活动 11月1 - 抖音（报名中·66｜⚠入口待找）
@@ -29,8 +27,8 @@
   报道 https://ai.so.com/search/so30a7a98e5929898a09e22f66c8a50c78?search=%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%85%A8%E5%9B%BD%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AEIP%E5%BD%A2%E8%B1%A1%E5%90%8C%E6%AD%A5%E5%8D%87%E7%BA%A7&src=so_result_natural_news&srcg=so_result_natural_news
 - 🆕新疆气象学会、新疆气象标准化技术委员会关于征集团体标准制修订项目的通知（时间待核实·37｜⚠入口待找）
   报道 https://mp.weixin.qq.com/mp/wappoc_appmsgcaptcha?poc_token=HJxJDmujEelfhI4eIgTXQe0UoKJZ38IdXJF1DNXw&target_url=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzg4ODYxOTcwMw%3D%3D%26mid%3D2247648196%26idx%3D1%26sn%3D469bde4db10d6815471d5aadda365939%26chksm%3Dce6c0ac6d4107bcfa9f7dbd49ce54dcbe78719a42946edc664b7e35173466a1f0e388db99ca4%26scene%3D27
-- 【通知】关于发布2026年度AI+气象“揭榜挂帅”专项榜单的通知-科技成果转化服务平台（报名中·90｜入口 https://kw.beijing.gov.cn/zwgk/zcwj/202608/t20260817_4826343.html）
-  报道 http://zhongsuoip.cn/sce_ninfo.aspx?id=49312
+- 北京市科学技术委员会、中关村科技园区管理委员会等单位关于发布2026年度AI+气象“揭榜挂帅”专项榜单的通知（时间待核实·90｜入口 https://kw.beijing.gov.cn/zwgk/zcwj/202608/t20260817_4826343.html）
+  报道 https://www.ncsti.gov.cn/kjdt/tzgg/202608/t20260821_254149.html
 - 2026年科普进校园活动启动, 小小天气预报员 申报工作同步开展（时间待核实·81｜⚠入口待找）
   报道 https://ai.so.com/search/so32d71878ecf54a26aa62f5ebd1f1c34e?search=2026%E5%B9%B4%E7%A7%91%E6%99%AE%E8%BF%9B%E6%A0%A1%E5%9B%AD%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E2%80%9C%E5%B0%8F%E5%B0%8F%E5%A4%A9%E6%B0%94%E9%A2%84%E6%8A%A5%E5%91%98%E2%80%9D%E7%94%B3%E6%8A%A5%E5%B7%A5%E4%BD%9C%E5%90%8C%E6%AD%A5%E5%BC%80%E5%B1%95&src=so_result_natural_news&srcg=so_result_natural_news
 - 北京发布AI+气象 揭榜挂帅 专项榜单（时间待核实·81｜⚠入口待找）

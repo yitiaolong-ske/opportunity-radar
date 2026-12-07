@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T14:40:46.065895",
+  "generated": "2026-12-07T19:37:13.614247",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -292,17 +292,17 @@
     },
     {
       "event_key": "grant:揭榜挂帅",
-      "title": "【通知】关于发布2026年度AI+气象“揭榜挂帅”专项榜单的通知-科技成果转化服务平台",
-      "report_url": "http://zhongsuoip.cn/sce_ninfo.aspx?id=49312",
+      "title": "北京市科学技术委员会、中关村科技园区管理委员会等单位关于发布2026年度AI+气象“揭榜挂帅”专项榜单的通知",
+      "report_url": "https://www.ncsti.gov.cn/kjdt/tzgg/202608/t20260821_254149.html",
       "official_url": "https://kw.beijing.gov.cn/zwgk/zcwj/202608/t20260817_4826343.html",
       "category": "grant",
       "category_label": "申报征集",
-      "status": "ongoing",
-      "status_label": "报名中",
+      "status": "unknown",
+      "status_label": "时间待核实",
       "platform": "web",
       "score": 90.0,
       "deadline": null,
-      "published_at": "2026-11-23",
+      "published_at": "2026-08-21",
       "is_new": false,
       "report_count": 2,
       "audience": "research"
@@ -408,23 +408,6 @@
       "is_new": false,
       "report_count": 1,
       "audience": "business"
-    },
-    {
-      "event_key": "other:结果揭晓!ecmwf人工智能气象竞赛最新赛段收官",
-      "title": "求数据集（AI Earth&rdquo;人工智能创新挑战赛&mdash;&mdash;AI助力精准气象和海洋预测竞赛）_天池技术圈-阿里云天池",
-      "report_url": "https://tianchi.aliyun.com/forum/issue/1042449",
-      "official_url": null,
-      "category": "competition",
-      "category_label": "竞赛赛事",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 75.0,
-      "deadline": null,
-      "published_at": "2026-08-01",
-      "is_new": false,
-      "report_count": 2,
-      "audience": "general"
     },
     {
       "event_key": "tender:洋气象研究所空气负离子观测仪计量校准实验室",
@@ -971,5 +954,5 @@
       "audience": "student"
     }
   ],
-  "ended_count": 100
+  "ended_count": 101
 }

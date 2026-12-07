@@ -1,4 +1,4 @@
-# 机会雷达（2026-12-06）
+# 机会雷达（2026-12-07）
 
 ## 竞赛赛事（11）
 - 🆕北航在第十五届“挑战杯”中国大学生创业计划竞赛中再次捧得竞赛“优胜杯”-新闻网（时间待核实·69｜入口 https://news.buaa.edu.cn/info/1002/70216.htm）
@@ -29,6 +29,8 @@
   报道 https://ai.so.com/search/so30a7a98e5929898a09e22f66c8a50c78?search=%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%85%A8%E5%9B%BD%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AEIP%E5%BD%A2%E8%B1%A1%E5%90%8C%E6%AD%A5%E5%8D%87%E7%BA%A7&src=so_result_natural_news&srcg=so_result_natural_news
 - 🆕新疆气象学会、新疆气象标准化技术委员会关于征集团体标准制修订项目的通知（时间待核实·37｜⚠入口待找）
   报道 https://mp.weixin.qq.com/mp/wappoc_appmsgcaptcha?poc_token=HJxJDmujEelfhI4eIgTXQe0UoKJZ38IdXJF1DNXw&target_url=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzg4ODYxOTcwMw%3D%3D%26mid%3D2247648196%26idx%3D1%26sn%3D469bde4db10d6815471d5aadda365939%26chksm%3Dce6c0ac6d4107bcfa9f7dbd49ce54dcbe78719a42946edc664b7e35173466a1f0e388db99ca4%26scene%3D27
+- 【通知】关于发布2026年度AI+气象“揭榜挂帅”专项榜单的通知-科技成果转化服务平台（报名中·90｜入口 https://kw.beijing.gov.cn/zwgk/zcwj/202608/t20260817_4826343.html）
+  报道 http://zhongsuoip.cn/sce_ninfo.aspx?id=49312
 - 2026年科普进校园活动启动, 小小天气预报员 申报工作同步开展（时间待核实·81｜⚠入口待找）
   报道 https://ai.so.com/search/so32d71878ecf54a26aa62f5ebd1f1c34e?search=2026%E5%B9%B4%E7%A7%91%E6%99%AE%E8%BF%9B%E6%A0%A1%E5%9B%AD%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E2%80%9C%E5%B0%8F%E5%B0%8F%E5%A4%A9%E6%B0%94%E9%A2%84%E6%8A%A5%E5%91%98%E2%80%9D%E7%94%B3%E6%8A%A5%E5%B7%A5%E4%BD%9C%E5%90%8C%E6%AD%A5%E5%BC%80%E5%B1%95&src=so_result_natural_news&srcg=so_result_natural_news
 - 北京发布AI+气象 揭榜挂帅 专项榜单（时间待核实·81｜⚠入口待找）
@@ -45,8 +47,6 @@
   报道 https://www.zouyuji.asia/article/21
 - 三明市科学技术局关于做好2026年度气象行业联合资助项目申报工作的通知 - 科研项目申报 - 泛研网（时间待核实·50｜入口 https://www.funresearch.cn/register/home）
   报道 https://www.funresearch.cn/grant/NTQxNjg3MGItMjFlMS00YTVjLWEzNWYtNGI4MjE5ZWJmMGNh
-- 海南省气象局关于发布2026年度科技项目“揭榜挂帅”榜单的通知（报名中·47｜入口 https://kw.beijing.gov.cn/zwgk/zcwj/202608/t20260817_4826343.html）
-  报道 https://hi.cma.gov.cn/tzgg/202611/t20261123_8155329.html
 - 南京市气象局 南京市科学技术局关于组织 开展2026年度南京市气象科技协同 创新项目申报工作的通知（时间待核实·41｜入口 http://js.cma.gov.cn/dsjwz/njs/njszfxxgk/sjfdzdgknr/sjtzgg/202610/t20261022_8103995.html）
   报道 http://js.cma.gov.cn/dsjwz/njs/njszfxxgk/sjfdzdgknr/sjtzgg/202610/t20261022_8103995.html
 - 关于申报2027年四川省气象科技联合专项项目的通知-宜宾学院·科研处（时间待核实·41｜入口 https://kjc.yibinu.edu.cn/info/1044/10444.htm）
@@ -107,14 +107,14 @@
   报道 https://m.jiemian.com/article/2085226.html
 - 🆕商业气象综合解决方案提供商「九方科技」完成5000万元A轮融资_投...（融资情报·47｜⚠入口待找）
   报道 https://news.pedaily.cn/202107/474410.shtml
-- 江苏常州85后，做气象AI：融资数千万 - 搜狐时间线（融资情报·89｜⚠入口待找）
-  报道 https://timeline.sohu.com/news/ih3sCsuYOv
 - 商业气象服务提供商象辑科技完成C+轮融资 _创业_亚设网（融资情报·80｜⚠入口待找）
   报道 https://www.ashea.com.cn/chuangye/2021/0618/316931.html
 - ​卫星企业云遥宇航完成B+轮战略融资，金额超5亿元|卫星|宇航_新浪科技_新浪网（融资情报·70｜⚠入口待找）
   报道 https://finance.sina.com.cn/tech/roll/2026-04-02/doc-inhtcnfs0891484.shtml
 - 专注商业气象卫星，云遥宇航完成超5亿元B+轮战略融资 - 腾讯新闻（融资情报·60｜⚠入口待找）
   报道 https://news.qq.com/rain/a/20260402A05RBK00
+- 江苏常州85后，做气象AI：融资数千万 - 时间线- 搜狐（融资情报·57｜⚠入口待找）
+  报道 https://timeline.sohu.com/news/ih3sCsuYOv
 - 蓝图创投投资,商业气象服务提供商象辑科技完成D轮融资_行业_数据_资本（融资情报·50｜⚠入口待找）
   报道 https://www.sohu.com/a/912509390_118792
 - 商业气象服务商“象辑科技”完成1.16亿元B轮融资（融资情报·50｜⚠入口待找）

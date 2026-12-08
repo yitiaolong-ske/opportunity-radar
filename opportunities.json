@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T08:49:01.582811",
+  "generated": "2026-12-08T19:29:15.157182",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -53,23 +53,6 @@
       "audience": "business"
     },
     {
-      "event_key": "competition:挑战杯",
-      "title": "北航在第十五届“挑战杯”中国大学生创业计划竞赛中再次捧得竞赛“优胜杯”-新闻网",
-      "report_url": "https://news.buaa.edu.cn/info/1002/70216.htm",
-      "official_url": "https://news.buaa.edu.cn/info/1002/70216.htm",
-      "category": "competition",
-      "category_label": "竞赛赛事",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 69.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": true,
-      "report_count": 1,
-      "audience": "student"
-    },
-    {
       "event_key": "tender:广西2026年短临工程",
       "title": "广西2026年短临工程多要素自动气象监测站采购项目（三包）更正公告",
       "report_url": "https://www.chinaxdsb.com/biaoinfo/191082.html",
@@ -102,6 +85,23 @@
       "is_new": true,
       "report_count": 2,
       "audience": "business"
+    },
+    {
+      "event_key": "grant:腾讯启动碳寻计划3.0：开放真实数据与场景，面向全球征集ai创新团队",
+      "title": "腾讯启动碳寻计划3.0：开放真实数据与场景，面向全球征集AI创新团队",
+      "report_url": "http://www.appbw.com/mobile/21-0-16669-1.html",
+      "official_url": null,
+      "category": "grant",
+      "category_label": "申报征集",
+      "status": "ongoing",
+      "status_label": "报名中",
+      "platform": "web",
+      "score": 59.0,
+      "deadline": "2027-05-31",
+      "published_at": null,
+      "is_new": true,
+      "report_count": 1,
+      "audience": "general"
     },
     {
       "event_key": "tender:2393万！兰丰环境预中标株洲公用垃圾焚烧烟气净化改造项目",
@@ -255,23 +255,6 @@
       "is_new": true,
       "report_count": 1,
       "audience": "general"
-    },
-    {
-      "event_key": "grant:揭榜挂帅",
-      "title": "北京市科学技术委员会、中关村科技园区管理委员会等单位关于发布2026年度AI+气象“揭榜挂帅”专项榜单的通知",
-      "report_url": "https://www.ncsti.gov.cn/kjdt/tzgg/202608/t20260821_254149.html",
-      "official_url": "https://kw.beijing.gov.cn/zwgk/zcwj/202608/t20260817_4826343.html",
-      "category": "grant",
-      "category_label": "申报征集",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 90.0,
-      "deadline": null,
-      "published_at": "2026-08-21",
-      "is_new": false,
-      "report_count": 2,
-      "audience": "research"
     },
     {
       "event_key": "tender:江苏常州85后，做气象ai：融资数千万搜狐网",
@@ -937,5 +920,5 @@
       "audience": "student"
     }
   ],
-  "ended_count": 103
+  "ended_count": 108
 }

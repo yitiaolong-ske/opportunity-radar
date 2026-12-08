@@ -1,16 +1,14 @@
-# 机会雷达（2026-12-07）
+# 机会雷达（2026-12-08）
 
-## 竞赛赛事（10）
+## 竞赛赛事（9）
 - 🆕北航在第十五届“挑战杯”中国大学生创业计划竞赛中再次捧得竞赛“优胜杯”-新闻网（时间待核实·69｜入口 https://news.buaa.edu.cn/info/1002/70216.htm）
   报道 https://news.buaa.edu.cn/info/1002/70216.htm
-- 🆕@全省科普达人:2026气象讲解大赛开锣,等你上台“讲天气”（时间待核实·65｜⚠入口待找）
-  报道 https://mp.weixin.qq.com/s?__biz=MjM5ODIzMjQwMg==&mid=2650630889&idx=1&sn=d86671e18e2ae61f465fb9277d95f2ea&chksm=bf46154d6a30ff6483a10dbe190d203aeeb44dc3256bc8e6e7ddb27aa99efa96e2611ca02441&scene=27
 - 🆕全国青年气象科技创新大赛- 中国气象学会（时间待核实·50｜入口 https://youth.cms1924.org/cn/reg/info/32444）
   报道 https://youth.cms1924.org/cn/reg/info/32444
 - 🆕国潮绘节气·气象护家园 2026年宝山区中小学生气象科普创作比赛来了,快来报名吧_网上征集_上海市宝山区人民政府（时间待核实·50｜⚠入口待找）
   报道 https://www.so.com/link?m=eIinsxy%2F0ngRdhPa6J4xPJxm3aKt7NPBkIUDvk%2BZwcMB%2FK5aSurZonMWkKIWmF4DV3%2BS6cNQBTUEqNRC0EOCfwhh5D6pnOA1iVlj861%2BXXD0vlZJz2cbNVm1IhFGlFwHIIGCKhySEashu9qBTFYzT6Xl7rJT74hvSfLcWFrDHbyT0Qreyhy4CsqPDeBfJkV8ixGiU2TWmj140gNV7T%2FrvVXRgE%2BZTVE0BZv2pag%3D%3D
-- 🆕海内外顶尖机构联合举办 NeurIPS 2026 竞赛，全球招募 AI for Physical Systems 顶尖团队!（时间待核实·15｜⚠入口待找）
-  报道 https://mp.weixin.qq.com/s?src=11&timestamp=1784772311&ver=6859&signature=Ay11Jq%2A-m8HfTDG6XiZJIUkR8pcXzbJKn1fd8HEixt1TWGcwDnDsJedQyplYjWKLXqiTaa2ldoLzTeFB6o-HvPjra6UkKe%2A-jS25zg3l0Q4VmA-emony1rtYT5Mdsffe&new=1
+- 14支清华战队、36小时极限开发竞赛，“远景天机”与清华共筑物理AI人才生态_中华网（报名中·87｜⚠入口待找）
+  报道 https://tech.china.com/articles/20261204/202612041990516.html
 - 大学生服务外包创新创业大赛--第十七届服创大赛A类赛题企业数据及资料（2026年4月8日更新）（时间待核实·70｜入口 https://aistudio.baidu.com/competition/detail/1125）
   报道 https://www.fwwb.org.cn/news/show/599
 - 国家气象信息中心参加广西“A超”联赛技术交流活动 11月1 - 抖音（报名中·66｜⚠入口待找）
@@ -83,7 +81,7 @@
   报道 http://www.zjxc.gov.cn/col/col1229425296/art/2026/art_85d67f808a1a4514b137d2571e959672.html
 - 2026年综合气象观测业务地面观测经费备品备件(第二批)购置项目中标公告（已中标·70｜⚠入口待找）
   报道 http://www.ccgp.gov.cn/cggg/zygg/zbgg/202608/t20260817_27146671.htm
-- 气象仪器招标采购（已中标·70｜⚠入口待找）
+- 气象仪器招标采购（招标中·70｜截止2026-12-03｜⚠入口待找）
   报道 https://www.qianlima.com/gjxx/400052_2703_4
 - 滦州市气象局滦州国家基本气象观测站观测设备采购项目公开招标公告（已中标·70｜⚠入口待找）
   报道 http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202601/t20260114_26074137.htm
@@ -105,14 +103,14 @@
   报道 https://m.jiemian.com/article/2085226.html
 - 🆕商业气象综合解决方案提供商「九方科技」完成5000万元A轮融资_投...（融资情报·47｜⚠入口待找）
   报道 https://news.pedaily.cn/202107/474410.shtml
+- 江苏常州85后，做气象AI：融资数千万 - 搜狐时间线（融资情报·89｜⚠入口待找）
+  报道 https://timeline.sohu.com/news/ih3sCsuYOv
 - 商业气象服务提供商象辑科技完成C+轮融资 _创业_亚设网（融资情报·80｜⚠入口待找）
   报道 https://www.ashea.com.cn/chuangye/2021/0618/316931.html
 - ​卫星企业云遥宇航完成B+轮战略融资，金额超5亿元|卫星|宇航_新浪科技_新浪网（融资情报·70｜⚠入口待找）
   报道 https://finance.sina.com.cn/tech/roll/2026-04-02/doc-inhtcnfs0891484.shtml
 - 专注商业气象卫星，云遥宇航完成超5亿元B+轮战略融资 - 腾讯新闻（融资情报·60｜⚠入口待找）
   报道 https://news.qq.com/rain/a/20260402A05RBK00
-- 江苏常州85后，做气象AI：融资数千万 - 时间线- 搜狐（融资情报·57｜⚠入口待找）
-  报道 https://timeline.sohu.com/news/ih3sCsuYOv
 - 蓝图创投投资,商业气象服务提供商象辑科技完成D轮融资_行业_数据_资本（融资情报·50｜⚠入口待找）
   报道 https://www.sohu.com/a/912509390_118792
 - 商业气象服务商“象辑科技”完成1.16亿元B轮融资（融资情报·50｜⚠入口待找）

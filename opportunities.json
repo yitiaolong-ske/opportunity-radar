@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T19:37:13.614247",
+  "generated": "2026-12-08T08:49:01.582811",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -85,23 +85,6 @@
       "is_new": true,
       "report_count": 1,
       "audience": "business"
-    },
-    {
-      "event_key": "competition:讲天气",
-      "title": "@全省科普达人:2026气象讲解大赛开锣,等你上台“讲天气”",
-      "report_url": "https://mp.weixin.qq.com/s?__biz=MjM5ODIzMjQwMg==&mid=2650630889&idx=1&sn=d86671e18e2ae61f465fb9277d95f2ea&chksm=bf46154d6a30ff6483a10dbe190d203aeeb44dc3256bc8e6e7ddb27aa99efa96e2611ca02441&scene=27",
-      "official_url": null,
-      "category": "competition",
-      "category_label": "竞赛赛事",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "weixin",
-      "score": 65.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": true,
-      "report_count": 1,
-      "audience": "general"
     },
     {
       "event_key": "tender:限公司关于承揽面向长江航道的气象监测系统",
@@ -274,23 +257,6 @@
       "audience": "general"
     },
     {
-      "event_key": "competition:海内外顶尖机构联合举办neurips2026竞赛，全球招募aiforphysic",
-      "title": "海内外顶尖机构联合举办 NeurIPS 2026 竞赛，全球招募 AI for Physical Systems 顶尖团队!",
-      "report_url": "https://mp.weixin.qq.com/s?src=11&timestamp=1784772311&ver=6859&signature=Ay11Jq%2A-m8HfTDG6XiZJIUkR8pcXzbJKn1fd8HEixt1TWGcwDnDsJedQyplYjWKLXqiTaa2ldoLzTeFB6o-HvPjra6UkKe%2A-jS25zg3l0Q4VmA-emony1rtYT5Mdsffe&new=1",
-      "official_url": null,
-      "category": "competition",
-      "category_label": "竞赛赛事",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "weixin",
-      "score": 15.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": true,
-      "report_count": 1,
-      "audience": "general"
-    },
-    {
       "event_key": "grant:揭榜挂帅",
       "title": "北京市科学技术委员会、中关村科技园区管理委员会等单位关于发布2026年度AI+气象“揭榜挂帅”专项榜单的通知",
       "report_url": "https://www.ncsti.gov.cn/kjdt/tzgg/202608/t20260821_254149.html",
@@ -306,6 +272,40 @@
       "is_new": false,
       "report_count": 2,
       "audience": "research"
+    },
+    {
+      "event_key": "tender:江苏常州85后，做气象ai：融资数千万搜狐网",
+      "title": "江苏常州85后，做气象AI：融资数千万 - 搜狐时间线",
+      "report_url": "https://timeline.sohu.com/news/ih3sCsuYOv",
+      "official_url": null,
+      "category": "investment",
+      "category_label": "投融资",
+      "status": "investment",
+      "status_label": "融资情报",
+      "platform": "web",
+      "score": 89.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 3,
+      "audience": "business"
+    },
+    {
+      "event_key": "competition:远景天机",
+      "title": "14支清华战队、36小时极限开发竞赛，“远景天机”与清华共筑物理AI人才生态_中华网",
+      "report_url": "https://tech.china.com/articles/20261204/202612041990516.html",
+      "official_url": null,
+      "category": "competition",
+      "category_label": "竞赛赛事",
+      "status": "ongoing",
+      "status_label": "报名中",
+      "platform": "web",
+      "score": 87.0,
+      "deadline": null,
+      "published_at": "2026-12-04",
+      "is_new": false,
+      "report_count": 1,
+      "audience": "general"
     },
     {
       "event_key": "grant:2026年科普进校园活动启动,小小天气预报员申报工作同步开展",
@@ -467,11 +467,11 @@
       "official_url": null,
       "category": "tender",
       "category_label": "招标采购",
-      "status": "tender_result",
-      "status_label": "已中标",
+      "status": "tender_open",
+      "status_label": "招标中",
       "platform": "web",
       "score": 70.0,
-      "deadline": null,
+      "deadline": "2026-12-03",
       "published_at": null,
       "is_new": false,
       "report_count": 2,
@@ -628,23 +628,6 @@
       "published_at": null,
       "is_new": false,
       "report_count": 2,
-      "audience": "business"
-    },
-    {
-      "event_key": "tender:江苏常州85后，做气象ai：融资数千万搜狐网",
-      "title": "江苏常州85后，做气象AI：融资数千万 - 时间线- 搜狐",
-      "report_url": "https://timeline.sohu.com/news/ih3sCsuYOv",
-      "official_url": null,
-      "category": "investment",
-      "category_label": "投融资",
-      "status": "investment",
-      "status_label": "融资情报",
-      "platform": "web",
-      "score": 57.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 3,
       "audience": "business"
     },
     {
@@ -954,5 +937,5 @@
       "audience": "student"
     }
   ],
-  "ended_count": 101
+  "ended_count": 103
 }

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T19:29:15.157182",
+  "generated": "2026-12-09T11:31:37.403419",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -257,23 +257,6 @@
       "audience": "general"
     },
     {
-      "event_key": "tender:江苏常州85后，做气象ai：融资数千万搜狐网",
-      "title": "江苏常州85后，做气象AI：融资数千万 - 搜狐时间线",
-      "report_url": "https://timeline.sohu.com/news/ih3sCsuYOv",
-      "official_url": null,
-      "category": "investment",
-      "category_label": "投融资",
-      "status": "investment",
-      "status_label": "融资情报",
-      "platform": "web",
-      "score": 89.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 3,
-      "audience": "business"
-    },
-    {
       "event_key": "competition:远景天机",
       "title": "14支清华战队、36小时极限开发竞赛，“远景天机”与清华共筑物理AI人才生态_中华网",
       "report_url": "https://tech.china.com/articles/20261204/202612041990516.html",
@@ -289,6 +272,23 @@
       "is_new": false,
       "report_count": 1,
       "audience": "general"
+    },
+    {
+      "event_key": "tender:江苏常州85后，做气象ai：融资数千万搜狐网",
+      "title": "江苏常州85后，做气象AI：融资数千万 - 搜狐时间线",
+      "report_url": "https://timeline.sohu.com/news/ih3sCsuYOv",
+      "official_url": null,
+      "category": "investment",
+      "category_label": "投融资",
+      "status": "investment",
+      "status_label": "融资情报",
+      "platform": "web",
+      "score": 85.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 3,
+      "audience": "business"
     },
     {
       "event_key": "grant:2026年科普进校园活动启动,小小天气预报员申报工作同步开展",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T08:48:52.499226",
+  "generated": "2026-12-10T19:29:00.544616",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -850,6 +850,23 @@
       "is_new": false,
       "report_count": 1,
       "audience": "research"
+    },
+    {
+      "event_key": "competition:挑战杯",
+      "title": "海洋与气象学院2026年“挑战杯”大学生创业计划竞赛推荐名单公示-广东海洋大学海洋与气象学院",
+      "report_url": "https://hyqx.gdou.edu.cn/info/1062/6667.htm",
+      "official_url": "https://news.buaa.edu.cn/info/1002/70216.htm",
+      "category": "competition",
+      "category_label": "竞赛赛事",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 41.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 2,
+      "audience": "student"
     },
     {
       "event_key": "grant:国家气象信息中心关于发布中国气象局气象软件重点开放实验室开放研究课题2026年度",

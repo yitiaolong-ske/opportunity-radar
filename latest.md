@@ -1,6 +1,6 @@
 # 机会雷达（2026-12-10）
 
-## 竞赛赛事（9）
+## 竞赛赛事（10）
 - 🆕全国青年气象科技创新大赛- 中国气象学会（时间待核实·50｜入口 https://youth.cms1924.org/cn/reg/info/32444）
   报道 https://youth.cms1924.org/cn/reg/info/32444
 - 🆕国潮绘节气·气象护家园 2026年宝山区中小学生气象科普创作比赛来了,快来报名吧_网上征集_上海市宝山区人民政府（时间待核实·50｜⚠入口待找）
@@ -17,6 +17,8 @@
   报道 https://ai.so.com/search/so8b299cdb944ec4bb15ce19b3545d7fca?search=%E9%A6%96%E5%B1%8A%E5%8E%A6%E9%97%A8%E6%B0%94%E8%B1%A1%E6%99%AF%E8%A7%82%E6%91%84%E5%BD%B1%E5%A4%A7%E8%B5%9B%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%B1%95%E6%92%AD%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%89&src=so_result_natural_news&srcg=so_result_natural_news
 - 2026年黑龙江省气象行业服务职业技能竞赛（时间待核实·50｜⚠入口待找）
   报道 http://www.kywlsw.com/d/122
+- 海洋与气象学院2026年“挑战杯”大学生创业计划竞赛推荐名单公示-广东海洋大学海洋与气象学院（时间待核实·41｜入口 https://news.buaa.edu.cn/info/1002/70216.htm）
+  报道 https://hyqx.gdou.edu.cn/info/1062/6667.htm
 - 关于组织学生报名“2026亚洲青年学生气候变化与健康创新大赛”（ACTION 2026）的通知-信息公告栏（时间待核实·35｜入口 https://bulletin.nuist.edu.cn/info/1016/56216.htm）
   报道 https://bulletin.nuist.edu.cn/info/1016/56216.htm
 

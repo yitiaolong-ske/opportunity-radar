@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T19:30:17.668694",
+  "generated": "2026-12-10T08:48:52.499226",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -563,6 +563,23 @@
       "audience": "business"
     },
     {
+      "event_key": "competition:广州市气象科普讲解大赛",
+      "title": "广州市气象科普讲解大赛招募参赛者",
+      "report_url": "https://ai.so.com/search/so8e575168bbd5af38bc29012251b2fe0d?search=%E5%B9%BF%E5%B7%9E%E5%B8%82%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E8%AE%B2%E8%A7%A3%E5%A4%A7%E8%B5%9B%E6%8B%9B%E5%8B%9F%E5%8F%82%E8%B5%9B%E8%80%85&src=so_result_natural_news&srcg=so_result_natural_news",
+      "official_url": null,
+      "category": "competition",
+      "category_label": "竞赛赛事",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 62.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 1,
+      "audience": "student"
+    },
+    {
       "event_key": "grant:气象科普征文活动启动,面向公众征集气象知识相关作品",
       "title": "气象科普征文活动启动,面向公众征集气象知识相关作品",
       "report_url": "https://ai.so.com/search/soc83ea7f446c21318092a56600acea83f?search=%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E5%BE%81%E6%96%87%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E9%9D%A2%E5%90%91%E5%85%AC%E4%BC%97%E5%BE%81%E9%9B%86%E6%B0%94%E8%B1%A1%E7%9F%A5%E8%AF%86%E7%9B%B8%E5%85%B3%E4%BD%9C%E5%93%81&src=so_result_natural_news&srcg=so_result_natural_news",
@@ -920,5 +937,5 @@
       "audience": "student"
     }
   ],
-  "ended_count": 108
+  "ended_count": 107
 }

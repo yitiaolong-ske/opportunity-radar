@@ -12,7 +12,7 @@
 - 广州市气象科普讲解大赛招募参赛者（时间待核实·62｜⚠入口待找）
   报道 https://ai.so.com/search/so8e575168bbd5af38bc29012251b2fe0d?search=%E5%B9%BF%E5%B7%9E%E5%B8%82%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E8%AE%B2%E8%A7%A3%E5%A4%A7%E8%B5%9B%E6%8B%9B%E5%8B%9F%E5%8F%82%E8%B5%9B%E8%80%85&src=so_result_natural_news&srcg=so_result_natural_news
 - 国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧（时间待核实·61｜⚠入口待找）
-  报道 https://www.so.com/link?m=baJqwmSPPsmr0Jh5Ej7TW6DIP8rHRjVSR0azTPaib3kDBkkzNisMXIY9EckYQCZsC6ErULvDzUJ0LG3Pp%2BG1G1oBJp1xh2OegaZFPz%2BW5v9zbYHWGzoL7mXQ8KawomtObg2RnRlWtNl6vM7OVRGWnOGViWbq3gANvx3vqhYHVeF5h3UpvQQWJUimXqxM%2FW6pg24i7Vaa0mjfhnWN%2BVk83Bhb6Ctzz%2FjKD6KAIKPmRBOKj%2B5OaHUS0KY%2BfOeVih6XQGtjd%2FQ%3D%3D
+  报道 https://www.so.com/link?m=z8qiYQce2od0ZTuBd4WRiACBa0tEgfK0lObx2FOZmlVLQlR4SkaHqqUR2mjdKXl8W3MVZz2K3tbfBLmSLji6%2B5ZDcW9rm94vGNqinhxSWmjx0ZlA2qSwdBWHVDrhZ6YRlyCAPXASie8YL2Oux4SM%2B3Z1%2FHdahhU33zymWmgWebKEGZcA0GmrCJ0A18p%2B1YbZmINBFPJak%2B537MSV85BFa3pSq9N4X36FkWxGMNG94sCA464Qxg7WYI6sLBmihFVGwqvBG4g%3D%3D
 - 首届厦门气象景观摄影大赛优秀作品展播(第二期)（时间待核实·53｜⚠入口待找）
   报道 https://ai.so.com/search/so8b299cdb944ec4bb15ce19b3545d7fca?search=%E9%A6%96%E5%B1%8A%E5%8E%A6%E9%97%A8%E6%B0%94%E8%B1%A1%E6%99%AF%E8%A7%82%E6%91%84%E5%BD%B1%E5%A4%A7%E8%B5%9B%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%B1%95%E6%92%AD%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%89&src=so_result_natural_news&srcg=so_result_natural_news
 - 2026年黑龙江省气象行业服务职业技能竞赛（时间待核实·50｜⚠入口待找）
@@ -23,8 +23,6 @@
   报道 https://bulletin.nuist.edu.cn/info/1016/56216.htm
 
 ## 申报征集（18）
-- 🆕2026年度AI+气象揭榜挂帅专项榜单启动申报（时间待核实·73｜⚠入口待找）
-  报道 https://ai.so.com/search/sof7448571697a196758441bfba6e9c728?search=2026%E5%B9%B4%E5%BA%A6AI%2B%E6%B0%94%E8%B1%A1%E6%8F%AD%E6%A6%9C%E6%8C%82%E5%B8%85%E4%B8%93%E9%A1%B9%E6%A6%9C%E5%8D%95%E5%90%AF%E5%8A%A8%E7%94%B3%E6%8A%A5&src=so_result_natural_news&srcg=so_result_natural_news
 - 🆕腾讯启动碳寻计划3.0：开放真实数据与场景，面向全球征集AI创新团队（报名中·59｜截止2027-05-31｜⚠入口待找）
   报道 http://www.appbw.com/mobile/21-0-16669-1.html
 - 🆕第十四届全国气象科普优秀作品征集活动启动,气象科普IP形象同步升级（时间待核实·49｜⚠入口待找）
@@ -35,6 +33,8 @@
   报道 https://ai.so.com/search/so32d71878ecf54a26aa62f5ebd1f1c34e?search=2026%E5%B9%B4%E7%A7%91%E6%99%AE%E8%BF%9B%E6%A0%A1%E5%9B%AD%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E2%80%9C%E5%B0%8F%E5%B0%8F%E5%A4%A9%E6%B0%94%E9%A2%84%E6%8A%A5%E5%91%98%E2%80%9D%E7%94%B3%E6%8A%A5%E5%B7%A5%E4%BD%9C%E5%90%8C%E6%AD%A5%E5%BC%80%E5%B1%95&src=so_result_natural_news&srcg=so_result_natural_news
 - 北京发布AI+气象 揭榜挂帅 专项榜单（时间待核实·81｜⚠入口待找）
   报道 https://www.360kuai.com/pc/936fa76a034e91252?cota=3&kuai_so=1&sign=360_57c3bbd1&refer_scene=so_1
+- 2026年度AI+气象揭榜挂帅专项榜单启动申报（时间待核实·73｜⚠入口待找）
+  报道 https://ai.so.com/search/sof7448571697a196758441bfba6e9c728?search=2026%E5%B9%B4%E5%BA%A6AI%2B%E6%B0%94%E8%B1%A1%E6%8F%AD%E6%A6%9C%E6%8C%82%E5%B8%85%E4%B8%93%E9%A1%B9%E6%A6%9C%E5%8D%95%E5%90%AF%E5%8A%A8%E7%94%B3%E6%8A%A5&src=so_result_natural_news&srcg=so_result_natural_news
 - 浙江 神仙天气 照片征集活动启动,鼓励公众分享拍摄作品（时间待核实·69｜⚠入口待找）
   报道 https://ai.so.com/search/soa6851d13cce6df390e72fe49c9ec825a?search=%E6%B5%99%E6%B1%9F%22%E7%A5%9E%E4%BB%99%E5%A4%A9%E6%B0%94%22%E7%85%A7%E7%89%87%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E9%BC%93%E5%8A%B1%E5%85%AC%E4%BC%97%E5%88%86%E4%BA%AB%E6%8B%8D%E6%91%84%E4%BD%9C%E5%93%81&src=so_result_natural_news&srcg=so_result_natural_news
 - 气象科普征文活动启动,面向公众征集气象知识相关作品（时间待核实·61｜⚠入口待找）

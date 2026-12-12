@@ -1,18 +1,18 @@
-# 机会雷达（2026-12-11）
+# 机会雷达（2026-12-12）
 
 ## 竞赛赛事（10）
 - 🆕全国青年气象科技创新大赛- 中国气象学会（时间待核实·50｜入口 https://youth.cms1924.org/cn/reg/info/32444）
   报道 https://youth.cms1924.org/cn/reg/info/32444
-- 🆕国潮绘节气·气象护家园 2026年宝山区中小学生气象科普创作比赛来了,快来报名吧_网上征集_上海市宝山区人民政府（时间待核实·50｜⚠入口待找）
-  报道 https://www.so.com/link?m=eIinsxy%2F0ngRdhPa6J4xPJxm3aKt7NPBkIUDvk%2BZwcMB%2FK5aSurZonMWkKIWmF4DV3%2BS6cNQBTUEqNRC0EOCfwhh5D6pnOA1iVlj861%2BXXD0vlZJz2cbNVm1IhFGlFwHIIGCKhySEashu9qBTFYzT6Xl7rJT74hvSfLcWFrDHbyT0Qreyhy4CsqPDeBfJkV8ixGiU2TWmj140gNV7T%2FrvVXRgE%2BZTVE0BZv2pag%3D%3D
 - 国家气象信息中心参加广西“A超”联赛技术交流活动 - 国家气象信息中心-中国气象数据网（报名中·95｜⚠入口待找）
   报道 http://sci.cma.cn/cmaOld/site/article/id/43169.html
-- 14支清华战队、36小时极限开发竞赛，“远景天机”与清华共筑物理AI人才生态_中华网（报名中·87｜⚠入口待找）
-  报道 https://tech.china.com/articles/20261204/202612041990516.html
+- 全球首个物理AI气象大模型登顶国际赛事！“远景天机”再夺全球第一- B2B（报名中·86｜⚠入口待找）
+  报道 https://m.ebrun.com/716692.html
 - 大学生服务外包创新创业大赛--第十七届服创大赛A类赛题企业数据及资料（2026年4月8日更新）（时间待核实·70｜入口 https://aistudio.baidu.com/competition/detail/1125）
   报道 https://www.fwwb.org.cn/news/show/599
 - 广州市气象科普讲解大赛招募参赛者（时间待核实·62｜⚠入口待找）
   报道 https://ai.so.com/search/so8e575168bbd5af38bc29012251b2fe0d?search=%E5%B9%BF%E5%B7%9E%E5%B8%82%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E8%AE%B2%E8%A7%A3%E5%A4%A7%E8%B5%9B%E6%8B%9B%E5%8B%9F%E5%8F%82%E8%B5%9B%E8%80%85&src=so_result_natural_news&srcg=so_result_natural_news
+- 国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧（时间待核实·61｜⚠入口待找）
+  报道 https://www.so.com/link?m=baJqwmSPPsmr0Jh5Ej7TW6DIP8rHRjVSR0azTPaib3kDBkkzNisMXIY9EckYQCZsC6ErULvDzUJ0LG3Pp%2BG1G1oBJp1xh2OegaZFPz%2BW5v9zbYHWGzoL7mXQ8KawomtObg2RnRlWtNl6vM7OVRGWnOGViWbq3gANvx3vqhYHVeF5h3UpvQQWJUimXqxM%2FW6pg24i7Vaa0mjfhnWN%2BVk83Bhb6Ctzz%2FjKD6KAIKPmRBOKj%2B5OaHUS0KY%2BfOeVih6XQGtjd%2FQ%3D%3D
 - 首届厦门气象景观摄影大赛优秀作品展播(第二期)（时间待核实·53｜⚠入口待找）
   报道 https://ai.so.com/search/so8b299cdb944ec4bb15ce19b3545d7fca?search=%E9%A6%96%E5%B1%8A%E5%8E%A6%E9%97%A8%E6%B0%94%E8%B1%A1%E6%99%AF%E8%A7%82%E6%91%84%E5%BD%B1%E5%A4%A7%E8%B5%9B%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%B1%95%E6%92%AD%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%89&src=so_result_natural_news&srcg=so_result_natural_news
 - 2026年黑龙江省气象行业服务职业技能竞赛（时间待核实·50｜⚠入口待找）
@@ -22,7 +22,9 @@
 - 关于组织学生报名“2026亚洲青年学生气候变化与健康创新大赛”（ACTION 2026）的通知-信息公告栏（时间待核实·35｜入口 https://bulletin.nuist.edu.cn/info/1016/56216.htm）
   报道 https://bulletin.nuist.edu.cn/info/1016/56216.htm
 
-## 申报征集（17）
+## 申报征集（18）
+- 🆕2026年度AI+气象揭榜挂帅专项榜单启动申报（时间待核实·73｜⚠入口待找）
+  报道 https://ai.so.com/search/sof7448571697a196758441bfba6e9c728?search=2026%E5%B9%B4%E5%BA%A6AI%2B%E6%B0%94%E8%B1%A1%E6%8F%AD%E6%A6%9C%E6%8C%82%E5%B8%85%E4%B8%93%E9%A1%B9%E6%A6%9C%E5%8D%95%E5%90%AF%E5%8A%A8%E7%94%B3%E6%8A%A5&src=so_result_natural_news&srcg=so_result_natural_news
 - 🆕腾讯启动碳寻计划3.0：开放真实数据与场景，面向全球征集AI创新团队（报名中·59｜截止2027-05-31｜⚠入口待找）
   报道 http://www.appbw.com/mobile/21-0-16669-1.html
 - 🆕第十四届全国气象科普优秀作品征集活动启动,气象科普IP形象同步升级（时间待核实·49｜⚠入口待找）
@@ -58,11 +60,13 @@
 - 宁晋县人民政府 - 关于征集第一批公共数据资源授权运营应用场景的公告（报名中·37｜入口 https://www.ningjin.gov.cn/single/24/89459.html）
   报道 https://www.ningjin.gov.cn/single/24/89459.html
 
-## 招标采购（21）
+## 招标采购（23）
 - 🆕河北海事局船舶交通管理系统改扩建工程中标公告（已中标·70｜⚠入口待找）
   报道 https://www.china-tender.com.cn/jghw/101367.jhtml
 - 🆕河北省2026年短临工程集成式交通气象监测仪采购项目公开招标公告（招标中·70｜⚠入口待找）
   报道 https://www.ccgp.gov.cn/cggg/zygg/gkzb/202609/t20260929_27421652.htm
+- 🆕【PM2.5/PM10/PM1/TSP环境大气颗粒物监测仪】招标中标 - 产品中心:仪器技术,使用,评价,包括质谱,色谱,光谱等-分析测试百科网（已中标·70｜⚠入口待找）
+  报道 https://www.antpedia.com/instrument/bidding/380/1731534.html
 - 🆕广西2026年短临工程多要素自动气象监测站采购项目（三包）更正公告（招标中·69｜⚠入口待找）
   报道 https://www.chinaxdsb.com/biaoinfo/191082.html
 - 🆕湖北邮电规划设计有限公司关于承揽面向长江航道的气象监测系统的 ...（招标中·65｜⚠入口待找）
@@ -75,6 +79,8 @@
   报道 https://www.zbytb.com/c-KWIYk/
 - 🆕能见度仪价格受哪些因素影响，采购避坑指南（招标中·46｜⚠入口待找）
   报道 http://www.bokeny.com/Article-1119740.html
+- 🆕达州市开江生态环境局关于公开采购开江县2027-2028年度环境质量 ...（招标中·46｜⚠入口待找）
+  报道 http://www.kaijiang.gov.cn/xxgk-show-88329.html
 - 🆕防爆气象仪采购必看：2026年2大主流品牌型号对比（招标中·41｜⚠入口待找）
   报道 https://www.thqxjc.com/jishu/1332.html
 - 关于公布2025年合肥市新场景解决方案遴选认定结果的通知 - 斯百德项目申报（招标动态·80｜⚠入口待找）

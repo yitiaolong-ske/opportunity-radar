@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:30:10.092362",
+  "generated": "2026-12-12T14:08:34.822958",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -17,6 +17,23 @@
       "is_new": true,
       "report_count": 1,
       "audience": "business"
+    },
+    {
+      "event_key": "grant:2026年度ai+气象揭榜挂帅专项榜单启动申报",
+      "title": "2026年度AI+气象揭榜挂帅专项榜单启动申报",
+      "report_url": "https://ai.so.com/search/sof7448571697a196758441bfba6e9c728?search=2026%E5%B9%B4%E5%BA%A6AI%2B%E6%B0%94%E8%B1%A1%E6%8F%AD%E6%A6%9C%E6%8C%82%E5%B8%85%E4%B8%93%E9%A1%B9%E6%A6%9C%E5%8D%95%E5%90%AF%E5%8A%A8%E7%94%B3%E6%8A%A5&src=so_result_natural_news&srcg=so_result_natural_news",
+      "official_url": null,
+      "category": "grant",
+      "category_label": "申报征集",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 73.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": true,
+      "report_count": 1,
+      "audience": "research"
     },
     {
       "event_key": "tender:河北海事局船舶交通管理系统",
@@ -44,6 +61,23 @@
       "category_label": "招标采购",
       "status": "tender_open",
       "status_label": "招标中",
+      "platform": "web",
+      "score": 70.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": true,
+      "report_count": 1,
+      "audience": "business"
+    },
+    {
+      "event_key": "tender:【pm2.5/pm10/pm1/tsp环境大气颗粒物监测仪】招标中标产品中心:仪",
+      "title": "【PM2.5/PM10/PM1/TSP环境大气颗粒物监测仪】招标中标 - 产品中心:仪器技术,使用,评价,包括质谱,色谱,光谱等-分析测试百科网",
+      "report_url": "https://www.antpedia.com/instrument/bidding/380/1731534.html",
+      "official_url": null,
+      "category": "tender",
+      "category_label": "招标采购",
+      "status": "tender_result",
+      "status_label": "已中标",
       "platform": "web",
       "score": 70.0,
       "deadline": null,
@@ -172,23 +206,6 @@
       "audience": "business"
     },
     {
-      "event_key": "competition:2026年宝山区中小学生气象科普创作比赛",
-      "title": "国潮绘节气·气象护家园 2026年宝山区中小学生气象科普创作比赛来了,快来报名吧_网上征集_上海市宝山区人民政府",
-      "report_url": "https://www.so.com/link?m=eIinsxy%2F0ngRdhPa6J4xPJxm3aKt7NPBkIUDvk%2BZwcMB%2FK5aSurZonMWkKIWmF4DV3%2BS6cNQBTUEqNRC0EOCfwhh5D6pnOA1iVlj861%2BXXD0vlZJz2cbNVm1IhFGlFwHIIGCKhySEashu9qBTFYzT6Xl7rJT74hvSfLcWFrDHbyT0Qreyhy4CsqPDeBfJkV8ixGiU2TWmj140gNV7T%2FrvVXRgE%2BZTVE0BZv2pag%3D%3D",
-      "official_url": null,
-      "category": "competition",
-      "category_label": "竞赛赛事",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 50.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": true,
-      "report_count": 1,
-      "audience": "student"
-    },
-    {
       "event_key": "grant:第十四届全国气象科普优秀作品征集活动启动,气象科普ip形象同步升级",
       "title": "第十四届全国气象科普优秀作品征集活动启动,气象科普IP形象同步升级",
       "report_url": "https://ai.so.com/search/so30a7a98e5929898a09e22f66c8a50c78?search=%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%85%A8%E5%9B%BD%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AEIP%E5%BD%A2%E8%B1%A1%E5%90%8C%E6%AD%A5%E5%8D%87%E7%BA%A7&src=so_result_natural_news&srcg=so_result_natural_news",
@@ -238,6 +255,23 @@
       "is_new": true,
       "report_count": 1,
       "audience": "research"
+    },
+    {
+      "event_key": "tender:达州市开江生态环境局关于公开采购开江县20272028年度环境质量...",
+      "title": "达州市开江生态环境局关于公开采购开江县2027-2028年度环境质量 ...",
+      "report_url": "http://www.kaijiang.gov.cn/xxgk-show-88329.html",
+      "official_url": null,
+      "category": "tender",
+      "category_label": "招标采购",
+      "status": "tender_open",
+      "status_label": "招标中",
+      "platform": "web",
+      "score": 46.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": true,
+      "report_count": 1,
+      "audience": "business"
     },
     {
       "event_key": "tender:防爆气象仪采购必看：2026年2大主流品牌型号对比",
@@ -309,15 +343,15 @@
     },
     {
       "event_key": "competition:远景天机",
-      "title": "14支清华战队、36小时极限开发竞赛，“远景天机”与清华共筑物理AI人才生态_中华网",
-      "report_url": "https://tech.china.com/articles/20261204/202612041990516.html",
+      "title": "全球首个物理AI气象大模型登顶国际赛事！“远景天机”再夺全球第一- B2B",
+      "report_url": "https://m.ebrun.com/716692.html",
       "official_url": null,
       "category": "competition",
       "category_label": "竞赛赛事",
       "status": "ongoing",
       "status_label": "报名中",
       "platform": "web",
-      "score": 87.0,
+      "score": 86.0,
       "deadline": null,
       "published_at": "2026-12-04",
       "is_new": false,
@@ -648,6 +682,23 @@
       "audience": "research"
     },
     {
+      "event_key": "competition:2026年宝山区中小学生气象科普创作比赛",
+      "title": "国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧",
+      "report_url": "https://www.so.com/link?m=baJqwmSPPsmr0Jh5Ej7TW6DIP8rHRjVSR0azTPaib3kDBkkzNisMXIY9EckYQCZsC6ErULvDzUJ0LG3Pp%2BG1G1oBJp1xh2OegaZFPz%2BW5v9zbYHWGzoL7mXQ8KawomtObg2RnRlWtNl6vM7OVRGWnOGViWbq3gANvx3vqhYHVeF5h3UpvQQWJUimXqxM%2FW6pg24i7Vaa0mjfhnWN%2BVk83Bhb6Ctzz%2FjKD6KAIKPmRBOKj%2B5OaHUS0KY%2BfOeVih6XQGtjd%2FQ%3D%3D",
+      "official_url": null,
+      "category": "competition",
+      "category_label": "竞赛赛事",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 61.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 1,
+      "audience": "student"
+    },
+    {
       "event_key": "investment:云遥宇航",
       "title": "专注商业气象卫星，云遥宇航完成超5亿元B+轮战略融资 - 腾讯新闻",
       "report_url": "https://news.qq.com/rain/a/20260402A05RBK00",
@@ -971,5 +1022,5 @@
       "audience": "student"
     }
   ],
-  "ended_count": 107
+  "ended_count": 109
 }

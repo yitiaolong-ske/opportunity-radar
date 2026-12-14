@@ -1,4 +1,4 @@
-# 机会雷达（2026-12-12）
+# 机会雷达（2026-12-14）
 
 ## 竞赛赛事（10）
 - 🆕全国青年气象科技创新大赛- 中国气象学会（时间待核实·50｜入口 https://youth.cms1924.org/cn/reg/info/32444）
@@ -12,7 +12,7 @@
 - 广州市气象科普讲解大赛招募参赛者（时间待核实·62｜⚠入口待找）
   报道 https://ai.so.com/search/so8e575168bbd5af38bc29012251b2fe0d?search=%E5%B9%BF%E5%B7%9E%E5%B8%82%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E8%AE%B2%E8%A7%A3%E5%A4%A7%E8%B5%9B%E6%8B%9B%E5%8B%9F%E5%8F%82%E8%B5%9B%E8%80%85&src=so_result_natural_news&srcg=so_result_natural_news
 - 国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧（时间待核实·61｜⚠入口待找）
-  报道 https://www.so.com/link?m=z8qiYQce2od0ZTuBd4WRiACBa0tEgfK0lObx2FOZmlVLQlR4SkaHqqUR2mjdKXl8W3MVZz2K3tbfBLmSLji6%2B5ZDcW9rm94vGNqinhxSWmjx0ZlA2qSwdBWHVDrhZ6YRlyCAPXASie8YL2Oux4SM%2B3Z1%2FHdahhU33zymWmgWebKEGZcA0GmrCJ0A18p%2B1YbZmINBFPJak%2B537MSV85BFa3pSq9N4X36FkWxGMNG94sCA464Qxg7WYI6sLBmihFVGwqvBG4g%3D%3D
+  报道 https://www.so.com/link?m=e9hPNXGVOe2xWqG%2BrVfTaV6sfZuzVuWjl2SYa4oRQ6KdEnY5%2FLTT%2FadAo9%2BKNRvFVwLDqOKMXa9bFm6Lu4k6wz3%2F8v6BmGndeWAiP7h30Q568myEz8GntAHN6oDPHZvU9CSAr7WQSiiMITLkHmxf%2FSSCIG9BuFdBfPW%2F5B89uDQNi1CRnAegIQGKIeu%2BoR%2F3hY%2BoNTGkPu%2Bt5SrmSvd6I%2B63%2B31She3vasu2N2UIPSJI2HcPnCUgqz86sFL5nTNv7d4cFLQ%3D%3D
 - 首届厦门气象景观摄影大赛优秀作品展播(第二期)（时间待核实·53｜⚠入口待找）
   报道 https://ai.so.com/search/so8b299cdb944ec4bb15ce19b3545d7fca?search=%E9%A6%96%E5%B1%8A%E5%8E%A6%E9%97%A8%E6%B0%94%E8%B1%A1%E6%99%AF%E8%A7%82%E6%91%84%E5%BD%B1%E5%A4%A7%E8%B5%9B%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%B1%95%E6%92%AD%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%89&src=so_result_natural_news&srcg=so_result_natural_news
 - 2026年黑龙江省气象行业服务职业技能竞赛（时间待核实·50｜⚠入口待找）
@@ -60,7 +60,7 @@
 - 宁晋县人民政府 - 关于征集第一批公共数据资源授权运营应用场景的公告（报名中·37｜入口 https://www.ningjin.gov.cn/single/24/89459.html）
   报道 https://www.ningjin.gov.cn/single/24/89459.html
 
-## 招标采购（23）
+## 招标采购（22）
 - 🆕河北海事局船舶交通管理系统改扩建工程中标公告（已中标·70｜⚠入口待找）
   报道 https://www.china-tender.com.cn/jghw/101367.jhtml
 - 🆕河北省2026年短临工程集成式交通气象监测仪采购项目公开招标公告（招标中·70｜⚠入口待找）
@@ -89,8 +89,6 @@
   报道 https://b2b.baidu.com/ss?q=%E6%B0%94%E8%B1%A1%20%E8%83%BD%E8%A7%81%E5%BA%A6%20%E4%BB%AA%E5%99%A8%20%E6%8B%9B%E6%A0%87%20%E9%87%87%E8%B4%AD&from_restype=product&pi=baidu.b2b_straight.title...ad60c0ea00014f95&from=b2b_straight&srcid=5103
 - 新昌县城市气象安全保障项目招标公告（招标中·78｜⚠入口待找）
   报道 http://www.zjxc.gov.cn/col/col1229425296/art/2026/art_85d67f808a1a4514b137d2571e959672.html
-- 2026年综合气象观测业务地面观测经费备品备件(第二批)购置项目中标公告（已中标·70｜⚠入口待找）
-  报道 http://www.ccgp.gov.cn/cggg/zygg/zbgg/202608/t20260817_27146671.htm
 - 气象仪器招标采购（招标中·70｜截止2026-12-03｜⚠入口待找）
   报道 https://www.qianlima.com/gjxx/400052_2703_4
 - 滦州市气象局滦州国家基本气象观测站观测设备采购项目公开招标公告（已中标·70｜⚠入口待找）

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T19:31:04.667169",
+  "generated": "2026-12-14T21:37:26.121663",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -478,23 +478,6 @@
       "audience": "research"
     },
     {
-      "event_key": "tender:洋气象研究所空气负离子观测仪计量校准实验室",
-      "title": "2026年综合气象观测业务地面观测经费备品备件(第二批)购置项目中标公告",
-      "report_url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202608/t20260817_27146671.htm",
-      "official_url": null,
-      "category": "tender",
-      "category_label": "招标采购",
-      "status": "tender_result",
-      "status_label": "已中标",
-      "platform": "web",
-      "score": 70.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 1,
-      "audience": "business"
-    },
-    {
       "event_key": "competition:第十七届服创大赛",
       "title": "大学生服务外包创新创业大赛--第十七届服创大赛A类赛题企业数据及资料（2026年4月8日更新）",
       "report_url": "https://www.fwwb.org.cn/news/show/599",
@@ -684,7 +667,7 @@
     {
       "event_key": "competition:2026年宝山区中小学生气象科普创作比赛",
       "title": "国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧",
-      "report_url": "https://www.so.com/link?m=z8qiYQce2od0ZTuBd4WRiACBa0tEgfK0lObx2FOZmlVLQlR4SkaHqqUR2mjdKXl8W3MVZz2K3tbfBLmSLji6%2B5ZDcW9rm94vGNqinhxSWmjx0ZlA2qSwdBWHVDrhZ6YRlyCAPXASie8YL2Oux4SM%2B3Z1%2FHdahhU33zymWmgWebKEGZcA0GmrCJ0A18p%2B1YbZmINBFPJak%2B537MSV85BFa3pSq9N4X36FkWxGMNG94sCA464Qxg7WYI6sLBmihFVGwqvBG4g%3D%3D",
+      "report_url": "https://www.so.com/link?m=e9hPNXGVOe2xWqG%2BrVfTaV6sfZuzVuWjl2SYa4oRQ6KdEnY5%2FLTT%2FadAo9%2BKNRvFVwLDqOKMXa9bFm6Lu4k6wz3%2F8v6BmGndeWAiP7h30Q568myEz8GntAHN6oDPHZvU9CSAr7WQSiiMITLkHmxf%2FSSCIG9BuFdBfPW%2F5B89uDQNi1CRnAegIQGKIeu%2BoR%2F3hY%2BoNTGkPu%2Bt5SrmSvd6I%2B63%2B31She3vasu2N2UIPSJI2HcPnCUgqz86sFL5nTNv7d4cFLQ%3D%3D",
       "official_url": null,
       "category": "competition",
       "category_label": "竞赛赛事",
@@ -1022,5 +1005,5 @@
       "audience": "student"
     }
   ],
-  "ended_count": 109
+  "ended_count": 111
 }

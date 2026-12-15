@@ -12,7 +12,7 @@
 - 广州市气象科普讲解大赛招募参赛者（时间待核实·62｜⚠入口待找）
   报道 https://ai.so.com/search/so8e575168bbd5af38bc29012251b2fe0d?search=%E5%B9%BF%E5%B7%9E%E5%B8%82%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E8%AE%B2%E8%A7%A3%E5%A4%A7%E8%B5%9B%E6%8B%9B%E5%8B%9F%E5%8F%82%E8%B5%9B%E8%80%85&src=so_result_natural_news&srcg=so_result_natural_news
 - 国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧（时间待核实·61｜⚠入口待找）
-  报道 https://www.so.com/link?m=eUIa3bMwKpmftaAy4QXdOW5xIahSHLg%2BbJenjybI2zjBVFqafeTV94ONqExaPznhedXbRWX79v4%2Bc82uvVVK%2FXFYXwtkc1A3JiCDXX89o58bm2sNbDBIMYHl32H%2FJvgjRs9pVtbeX8SJ45r6bvmBkWoNfI7Vp4M%2FKJ5fCVmZ5WOCJtMuZ5I7Vrzi2KvTcFGmO5OrLFZVr8HQqwUDH%2Bi779%2BlYShLscNRmk13g0SR4cDy%2Bnzd1kKtXhimWHQL4EQ%2FWJYdBAg%3D%3D
+  报道 https://www.so.com/link?m=uSXcVFOh3k8b9phTMm6offdAvJOWsU0tHJH1mFueLEwa2SWlXsdFeAWU9yh552AF78pWL6g9HT0PX2t5bMiGRJX4ZLI43PIqYbNA2g%2FRSmXW14aIVjvAHGD%2FAH%2B8N53wOnpNjoH6E3l715Szh3FXC%2FCnXVwrfBr55tqh13mgVEVojzvpGpN1dgZ1e78GJ0FZ0T0YrZDrszPN%2Bxhhrks6w9rlV4LFmj86YZusSaLUTBRfpnYb25RYjiyTg23bYp678JsY1Aw%3D%3D
 - 首届厦门气象景观摄影大赛优秀作品展播(第二期)（时间待核实·53｜⚠入口待找）
   报道 https://ai.so.com/search/so8b299cdb944ec4bb15ce19b3545d7fca?search=%E9%A6%96%E5%B1%8A%E5%8E%A6%E9%97%A8%E6%B0%94%E8%B1%A1%E6%99%AF%E8%A7%82%E6%91%84%E5%BD%B1%E5%A4%A7%E8%B5%9B%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%B1%95%E6%92%AD%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%89&src=so_result_natural_news&srcg=so_result_natural_news
 - 2026年黑龙江省气象行业服务职业技能竞赛（时间待核实·50｜⚠入口待找）
@@ -22,11 +22,13 @@
 - 关于组织学生报名“2026亚洲青年学生气候变化与健康创新大赛”（ACTION 2026）的通知-信息公告栏（时间待核实·35｜入口 https://bulletin.nuist.edu.cn/info/1016/56216.htm）
   报道 https://bulletin.nuist.edu.cn/info/1016/56216.htm
 
-## 申报征集（17）
+## 申报征集（18）
 - 🆕腾讯启动碳寻计划3.0：开放真实数据与场景，面向全球征集AI创新团队（报名中·59｜截止2027-05-31｜⚠入口待找）
   报道 http://www.appbw.com/mobile/21-0-16669-1.html
 - 🆕第十四届全国气象科普优秀作品征集活动启动,气象科普IP形象同步升级（时间待核实·49｜⚠入口待找）
   报道 https://ai.so.com/search/so30a7a98e5929898a09e22f66c8a50c78?search=%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%85%A8%E5%9B%BD%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AEIP%E5%BD%A2%E8%B1%A1%E5%90%8C%E6%AD%A5%E5%8D%87%E7%BA%A7&src=so_result_natural_news&srcg=so_result_natural_news
+- 🆕嘉兴气象发起323世界气象日绘画摄影征集活动（时间待核实·49｜⚠入口待找）
+  报道 https://ai.so.com/search/soece0aeb7963f11981b382c6218be30a9?search=%E5%98%89%E5%85%B4%E6%B0%94%E8%B1%A1%E5%8F%91%E8%B5%B7323%E4%B8%96%E7%95%8C%E6%B0%94%E8%B1%A1%E6%97%A5%E7%BB%98%E7%94%BB%E6%91%84%E5%BD%B1%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8&src=so_result_natural_news&srcg=so_result_natural_news
 - 🆕新疆气象学会、新疆气象标准化技术委员会关于征集团体标准制修订项目的通知（时间待核实·37｜⚠入口待找）
   报道 https://mp.weixin.qq.com/mp/wappoc_appmsgcaptcha?poc_token=HJxJDmujEelfhI4eIgTXQe0UoKJZ38IdXJF1DNXw&target_url=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzg4ODYxOTcwMw%3D%3D%26mid%3D2247648196%26idx%3D1%26sn%3D469bde4db10d6815471d5aadda365939%26chksm%3Dce6c0ac6d4107bcfa9f7dbd49ce54dcbe78719a42946edc664b7e35173466a1f0e388db99ca4%26scene%3D27
 - 2026年科普进校园活动启动, 小小天气预报员 申报工作同步开展（时间待核实·81｜⚠入口待找）

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T08:55:29.294942",
+  "generated": "2026-12-15T19:34:16.986320",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -192,6 +192,23 @@
       "event_key": "grant:第十四届全国气象科普优秀作品征集活动启动,气象科普ip形象同步升级",
       "title": "第十四届全国气象科普优秀作品征集活动启动,气象科普IP形象同步升级",
       "report_url": "https://ai.so.com/search/so30a7a98e5929898a09e22f66c8a50c78?search=%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%85%A8%E5%9B%BD%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AEIP%E5%BD%A2%E8%B1%A1%E5%90%8C%E6%AD%A5%E5%8D%87%E7%BA%A7&src=so_result_natural_news&srcg=so_result_natural_news",
+      "official_url": null,
+      "category": "grant",
+      "category_label": "申报征集",
+      "status": "unknown",
+      "status_label": "时间待核实",
+      "platform": "web",
+      "score": 49.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": true,
+      "report_count": 1,
+      "audience": "general"
+    },
+    {
+      "event_key": "grant:嘉兴气象发起323世界气象日绘画摄影征集活动",
+      "title": "嘉兴气象发起323世界气象日绘画摄影征集活动",
+      "report_url": "https://ai.so.com/search/soece0aeb7963f11981b382c6218be30a9?search=%E5%98%89%E5%85%B4%E6%B0%94%E8%B1%A1%E5%8F%91%E8%B5%B7323%E4%B8%96%E7%95%8C%E6%B0%94%E8%B1%A1%E6%97%A5%E7%BB%98%E7%94%BB%E6%91%84%E5%BD%B1%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8&src=so_result_natural_news&srcg=so_result_natural_news",
       "official_url": null,
       "category": "grant",
       "category_label": "申报征集",
@@ -684,7 +701,7 @@
     {
       "event_key": "competition:2026年宝山区中小学生气象科普创作比赛",
       "title": "国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧",
-      "report_url": "https://www.so.com/link?m=eUIa3bMwKpmftaAy4QXdOW5xIahSHLg%2BbJenjybI2zjBVFqafeTV94ONqExaPznhedXbRWX79v4%2Bc82uvVVK%2FXFYXwtkc1A3JiCDXX89o58bm2sNbDBIMYHl32H%2FJvgjRs9pVtbeX8SJ45r6bvmBkWoNfI7Vp4M%2FKJ5fCVmZ5WOCJtMuZ5I7Vrzi2KvTcFGmO5OrLFZVr8HQqwUDH%2Bi779%2BlYShLscNRmk13g0SR4cDy%2Bnzd1kKtXhimWHQL4EQ%2FWJYdBAg%3D%3D",
+      "report_url": "https://www.so.com/link?m=uSXcVFOh3k8b9phTMm6offdAvJOWsU0tHJH1mFueLEwa2SWlXsdFeAWU9yh552AF78pWL6g9HT0PX2t5bMiGRJX4ZLI43PIqYbNA2g%2FRSmXW14aIVjvAHGD%2FAH%2B8N53wOnpNjoH6E3l715Szh3FXC%2FCnXVwrfBr55tqh13mgVEVojzvpGpN1dgZ1e78GJ0FZ0T0YrZDrszPN%2Bxhhrks6w9rlV4LFmj86YZusSaLUTBRfpnYb25RYjiyTg23bYp678JsY1Aw%3D%3D",
       "official_url": null,
       "category": "competition",
       "category_label": "竞赛赛事",

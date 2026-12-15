@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T21:37:26.121663",
+  "generated": "2026-12-15T08:55:29.294942",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -478,6 +478,23 @@
       "audience": "research"
     },
     {
+      "event_key": "investment:云遥宇航",
+      "title": "专注商业气象卫星,云遥宇航完成超5亿元B+轮战略融资",
+      "report_url": "https://www.360kuai.com/pc/9319612a4797ab29b?cota=3&kuai_so=1&sign=360_57c3bbd1&refer_scene=so_1",
+      "official_url": null,
+      "category": "investment",
+      "category_label": "投融资",
+      "status": "investment",
+      "status_label": "融资情报",
+      "platform": "web",
+      "score": 72.0,
+      "deadline": null,
+      "published_at": null,
+      "is_new": false,
+      "report_count": 2,
+      "audience": "business"
+    },
+    {
       "event_key": "competition:第十七届服创大赛",
       "title": "大学生服务外包创新创业大赛--第十七届服创大赛A类赛题企业数据及资料（2026年4月8日更新）",
       "report_url": "https://www.fwwb.org.cn/news/show/599",
@@ -667,7 +684,7 @@
     {
       "event_key": "competition:2026年宝山区中小学生气象科普创作比赛",
       "title": "国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧",
-      "report_url": "https://www.so.com/link?m=e9hPNXGVOe2xWqG%2BrVfTaV6sfZuzVuWjl2SYa4oRQ6KdEnY5%2FLTT%2FadAo9%2BKNRvFVwLDqOKMXa9bFm6Lu4k6wz3%2F8v6BmGndeWAiP7h30Q568myEz8GntAHN6oDPHZvU9CSAr7WQSiiMITLkHmxf%2FSSCIG9BuFdBfPW%2F5B89uDQNi1CRnAegIQGKIeu%2BoR%2F3hY%2BoNTGkPu%2Bt5SrmSvd6I%2B63%2B31She3vasu2N2UIPSJI2HcPnCUgqz86sFL5nTNv7d4cFLQ%3D%3D",
+      "report_url": "https://www.so.com/link?m=eUIa3bMwKpmftaAy4QXdOW5xIahSHLg%2BbJenjybI2zjBVFqafeTV94ONqExaPznhedXbRWX79v4%2Bc82uvVVK%2FXFYXwtkc1A3JiCDXX89o58bm2sNbDBIMYHl32H%2FJvgjRs9pVtbeX8SJ45r6bvmBkWoNfI7Vp4M%2FKJ5fCVmZ5WOCJtMuZ5I7Vrzi2KvTcFGmO5OrLFZVr8HQqwUDH%2Bi779%2BlYShLscNRmk13g0SR4cDy%2Bnzd1kKtXhimWHQL4EQ%2FWJYdBAg%3D%3D",
       "official_url": null,
       "category": "competition",
       "category_label": "竞赛赛事",
@@ -680,23 +697,6 @@
       "is_new": false,
       "report_count": 1,
       "audience": "student"
-    },
-    {
-      "event_key": "investment:云遥宇航",
-      "title": "专注商业气象卫星，云遥宇航完成超5亿元B+轮战略融资 - 腾讯新闻",
-      "report_url": "https://news.qq.com/rain/a/20260402A05RBK00",
-      "official_url": null,
-      "category": "investment",
-      "category_label": "投融资",
-      "status": "investment",
-      "status_label": "融资情报",
-      "platform": "web",
-      "score": 60.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 2,
-      "audience": "business"
     },
     {
       "event_key": "grant:粤港澳大湾区及长三角启动气象指数(系列)应用场景方案征集活动",
@@ -782,23 +782,6 @@
       "is_new": false,
       "report_count": 1,
       "audience": "business"
-    },
-    {
-      "event_key": "grant:三明市科学技术局关于做好2026年度气象行业联合资助项目申报工作...",
-      "title": "三明市科学技术局关于做好2026年度气象行业联合资助项目申报工作的通知 - 科研项目申报 - 泛研网",
-      "report_url": "https://www.funresearch.cn/grant/NTQxNjg3MGItMjFlMS00YTVjLWEzNWYtNGI4MjE5ZWJmMGNh",
-      "official_url": "https://www.funresearch.cn/register/home",
-      "category": "grant",
-      "category_label": "申报征集",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 50.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 1,
-      "audience": "research"
     },
     {
       "event_key": "competition:2026年黑龙江省气象行业服务职业技能竞赛",
@@ -1005,5 +988,5 @@
       "audience": "student"
     }
   ],
-  "ended_count": 111
+  "ended_count": 112
 }

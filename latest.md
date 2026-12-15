@@ -1,4 +1,4 @@
-# 机会雷达（2026-12-14）
+# 机会雷达（2026-12-15）
 
 ## 竞赛赛事（10）
 - 🆕全国青年气象科技创新大赛- 中国气象学会（时间待核实·50｜入口 https://youth.cms1924.org/cn/reg/info/32444）
@@ -12,7 +12,7 @@
 - 广州市气象科普讲解大赛招募参赛者（时间待核实·62｜⚠入口待找）
   报道 https://ai.so.com/search/so8e575168bbd5af38bc29012251b2fe0d?search=%E5%B9%BF%E5%B7%9E%E5%B8%82%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E8%AE%B2%E8%A7%A3%E5%A4%A7%E8%B5%9B%E6%8B%9B%E5%8B%9F%E5%8F%82%E8%B5%9B%E8%80%85&src=so_result_natural_news&srcg=so_result_natural_news
 - 国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧（时间待核实·61｜⚠入口待找）
-  报道 https://www.so.com/link?m=e9hPNXGVOe2xWqG%2BrVfTaV6sfZuzVuWjl2SYa4oRQ6KdEnY5%2FLTT%2FadAo9%2BKNRvFVwLDqOKMXa9bFm6Lu4k6wz3%2F8v6BmGndeWAiP7h30Q568myEz8GntAHN6oDPHZvU9CSAr7WQSiiMITLkHmxf%2FSSCIG9BuFdBfPW%2F5B89uDQNi1CRnAegIQGKIeu%2BoR%2F3hY%2BoNTGkPu%2Bt5SrmSvd6I%2B63%2B31She3vasu2N2UIPSJI2HcPnCUgqz86sFL5nTNv7d4cFLQ%3D%3D
+  报道 https://www.so.com/link?m=eUIa3bMwKpmftaAy4QXdOW5xIahSHLg%2BbJenjybI2zjBVFqafeTV94ONqExaPznhedXbRWX79v4%2Bc82uvVVK%2FXFYXwtkc1A3JiCDXX89o58bm2sNbDBIMYHl32H%2FJvgjRs9pVtbeX8SJ45r6bvmBkWoNfI7Vp4M%2FKJ5fCVmZ5WOCJtMuZ5I7Vrzi2KvTcFGmO5OrLFZVr8HQqwUDH%2Bi779%2BlYShLscNRmk13g0SR4cDy%2Bnzd1kKtXhimWHQL4EQ%2FWJYdBAg%3D%3D
 - 首届厦门气象景观摄影大赛优秀作品展播(第二期)（时间待核实·53｜⚠入口待找）
   报道 https://ai.so.com/search/so8b299cdb944ec4bb15ce19b3545d7fca?search=%E9%A6%96%E5%B1%8A%E5%8E%A6%E9%97%A8%E6%B0%94%E8%B1%A1%E6%99%AF%E8%A7%82%E6%91%84%E5%BD%B1%E5%A4%A7%E8%B5%9B%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%B1%95%E6%92%AD%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%89&src=so_result_natural_news&srcg=so_result_natural_news
 - 2026年黑龙江省气象行业服务职业技能竞赛（时间待核实·50｜⚠入口待找）
@@ -22,7 +22,7 @@
 - 关于组织学生报名“2026亚洲青年学生气候变化与健康创新大赛”（ACTION 2026）的通知-信息公告栏（时间待核实·35｜入口 https://bulletin.nuist.edu.cn/info/1016/56216.htm）
   报道 https://bulletin.nuist.edu.cn/info/1016/56216.htm
 
-## 申报征集（18）
+## 申报征集（17）
 - 🆕腾讯启动碳寻计划3.0：开放真实数据与场景，面向全球征集AI创新团队（报名中·59｜截止2027-05-31｜⚠入口待找）
   报道 http://www.appbw.com/mobile/21-0-16669-1.html
 - 🆕第十四届全国气象科普优秀作品征集活动启动,气象科普IP形象同步升级（时间待核实·49｜⚠入口待找）
@@ -45,8 +45,6 @@
   报道 https://ai.so.com/search/sodd940b89e6614d56363aa41189bc4345?search=%E7%B2%A4%E6%B8%AF%E6%BE%B3%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8F%8A%E9%95%BF%E4%B8%89%E8%A7%92%E5%90%AF%E5%8A%A8%E6%B0%94%E8%B1%A1%E6%8C%87%E6%95%B0%EF%BC%88%E7%B3%BB%E5%88%97%EF%BC%89%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF%E6%96%B9%E6%A1%88%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8&src=so_result_natural_news&srcg=so_result_natural_news
 - 关于征集气象科技服务需求与合作意向的通知 - 江西省蓝天科创有限公司（时间待核实·52｜⚠入口待找）
   报道 https://www.zouyuji.asia/article/21
-- 三明市科学技术局关于做好2026年度气象行业联合资助项目申报工作的通知 - 科研项目申报 - 泛研网（时间待核实·50｜入口 https://www.funresearch.cn/register/home）
-  报道 https://www.funresearch.cn/grant/NTQxNjg3MGItMjFlMS00YTVjLWEzNWYtNGI4MjE5ZWJmMGNh
 - 南京市气象局 南京市科学技术局关于组织 开展2026年度南京市气象科技协同 创新项目申报工作的通知（时间待核实·41｜入口 http://js.cma.gov.cn/dsjwz/njs/njszfxxgk/sjfdzdgknr/sjtzgg/202610/t20261022_8103995.html）
   报道 http://js.cma.gov.cn/dsjwz/njs/njszfxxgk/sjfdzdgknr/sjtzgg/202610/t20261022_8103995.html
 - 关于申报2027年四川省气象科技联合专项项目的通知-宜宾学院·科研处（时间待核实·41｜入口 https://kjc.yibinu.edu.cn/info/1044/10444.htm）
@@ -117,10 +115,10 @@
   报道 https://timeline.sohu.com/news/ih3sCsuYOv
 - 商业气象服务提供商象辑科技完成C+轮融资 _创业_亚设网（融资情报·80｜⚠入口待找）
   报道 https://www.ashea.com.cn/chuangye/2021/0618/316931.html
+- 专注商业气象卫星,云遥宇航完成超5亿元B+轮战略融资（融资情报·72｜⚠入口待找）
+  报道 https://www.360kuai.com/pc/9319612a4797ab29b?cota=3&kuai_so=1&sign=360_57c3bbd1&refer_scene=so_1
 - ​卫星企业云遥宇航完成B+轮战略融资，金额超5亿元|卫星|宇航_新浪科技_新浪网（融资情报·70｜⚠入口待找）
   报道 https://finance.sina.com.cn/tech/roll/2026-04-02/doc-inhtcnfs0891484.shtml
-- 专注商业气象卫星，云遥宇航完成超5亿元B+轮战略融资 - 腾讯新闻（融资情报·60｜⚠入口待找）
-  报道 https://news.qq.com/rain/a/20260402A05RBK00
 - 商业气象服务商“象辑科技”完成1.16亿元B轮融资（融资情报·50｜⚠入口待找）
   报道 https://www.iyiou.com/p/64303
 - 原标题:KuWeather获数千万人民币Pre-A轮融资,商业气象服务又是一片新蓝海?（融资情报·42｜⚠入口待找）

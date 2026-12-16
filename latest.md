@@ -1,6 +1,6 @@
-# 机会雷达（2026-12-15）
+# 机会雷达（2026-12-16）
 
-## 竞赛赛事（10）
+## 竞赛赛事（9）
 - 🆕全国青年气象科技创新大赛- 中国气象学会（时间待核实·50｜入口 https://youth.cms1924.org/cn/reg/info/32444）
   报道 https://youth.cms1924.org/cn/reg/info/32444
 - 国家气象信息中心参加广西“A超”联赛技术交流活动 - 国家气象信息中心-中国气象数据网（报名中·95｜⚠入口待找）
@@ -9,10 +9,8 @@
   报道 https://m.ebrun.com/716692.html
 - 大学生服务外包创新创业大赛--第十七届服创大赛A类赛题企业数据及资料（2026年4月8日更新）（时间待核实·70｜入口 https://aistudio.baidu.com/competition/detail/1125）
   报道 https://www.fwwb.org.cn/news/show/599
-- 广州市气象科普讲解大赛招募参赛者（时间待核实·62｜⚠入口待找）
-  报道 https://ai.so.com/search/so8e575168bbd5af38bc29012251b2fe0d?search=%E5%B9%BF%E5%B7%9E%E5%B8%82%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E8%AE%B2%E8%A7%A3%E5%A4%A7%E8%B5%9B%E6%8B%9B%E5%8B%9F%E5%8F%82%E8%B5%9B%E8%80%85&src=so_result_natural_news&srcg=so_result_natural_news
 - 国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧（时间待核实·61｜⚠入口待找）
-  报道 https://www.so.com/link?m=uSXcVFOh3k8b9phTMm6offdAvJOWsU0tHJH1mFueLEwa2SWlXsdFeAWU9yh552AF78pWL6g9HT0PX2t5bMiGRJX4ZLI43PIqYbNA2g%2FRSmXW14aIVjvAHGD%2FAH%2B8N53wOnpNjoH6E3l715Szh3FXC%2FCnXVwrfBr55tqh13mgVEVojzvpGpN1dgZ1e78GJ0FZ0T0YrZDrszPN%2Bxhhrks6w9rlV4LFmj86YZusSaLUTBRfpnYb25RYjiyTg23bYp678JsY1Aw%3D%3D
+  报道 https://www.so.com/link?m=e22wwr3a2K6cD%2FR9uhyDfcQSqaKiV%2F%2Bp9dg3Mth3KhUvV%2FzfBFyer9PTOlxXKP%2BieykD7IxOEzmsN5R3IbGRLDBAT%2BbkPM%2FYvdHJFyBn5RfpQp63HpnRly3ytqp0H7FUKMQqdTcLaHeh6eSdmlfVYEvVrnmz9JSGjz9uiyifsMSwjn%2B2TlSTvHIzTk7xIIzo77jrKOlqb6sXsH0MDdH113C66Q5LmIAFNeyjSBjHmUUewIB16Psso8UB5IUwB9qLGWf2t2w%3D%3D
 - 首届厦门气象景观摄影大赛优秀作品展播(第二期)（时间待核实·53｜⚠入口待找）
   报道 https://ai.so.com/search/so8b299cdb944ec4bb15ce19b3545d7fca?search=%E9%A6%96%E5%B1%8A%E5%8E%A6%E9%97%A8%E6%B0%94%E8%B1%A1%E6%99%AF%E8%A7%82%E6%91%84%E5%BD%B1%E5%A4%A7%E8%B5%9B%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%B1%95%E6%92%AD%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%89&src=so_result_natural_news&srcg=so_result_natural_news
 - 2026年黑龙江省气象行业服务职业技能竞赛（时间待核实·50｜⚠入口待找）
@@ -27,8 +25,6 @@
   报道 http://www.appbw.com/mobile/21-0-16669-1.html
 - 🆕第十四届全国气象科普优秀作品征集活动启动,气象科普IP形象同步升级（时间待核实·49｜⚠入口待找）
   报道 https://ai.so.com/search/so30a7a98e5929898a09e22f66c8a50c78?search=%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%85%A8%E5%9B%BD%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AEIP%E5%BD%A2%E8%B1%A1%E5%90%8C%E6%AD%A5%E5%8D%87%E7%BA%A7&src=so_result_natural_news&srcg=so_result_natural_news
-- 🆕嘉兴气象发起323世界气象日绘画摄影征集活动（时间待核实·49｜⚠入口待找）
-  报道 https://ai.so.com/search/soece0aeb7963f11981b382c6218be30a9?search=%E5%98%89%E5%85%B4%E6%B0%94%E8%B1%A1%E5%8F%91%E8%B5%B7323%E4%B8%96%E7%95%8C%E6%B0%94%E8%B1%A1%E6%97%A5%E7%BB%98%E7%94%BB%E6%91%84%E5%BD%B1%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8&src=so_result_natural_news&srcg=so_result_natural_news
 - 🆕新疆气象学会、新疆气象标准化技术委员会关于征集团体标准制修订项目的通知（时间待核实·37｜⚠入口待找）
   报道 https://mp.weixin.qq.com/mp/wappoc_appmsgcaptcha?poc_token=HJxJDmujEelfhI4eIgTXQe0UoKJZ38IdXJF1DNXw&target_url=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzg4ODYxOTcwMw%3D%3D%26mid%3D2247648196%26idx%3D1%26sn%3D469bde4db10d6815471d5aadda365939%26chksm%3Dce6c0ac6d4107bcfa9f7dbd49ce54dcbe78719a42946edc664b7e35173466a1f0e388db99ca4%26scene%3D27
 - 2026年科普进校园活动启动, 小小天气预报员 申报工作同步开展（时间待核实·81｜⚠入口待找）
@@ -47,6 +43,8 @@
   报道 https://ai.so.com/search/sodd940b89e6614d56363aa41189bc4345?search=%E7%B2%A4%E6%B8%AF%E6%BE%B3%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8F%8A%E9%95%BF%E4%B8%89%E8%A7%92%E5%90%AF%E5%8A%A8%E6%B0%94%E8%B1%A1%E6%8C%87%E6%95%B0%EF%BC%88%E7%B3%BB%E5%88%97%EF%BC%89%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF%E6%96%B9%E6%A1%88%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8&src=so_result_natural_news&srcg=so_result_natural_news
 - 关于征集气象科技服务需求与合作意向的通知 - 江西省蓝天科创有限公司（时间待核实·52｜⚠入口待找）
   报道 https://www.zouyuji.asia/article/21
+- 嘉兴气象发起323世界气象日绘画摄影征集活动（时间待核实·49｜⚠入口待找）
+  报道 https://ai.so.com/search/soece0aeb7963f11981b382c6218be30a9?search=%E5%98%89%E5%85%B4%E6%B0%94%E8%B1%A1%E5%8F%91%E8%B5%B7323%E4%B8%96%E7%95%8C%E6%B0%94%E8%B1%A1%E6%97%A5%E7%BB%98%E7%94%BB%E6%91%84%E5%BD%B1%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8&src=so_result_natural_news&srcg=so_result_natural_news
 - 南京市气象局 南京市科学技术局关于组织 开展2026年度南京市气象科技协同 创新项目申报工作的通知（时间待核实·41｜入口 http://js.cma.gov.cn/dsjwz/njs/njszfxxgk/sjfdzdgknr/sjtzgg/202610/t20261022_8103995.html）
   报道 http://js.cma.gov.cn/dsjwz/njs/njszfxxgk/sjfdzdgknr/sjtzgg/202610/t20261022_8103995.html
 - 关于申报2027年四川省气象科技联合专项项目的通知-宜宾学院·科研处（时间待核实·41｜入口 https://kjc.yibinu.edu.cn/info/1044/10444.htm）
@@ -61,8 +59,8 @@
   报道 https://www.ningjin.gov.cn/single/24/89459.html
 
 ## 招标采购（22）
-- 🆕河北海事局船舶交通管理系统改扩建工程中标公告（已中标·70｜⚠入口待找）
-  报道 https://www.china-tender.com.cn/jghw/101367.jhtml
+- 🆕中国·深圳政府采购（已中标·76｜⚠入口待找）
+  报道 http://zfcg.szggzy.com:8081/gsgg/002001/002001004/002001004001/20261030/2b677c28-10e9-4b56-93c6-62104c3211e3.html
 - 🆕河北省2026年短临工程集成式交通气象监测仪采购项目公开招标公告（招标中·70｜⚠入口待找）
   报道 https://www.ccgp.gov.cn/cggg/zygg/gkzb/202609/t20260929_27421652.htm
 - 🆕【PM2.5/PM10/PM1/TSP环境大气颗粒物监测仪】招标中标 - 产品中心:仪器技术,使用,评价,包括质谱,色谱,光谱等-分析测试百科网（已中标·70｜⚠入口待找）

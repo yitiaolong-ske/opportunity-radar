@@ -1,6 +1,6 @@
-# 机会雷达（2026-12-16）
+# 机会雷达（2026-12-17）
 
-## 竞赛赛事（9）
+## 竞赛赛事（8）
 - 🆕全国青年气象科技创新大赛- 中国气象学会（时间待核实·50｜入口 https://youth.cms1924.org/cn/reg/info/32444）
   报道 https://youth.cms1924.org/cn/reg/info/32444
 - 国家气象信息中心参加广西“A超”联赛技术交流活动 - 国家气象信息中心-中国气象数据网（报名中·95｜⚠入口待找）
@@ -10,15 +10,13 @@
 - 大学生服务外包创新创业大赛--第十七届服创大赛A类赛题企业数据及资料（2026年4月8日更新）（时间待核实·70｜入口 https://aistudio.baidu.com/competition/detail/1125）
   报道 https://www.fwwb.org.cn/news/show/599
 - 国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧（时间待核实·61｜⚠入口待找）
-  报道 https://www.so.com/link?m=e22wwr3a2K6cD%2FR9uhyDfcQSqaKiV%2F%2Bp9dg3Mth3KhUvV%2FzfBFyer9PTOlxXKP%2BieykD7IxOEzmsN5R3IbGRLDBAT%2BbkPM%2FYvdHJFyBn5RfpQp63HpnRly3ytqp0H7FUKMQqdTcLaHeh6eSdmlfVYEvVrnmz9JSGjz9uiyifsMSwjn%2B2TlSTvHIzTk7xIIzo77jrKOlqb6sXsH0MDdH113C66Q5LmIAFNeyjSBjHmUUewIB16Psso8UB5IUwB9qLGWf2t2w%3D%3D
+  报道 https://www.so.com/link?m=uv%2FfYMe7ls512WBM8ue8F%2B7oNCazPlpSdZbQyx5%2B84LdNDCDy1frfa7HTcszHlAIv5yvJ1KzxLWVUXpDo7hClPgVND5LY1D6q483Vvfvh%2BE%2BciK%2FeIaCksN9Hpcyx96ApK%2FdFHQzrXUzMoNdrgM4y5kF5xexqSJDmMcxt41hYAluzmPnVHruBkvEYb8HmnTq4hG1f6oERI6QfUNfMpGRS4QAQws%2Fpy4HOrB8KGIEr5QX5sOSPTbY0tIyffsZuNUNHnZEwCQ%3D%3D
 - 首届厦门气象景观摄影大赛优秀作品展播(第二期)（时间待核实·53｜⚠入口待找）
   报道 https://ai.so.com/search/so8b299cdb944ec4bb15ce19b3545d7fca?search=%E9%A6%96%E5%B1%8A%E5%8E%A6%E9%97%A8%E6%B0%94%E8%B1%A1%E6%99%AF%E8%A7%82%E6%91%84%E5%BD%B1%E5%A4%A7%E8%B5%9B%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%B1%95%E6%92%AD%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%89&src=so_result_natural_news&srcg=so_result_natural_news
 - 2026年黑龙江省气象行业服务职业技能竞赛（时间待核实·50｜⚠入口待找）
   报道 http://www.kywlsw.com/d/122
 - 海洋与气象学院2026年“挑战杯”大学生创业计划竞赛推荐名单公示-广东海洋大学海洋与气象学院（时间待核实·41｜入口 https://news.buaa.edu.cn/info/1002/70216.htm）
   报道 https://hyqx.gdou.edu.cn/info/1062/6667.htm
-- 关于组织学生报名“2026亚洲青年学生气候变化与健康创新大赛”（ACTION 2026）的通知-信息公告栏（时间待核实·35｜入口 https://bulletin.nuist.edu.cn/info/1016/56216.htm）
-  报道 https://bulletin.nuist.edu.cn/info/1016/56216.htm
 
 ## 申报征集（18）
 - 🆕腾讯启动碳寻计划3.0：开放真实数据与场景，面向全球征集AI创新团队（报名中·59｜截止2027-05-31｜⚠入口待找）

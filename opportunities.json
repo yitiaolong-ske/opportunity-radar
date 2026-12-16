@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T08:48:57.987558",
+  "generated": "2026-12-17T06:14:54.294475",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -667,7 +667,7 @@
     {
       "event_key": "competition:2026年宝山区中小学生气象科普创作比赛",
       "title": "国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧",
-      "report_url": "https://www.so.com/link?m=e22wwr3a2K6cD%2FR9uhyDfcQSqaKiV%2F%2Bp9dg3Mth3KhUvV%2FzfBFyer9PTOlxXKP%2BieykD7IxOEzmsN5R3IbGRLDBAT%2BbkPM%2FYvdHJFyBn5RfpQp63HpnRly3ytqp0H7FUKMQqdTcLaHeh6eSdmlfVYEvVrnmz9JSGjz9uiyifsMSwjn%2B2TlSTvHIzTk7xIIzo77jrKOlqb6sXsH0MDdH113C66Q5LmIAFNeyjSBjHmUUewIB16Psso8UB5IUwB9qLGWf2t2w%3D%3D",
+      "report_url": "https://www.so.com/link?m=uv%2FfYMe7ls512WBM8ue8F%2B7oNCazPlpSdZbQyx5%2B84LdNDCDy1frfa7HTcszHlAIv5yvJ1KzxLWVUXpDo7hClPgVND5LY1D6q483Vvfvh%2BE%2BciK%2FeIaCksN9Hpcyx96ApK%2FdFHQzrXUzMoNdrgM4y5kF5xexqSJDmMcxt41hYAluzmPnVHruBkvEYb8HmnTq4hG1f6oERI6QfUNfMpGRS4QAQws%2Fpy4HOrB8KGIEr5QX5sOSPTbY0tIyffsZuNUNHnZEwCQ%3D%3D",
       "official_url": null,
       "category": "competition",
       "category_label": "竞赛赛事",
@@ -969,24 +969,7 @@
       "is_new": false,
       "report_count": 1,
       "audience": "general"
-    },
-    {
-      "event_key": "competition:2026亚洲青年学生气候变化与健康创新大赛",
-      "title": "关于组织学生报名“2026亚洲青年学生气候变化与健康创新大赛”（ACTION 2026）的通知-信息公告栏",
-      "report_url": "https://bulletin.nuist.edu.cn/info/1016/56216.htm",
-      "official_url": "https://bulletin.nuist.edu.cn/info/1016/56216.htm",
-      "category": "competition",
-      "category_label": "竞赛赛事",
-      "status": "unknown",
-      "status_label": "时间待核实",
-      "platform": "web",
-      "score": 35.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 1,
-      "audience": "student"
     }
   ],
-  "ended_count": 114
+  "ended_count": 116
 }

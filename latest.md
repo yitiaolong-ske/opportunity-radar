@@ -56,9 +56,7 @@
 - 宁晋县人民政府 - 关于征集第一批公共数据资源授权运营应用场景的公告（报名中·37｜入口 https://www.ningjin.gov.cn/single/24/89459.html）
   报道 https://www.ningjin.gov.cn/single/24/89459.html
 
-## 招标采购（22）
-- 🆕中国·深圳政府采购（已中标·76｜⚠入口待找）
-  报道 http://zfcg.szggzy.com:8081/gsgg/002001/002001004/002001004001/20261030/2b677c28-10e9-4b56-93c6-62104c3211e3.html
+## 招标采购（23）
 - 🆕河北省2026年短临工程集成式交通气象监测仪采购项目公开招标公告（招标中·70｜⚠入口待找）
   报道 https://www.ccgp.gov.cn/cggg/zygg/gkzb/202609/t20260929_27421652.htm
 - 🆕【PM2.5/PM10/PM1/TSP环境大气颗粒物监测仪】招标中标 - 产品中心:仪器技术,使用,评价,包括质谱,色谱,光谱等-分析测试百科网（已中标·70｜⚠入口待找）
@@ -79,12 +77,16 @@
   报道 http://www.kaijiang.gov.cn/xxgk-show-88329.html
 - 🆕防爆气象仪采购必看：2026年2大主流品牌型号对比（招标中·41｜⚠入口待找）
   报道 https://www.thqxjc.com/jishu/1332.html
+- 🆕1.04亿元！云南省气象系统近期大批仪器采购意向|云南省_新浪财经_新浪网（采购意向·41｜⚠入口待找）
+  报道 https://finance.sina.com.cn/wm/2026-03-18/doc-inhrkskt7547021.shtml
 - 关于公布2025年合肥市新场景解决方案遴选认定结果的通知 - 斯百德项目申报（招标动态·80｜⚠入口待找）
   报道 https://www.ichuanghui.org/10002.html
 - 气象 能见度 仪器 招标 采购 - 商品批发价格 - 百度爱采购（招标中·78｜⚠入口待找）
   报道 https://b2b.baidu.com/ss?q=%E6%B0%94%E8%B1%A1%20%E8%83%BD%E8%A7%81%E5%BA%A6%20%E4%BB%AA%E5%99%A8%20%E6%8B%9B%E6%A0%87%20%E9%87%87%E8%B4%AD&from_restype=product&pi=baidu.b2b_straight.title...ad60c0ea00014f95&from=b2b_straight&srcid=5103
 - 新昌县城市气象安全保障项目招标公告（招标中·78｜⚠入口待找）
   报道 http://www.zjxc.gov.cn/col/col1229425296/art/2026/art_85d67f808a1a4514b137d2571e959672.html
+- 中国·深圳政府采购（采购意向·71｜截止2026-10-30｜⚠入口待找）
+  报道 https://zfcg.szggzy.com:8084/gsgg/002001/002001002/002001002001/20261019/157a20c5-6948-4175-9d1f-eed9c5b360a2.html
 - 气象仪器招标采购（招标中·70｜截止2026-12-03｜⚠入口待找）
   报道 https://www.qianlima.com/gjxx/400052_2703_4
 - 滦州市气象局滦州国家基本气象观测站观测设备采购项目公开招标公告（已中标·70｜⚠入口待找）
@@ -107,8 +109,6 @@
   报道 https://m.jiemian.com/article/2085226.html
 - 🆕商业气象综合解决方案提供商「九方科技」完成5000万元A轮融资_投...（融资情报·47｜⚠入口待找）
   报道 https://news.pedaily.cn/202107/474410.shtml
-- 投融资|商业气象行业领跑者，象辑科技完成C轮融资_商道创投网（融资情报·95｜⚠入口待找）
-  报道 https://shangdaovc.icoc.me/nd.jsp?id=5319
 - 江苏常州85后，做气象AI：融资数千万 - 搜狐时间线（融资情报·85｜⚠入口待找）
   报道 https://timeline.sohu.com/news/ih3sCsuYOv
 - 商业气象服务提供商象辑科技完成C+轮融资 _创业_亚设网（融资情报·80｜⚠入口待找）
@@ -117,6 +117,8 @@
   报道 https://www.360kuai.com/pc/9319612a4797ab29b?cota=3&kuai_so=1&sign=360_57c3bbd1&refer_scene=so_1
 - ​卫星企业云遥宇航完成B+轮战略融资，金额超5亿元|卫星|宇航_新浪科技_新浪网（融资情报·70｜⚠入口待找）
   报道 https://finance.sina.com.cn/tech/roll/2026-04-02/doc-inhtcnfs0891484.shtml
+- 蓝图创投投资,商业气象服务提供商象辑科技完成D轮融资（融资情报·50｜⚠入口待找）
+  报道 https://wappass.baidu.com/static/captcha/tuxing.html?ak=572be823e2f50ea759a616c060d6b9f1&backurl=https%3A%2F%2Fmbd.baidu.com%2Fnewspage%2Fdata%2Flandingsuper%3Fid%3D1837241819532443053%26wfr%3Dspider%26for%3Dpc%26baijiahao_id%3D1837241819532443053%26third%3Dbaijiahao%26c_source%3Dkunlun%26c_score%3D0.999100&timestamp=1797468500&signature=62d1a1edb3515c2f23543e34da416d23
 - 商业气象服务商“象辑科技”完成1.16亿元B轮融资（融资情报·50｜⚠入口待找）
   报道 https://www.iyiou.com/p/64303
 - 原标题:KuWeather获数千万人民币Pre-A轮融资,商业气象服务又是一片新蓝海?（融资情报·42｜⚠入口待找）

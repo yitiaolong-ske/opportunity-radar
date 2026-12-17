@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T06:14:54.294475",
+  "generated": "2026-12-17T08:54:45.978505",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -14,23 +14,6 @@
       "score": 81.0,
       "deadline": null,
       "published_at": null,
-      "is_new": true,
-      "report_count": 1,
-      "audience": "business"
-    },
-    {
-      "event_key": "tender:中国深圳政府采购",
-      "title": "中国·深圳政府采购",
-      "report_url": "http://zfcg.szggzy.com:8081/gsgg/002001/002001004/002001004001/20261030/2b677c28-10e9-4b56-93c6-62104c3211e3.html",
-      "official_url": null,
-      "category": "tender",
-      "category_label": "招标采购",
-      "status": "tender_result",
-      "status_label": "已中标",
-      "platform": "web",
-      "score": 76.0,
-      "deadline": null,
-      "published_at": "2026-10-30",
       "is_new": true,
       "report_count": 1,
       "audience": "business"
@@ -274,6 +257,23 @@
       "audience": "business"
     },
     {
+      "event_key": "tender:云南省气象系统",
+      "title": "1.04亿元！云南省气象系统近期大批仪器采购意向|云南省_新浪财经_新浪网",
+      "report_url": "https://finance.sina.com.cn/wm/2026-03-18/doc-inhrkskt7547021.shtml",
+      "official_url": null,
+      "category": "tender",
+      "category_label": "招标采购",
+      "status": "tender_intent",
+      "status_label": "采购意向",
+      "platform": "web",
+      "score": 41.0,
+      "deadline": null,
+      "published_at": "2026-03-18",
+      "is_new": true,
+      "report_count": 1,
+      "audience": "business"
+    },
+    {
       "event_key": "grant:新疆气象学会、新疆气象标准化技术委员会关于征集团体标准制修订项目的通知",
       "title": "新疆气象学会、新疆气象标准化技术委员会关于征集团体标准制修订项目的通知",
       "report_url": "https://mp.weixin.qq.com/mp/wappoc_appmsgcaptcha?poc_token=HJxJDmujEelfhI4eIgTXQe0UoKJZ38IdXJF1DNXw&target_url=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzg4ODYxOTcwMw%3D%3D%26mid%3D2247648196%26idx%3D1%26sn%3D469bde4db10d6815471d5aadda365939%26chksm%3Dce6c0ac6d4107bcfa9f7dbd49ce54dcbe78719a42946edc664b7e35173466a1f0e388db99ca4%26scene%3D27",
@@ -289,23 +289,6 @@
       "is_new": true,
       "report_count": 1,
       "audience": "general"
-    },
-    {
-      "event_key": "investment:投融资|商业气象行业领跑者，象辑科技完成c轮融资商道创投网",
-      "title": "投融资|商业气象行业领跑者，象辑科技完成C轮融资_商道创投网",
-      "report_url": "https://shangdaovc.icoc.me/nd.jsp?id=5319",
-      "official_url": null,
-      "category": "investment",
-      "category_label": "投融资",
-      "status": "investment",
-      "status_label": "融资情报",
-      "platform": "web",
-      "score": 95.0,
-      "deadline": null,
-      "published_at": null,
-      "is_new": false,
-      "report_count": 2,
-      "audience": "business"
     },
     {
       "event_key": "competition:a超",
@@ -492,6 +475,23 @@
       "published_at": null,
       "is_new": false,
       "report_count": 2,
+      "audience": "business"
+    },
+    {
+      "event_key": "tender:中国深圳政府采购",
+      "title": "中国·深圳政府采购",
+      "report_url": "https://zfcg.szggzy.com:8084/gsgg/002001/002001002/002001002001/20261019/157a20c5-6948-4175-9d1f-eed9c5b360a2.html",
+      "official_url": null,
+      "category": "tender",
+      "category_label": "招标采购",
+      "status": "tender_intent",
+      "status_label": "采购意向",
+      "platform": "web",
+      "score": 71.0,
+      "deadline": "2026-10-30",
+      "published_at": "2026-10-19",
+      "is_new": false,
+      "report_count": 1,
       "audience": "business"
     },
     {
@@ -744,6 +744,23 @@
       "platform": "web",
       "score": 50.0,
       "deadline": "2026-01-12",
+      "published_at": null,
+      "is_new": false,
+      "report_count": 2,
+      "audience": "business"
+    },
+    {
+      "event_key": "investment:投融资|商业气象行业领跑者，象辑科技完成c轮融资商道创投网",
+      "title": "蓝图创投投资,商业气象服务提供商象辑科技完成D轮融资",
+      "report_url": "https://wappass.baidu.com/static/captcha/tuxing.html?ak=572be823e2f50ea759a616c060d6b9f1&backurl=https%3A%2F%2Fmbd.baidu.com%2Fnewspage%2Fdata%2Flandingsuper%3Fid%3D1837241819532443053%26wfr%3Dspider%26for%3Dpc%26baijiahao_id%3D1837241819532443053%26third%3Dbaijiahao%26c_source%3Dkunlun%26c_score%3D0.999100&timestamp=1797468500&signature=62d1a1edb3515c2f23543e34da416d23",
+      "official_url": null,
+      "category": "investment",
+      "category_label": "投融资",
+      "status": "investment",
+      "status_label": "融资情报",
+      "platform": "web",
+      "score": 50.0,
+      "deadline": null,
       "published_at": null,
       "is_new": false,
       "report_count": 2,

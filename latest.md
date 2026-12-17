@@ -10,7 +10,7 @@
 - 大学生服务外包创新创业大赛--第十七届服创大赛A类赛题企业数据及资料（2026年4月8日更新）（时间待核实·70｜入口 https://aistudio.baidu.com/competition/detail/1125）
   报道 https://www.fwwb.org.cn/news/show/599
 - 国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧（时间待核实·61｜⚠入口待找）
-  报道 https://www.so.com/link?m=uv%2FfYMe7ls512WBM8ue8F%2B7oNCazPlpSdZbQyx5%2B84LdNDCDy1frfa7HTcszHlAIv5yvJ1KzxLWVUXpDo7hClPgVND5LY1D6q483Vvfvh%2BE%2BciK%2FeIaCksN9Hpcyx96ApK%2FdFHQzrXUzMoNdrgM4y5kF5xexqSJDmMcxt41hYAluzmPnVHruBkvEYb8HmnTq4hG1f6oERI6QfUNfMpGRS4QAQws%2Fpy4HOrB8KGIEr5QX5sOSPTbY0tIyffsZuNUNHnZEwCQ%3D%3D
+  报道 https://www.so.com/link?m=e7tWu6UMjd87C2XAoayF8yHM%2FXYgEfnULaYvyfFUtOlP2ARHle9luKe%2FC7J0UiiS876fc4ugiFzY63uysF1F8RWWOYbyx1cv0ORnUGwGPnHGALQY1mNS%2FW%2FP24DqnbokREEFVreTzAhbISquVG3HN0vfynzUEm6Io4IqnyKbN3StCtWEM3ru9ZUIoCqSjrAuNh11uW0TpbQZsdUyfyYfT5fMnH58MSwM%2F5%2BDXjESeKseAtbGhuZb5KgylGH0UzzegABSn5g%3D%3D
 - 首届厦门气象景观摄影大赛优秀作品展播(第二期)（时间待核实·53｜⚠入口待找）
   报道 https://ai.so.com/search/so8b299cdb944ec4bb15ce19b3545d7fca?search=%E9%A6%96%E5%B1%8A%E5%8E%A6%E9%97%A8%E6%B0%94%E8%B1%A1%E6%99%AF%E8%A7%82%E6%91%84%E5%BD%B1%E5%A4%A7%E8%B5%9B%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%B1%95%E6%92%AD%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%89&src=so_result_natural_news&srcg=so_result_natural_news
 - 2026年黑龙江省气象行业服务职业技能竞赛（时间待核实·50｜⚠入口待找）

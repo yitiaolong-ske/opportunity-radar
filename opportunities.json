@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T08:49:09.345994",
+  "generated": "2026-12-18T19:31:40.279951",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -102,23 +102,6 @@
       "is_new": true,
       "report_count": 1,
       "audience": "business"
-    },
-    {
-      "event_key": "grant:腾讯启动碳寻计划3.0：开放真实数据与场景，面向全球征集ai创新团队",
-      "title": "腾讯启动碳寻计划3.0：开放真实数据与场景，面向全球征集AI创新团队",
-      "report_url": "http://www.appbw.com/mobile/21-0-16669-1.html",
-      "official_url": null,
-      "category": "grant",
-      "category_label": "申报征集",
-      "status": "ongoing",
-      "status_label": "报名中",
-      "platform": "web",
-      "score": 59.0,
-      "deadline": "2027-05-31",
-      "published_at": null,
-      "is_new": true,
-      "report_count": 1,
-      "audience": "general"
     },
     {
       "event_key": "tender:2393万！兰丰环境预中标株洲公用垃圾焚烧烟气净化改造项目",
@@ -303,6 +286,23 @@
       "score": 86.0,
       "deadline": null,
       "published_at": "2026-12-04",
+      "is_new": false,
+      "report_count": 1,
+      "audience": "general"
+    },
+    {
+      "event_key": "grant:腾讯启动碳寻计划3.0：开放真实数据与场景，面向全球征集ai创新团队",
+      "title": "腾讯启动碳寻计划3.0：开放真实数据与场景，面向全球征集AI创新团队",
+      "report_url": "https://www.jwview.com/jingwei/html/m/12-03/699441.shtml",
+      "official_url": null,
+      "category": "grant",
+      "category_label": "申报征集",
+      "status": "ongoing",
+      "status_label": "报名中",
+      "platform": "web",
+      "score": 86.0,
+      "deadline": "2027-05-31",
+      "published_at": null,
       "is_new": false,
       "report_count": 1,
       "audience": "general"
@@ -650,7 +650,7 @@
     {
       "event_key": "competition:2026年宝山区中小学生气象科普创作比赛",
       "title": "国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧",
-      "report_url": "https://www.so.com/link?m=wWj%2FvzEC8InAQfGscFha%2FYNkKeNX%2FCn%2Fjf3FSJFt8BlhVsi0JtoXc%2FsiZZdW0LMN0%2F7PdVIGKrhsGhNnRa4j%2Be4sSXJ46Ttm98v0bSxKSCn7OGlfzvF8NnkgqZlWY75GHmvwuwzOlHCVaJkkTv35Gk8pYpLbabnrcRCel5da0nDTdtSmrTd3ikeaSHI84LXhXZl%2FVx3XsMOnIBzQwigDz0rZA5OXxJsi2wMFTO2Z7Ag9qMjPs%2F%2FNICjPifBPlgS1sQL1JUg%3D%3D",
+      "report_url": "https://www.so.com/link?m=bE2l%2FpPp4SyXKVOeTcwE8EFoLTyFdP5t0DZCvgAn8y5bG2EczZ%2B4R%2FD2yIbr%2BZNrnPLzN%2FNYkemhRyrvsImrCLnmXgZxXAQ8KWpl7%2FNWMpxnPTqgu%2FSKbcV19XcbEnwiSkBKwdinmV7Y%2Bfx1fYE0SDgF%2BjXlChatXpkdQlS9%2FnLmc8oq%2FnQZpTTrrHn10TIUE7N2L46cboti%2Bt9vCyMWOvfVX5X%2BCXQDQtmrhkPOyw%2BhS%2Bsq6OPu3pl6nznA%2BYSkJibX7Ag%3D%3D",
       "official_url": null,
       "category": "competition",
       "category_label": "竞赛赛事",
@@ -988,5 +988,5 @@
       "audience": "general"
     }
   ],
-  "ended_count": 116
+  "ended_count": 117
 }

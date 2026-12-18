@@ -10,7 +10,7 @@
 - 大学生服务外包创新创业大赛--第十七届服创大赛A类赛题企业数据及资料（2026年4月8日更新）（时间待核实·70｜入口 https://aistudio.baidu.com/competition/detail/1125）
   报道 https://www.fwwb.org.cn/news/show/599
 - 国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧（时间待核实·61｜⚠入口待找）
-  报道 https://www.so.com/link?m=wWj%2FvzEC8InAQfGscFha%2FYNkKeNX%2FCn%2Fjf3FSJFt8BlhVsi0JtoXc%2FsiZZdW0LMN0%2F7PdVIGKrhsGhNnRa4j%2Be4sSXJ46Ttm98v0bSxKSCn7OGlfzvF8NnkgqZlWY75GHmvwuwzOlHCVaJkkTv35Gk8pYpLbabnrcRCel5da0nDTdtSmrTd3ikeaSHI84LXhXZl%2FVx3XsMOnIBzQwigDz0rZA5OXxJsi2wMFTO2Z7Ag9qMjPs%2F%2FNICjPifBPlgS1sQL1JUg%3D%3D
+  报道 https://www.so.com/link?m=bE2l%2FpPp4SyXKVOeTcwE8EFoLTyFdP5t0DZCvgAn8y5bG2EczZ%2B4R%2FD2yIbr%2BZNrnPLzN%2FNYkemhRyrvsImrCLnmXgZxXAQ8KWpl7%2FNWMpxnPTqgu%2FSKbcV19XcbEnwiSkBKwdinmV7Y%2Bfx1fYE0SDgF%2BjXlChatXpkdQlS9%2FnLmc8oq%2FnQZpTTrrHn10TIUE7N2L46cboti%2Bt9vCyMWOvfVX5X%2BCXQDQtmrhkPOyw%2BhS%2Bsq6OPu3pl6nznA%2BYSkJibX7Ag%3D%3D
 - 首届厦门气象景观摄影大赛优秀作品展播(第二期)（时间待核实·53｜⚠入口待找）
   报道 https://ai.so.com/search/so8b299cdb944ec4bb15ce19b3545d7fca?search=%E9%A6%96%E5%B1%8A%E5%8E%A6%E9%97%A8%E6%B0%94%E8%B1%A1%E6%99%AF%E8%A7%82%E6%91%84%E5%BD%B1%E5%A4%A7%E8%B5%9B%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%B1%95%E6%92%AD%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%89&src=so_result_natural_news&srcg=so_result_natural_news
 - 2026年黑龙江省气象行业服务职业技能竞赛（时间待核实·50｜⚠入口待找）
@@ -19,12 +19,12 @@
   报道 https://hyqx.gdou.edu.cn/info/1062/6667.htm
 
 ## 申报征集（18）
-- 🆕腾讯启动碳寻计划3.0：开放真实数据与场景，面向全球征集AI创新团队（报名中·59｜截止2027-05-31｜⚠入口待找）
-  报道 http://www.appbw.com/mobile/21-0-16669-1.html
 - 🆕第十四届全国气象科普优秀作品征集活动启动,气象科普IP形象同步升级（时间待核实·49｜⚠入口待找）
   报道 https://ai.so.com/search/so30a7a98e5929898a09e22f66c8a50c78?search=%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%85%A8%E5%9B%BD%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AE%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%BE%81%E9%9B%86%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E6%B0%94%E8%B1%A1%E7%A7%91%E6%99%AEIP%E5%BD%A2%E8%B1%A1%E5%90%8C%E6%AD%A5%E5%8D%87%E7%BA%A7&src=so_result_natural_news&srcg=so_result_natural_news
 - 🆕新疆气象学会、新疆气象标准化技术委员会关于征集团体标准制修订项目的通知（时间待核实·37｜⚠入口待找）
   报道 https://mp.weixin.qq.com/mp/wappoc_appmsgcaptcha?poc_token=HJxJDmujEelfhI4eIgTXQe0UoKJZ38IdXJF1DNXw&target_url=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzg4ODYxOTcwMw%3D%3D%26mid%3D2247648196%26idx%3D1%26sn%3D469bde4db10d6815471d5aadda365939%26chksm%3Dce6c0ac6d4107bcfa9f7dbd49ce54dcbe78719a42946edc664b7e35173466a1f0e388db99ca4%26scene%3D27
+- 腾讯启动碳寻计划3.0：开放真实数据与场景，面向全球征集AI创新团队（报名中·86｜截止2027-05-31｜⚠入口待找）
+  报道 https://www.jwview.com/jingwei/html/m/12-03/699441.shtml
 - 2026年科普进校园活动启动, 小小天气预报员 申报工作同步开展（时间待核实·81｜⚠入口待找）
   报道 https://ai.so.com/search/so32d71878ecf54a26aa62f5ebd1f1c34e?search=2026%E5%B9%B4%E7%A7%91%E6%99%AE%E8%BF%9B%E6%A0%A1%E5%9B%AD%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%8A%A8%EF%BC%8C%E2%80%9C%E5%B0%8F%E5%B0%8F%E5%A4%A9%E6%B0%94%E9%A2%84%E6%8A%A5%E5%91%98%E2%80%9D%E7%94%B3%E6%8A%A5%E5%B7%A5%E4%BD%9C%E5%90%8C%E6%AD%A5%E5%BC%80%E5%B1%95&src=so_result_natural_news&srcg=so_result_natural_news
 - 北京发布AI+气象 揭榜挂帅 专项榜单（时间待核实·81｜⚠入口待找）

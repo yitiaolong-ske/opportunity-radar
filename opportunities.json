@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T00:07:04.640162",
+  "generated": "2026-12-18T08:49:09.345994",
   "active": [
     {
       "event_key": "investment:气象大数据服务商心知天气",
@@ -252,23 +252,6 @@
       "score": 41.0,
       "deadline": null,
       "published_at": null,
-      "is_new": true,
-      "report_count": 1,
-      "audience": "business"
-    },
-    {
-      "event_key": "tender:云南省气象系统",
-      "title": "1.04亿元！云南省气象系统近期大批仪器采购意向|云南省_新浪财经_新浪网",
-      "report_url": "https://finance.sina.com.cn/wm/2026-03-18/doc-inhrkskt7547021.shtml",
-      "official_url": null,
-      "category": "tender",
-      "category_label": "招标采购",
-      "status": "tender_intent",
-      "status_label": "采购意向",
-      "platform": "web",
-      "score": 41.0,
-      "deadline": null,
-      "published_at": "2026-03-18",
       "is_new": true,
       "report_count": 1,
       "audience": "business"
@@ -667,7 +650,7 @@
     {
       "event_key": "competition:2026年宝山区中小学生气象科普创作比赛",
       "title": "国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧",
-      "report_url": "https://www.so.com/link?m=e7tWu6UMjd87C2XAoayF8yHM%2FXYgEfnULaYvyfFUtOlP2ARHle9luKe%2FC7J0UiiS876fc4ugiFzY63uysF1F8RWWOYbyx1cv0ORnUGwGPnHGALQY1mNS%2FW%2FP24DqnbokREEFVreTzAhbISquVG3HN0vfynzUEm6Io4IqnyKbN3StCtWEM3ru9ZUIoCqSjrAuNh11uW0TpbQZsdUyfyYfT5fMnH58MSwM%2F5%2BDXjESeKseAtbGhuZb5KgylGH0UzzegABSn5g%3D%3D",
+      "report_url": "https://www.so.com/link?m=wWj%2FvzEC8InAQfGscFha%2FYNkKeNX%2FCn%2Fjf3FSJFt8BlhVsi0JtoXc%2FsiZZdW0LMN0%2F7PdVIGKrhsGhNnRa4j%2Be4sSXJ46Ttm98v0bSxKSCn7OGlfzvF8NnkgqZlWY75GHmvwuwzOlHCVaJkkTv35Gk8pYpLbabnrcRCel5da0nDTdtSmrTd3ikeaSHI84LXhXZl%2FVx3XsMOnIBzQwigDz0rZA5OXxJsi2wMFTO2Z7Ag9qMjPs%2F%2FNICjPifBPlgS1sQL1JUg%3D%3D",
       "official_url": null,
       "category": "competition",
       "category_label": "竞赛赛事",
@@ -935,6 +918,23 @@
       "is_new": false,
       "report_count": 1,
       "audience": "research"
+    },
+    {
+      "event_key": "tender:云南省气象系统",
+      "title": "1.04亿元！云南省气象系统近期大批仪器采购意向|云南省_新浪财经_新浪网",
+      "report_url": "https://finance.sina.com.cn/wm/2026-03-18/doc-inhrkskt7547021.shtml",
+      "official_url": null,
+      "category": "tender",
+      "category_label": "招标采购",
+      "status": "tender_intent",
+      "status_label": "采购意向",
+      "platform": "web",
+      "score": 41.0,
+      "deadline": null,
+      "published_at": "2026-03-18",
+      "is_new": false,
+      "report_count": 1,
+      "audience": "business"
     },
     {
       "event_key": "grant:关于征集2027年度西安市气象科技领域研究课题建议的通知科研项目申报泛研网",

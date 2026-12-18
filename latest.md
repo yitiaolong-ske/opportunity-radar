@@ -1,4 +1,4 @@
-# 机会雷达（2026-12-17）
+# 机会雷达（2026-12-18）
 
 ## 竞赛赛事（8）
 - 🆕全国青年气象科技创新大赛- 中国气象学会（时间待核实·50｜入口 https://youth.cms1924.org/cn/reg/info/32444）
@@ -10,7 +10,7 @@
 - 大学生服务外包创新创业大赛--第十七届服创大赛A类赛题企业数据及资料（2026年4月8日更新）（时间待核实·70｜入口 https://aistudio.baidu.com/competition/detail/1125）
   报道 https://www.fwwb.org.cn/news/show/599
 - 国潮绘节气·气象护家园 ——2026年宝山区中小学生气象科普创作比赛来了,快来报名吧（时间待核实·61｜⚠入口待找）
-  报道 https://www.so.com/link?m=e7tWu6UMjd87C2XAoayF8yHM%2FXYgEfnULaYvyfFUtOlP2ARHle9luKe%2FC7J0UiiS876fc4ugiFzY63uysF1F8RWWOYbyx1cv0ORnUGwGPnHGALQY1mNS%2FW%2FP24DqnbokREEFVreTzAhbISquVG3HN0vfynzUEm6Io4IqnyKbN3StCtWEM3ru9ZUIoCqSjrAuNh11uW0TpbQZsdUyfyYfT5fMnH58MSwM%2F5%2BDXjESeKseAtbGhuZb5KgylGH0UzzegABSn5g%3D%3D
+  报道 https://www.so.com/link?m=wWj%2FvzEC8InAQfGscFha%2FYNkKeNX%2FCn%2Fjf3FSJFt8BlhVsi0JtoXc%2FsiZZdW0LMN0%2F7PdVIGKrhsGhNnRa4j%2Be4sSXJ46Ttm98v0bSxKSCn7OGlfzvF8NnkgqZlWY75GHmvwuwzOlHCVaJkkTv35Gk8pYpLbabnrcRCel5da0nDTdtSmrTd3ikeaSHI84LXhXZl%2FVx3XsMOnIBzQwigDz0rZA5OXxJsi2wMFTO2Z7Ag9qMjPs%2F%2FNICjPifBPlgS1sQL1JUg%3D%3D
 - 首届厦门气象景观摄影大赛优秀作品展播(第二期)（时间待核实·53｜⚠入口待找）
   报道 https://ai.so.com/search/so8b299cdb944ec4bb15ce19b3545d7fca?search=%E9%A6%96%E5%B1%8A%E5%8E%A6%E9%97%A8%E6%B0%94%E8%B1%A1%E6%99%AF%E8%A7%82%E6%91%84%E5%BD%B1%E5%A4%A7%E8%B5%9B%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81%E5%B1%95%E6%92%AD%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%89&src=so_result_natural_news&srcg=so_result_natural_news
 - 2026年黑龙江省气象行业服务职业技能竞赛（时间待核实·50｜⚠入口待找）
@@ -77,8 +77,6 @@
   报道 http://www.kaijiang.gov.cn/xxgk-show-88329.html
 - 🆕防爆气象仪采购必看：2026年2大主流品牌型号对比（招标中·41｜⚠入口待找）
   报道 https://www.thqxjc.com/jishu/1332.html
-- 🆕1.04亿元！云南省气象系统近期大批仪器采购意向|云南省_新浪财经_新浪网（采购意向·41｜⚠入口待找）
-  报道 https://finance.sina.com.cn/wm/2026-03-18/doc-inhrkskt7547021.shtml
 - 关于公布2025年合肥市新场景解决方案遴选认定结果的通知 - 斯百德项目申报（招标动态·80｜⚠入口待找）
   报道 https://www.ichuanghui.org/10002.html
 - 气象 能见度 仪器 招标 采购 - 商品批发价格 - 百度爱采购（招标中·78｜⚠入口待找）
@@ -103,6 +101,8 @@
   报道 http://www.ccgp.gov.cn/cggg/zygg/zbgg/202611/t20261123_27737905.htm
 - 北京市气象局(本级)2026年1至12月政府采购意向（采购意向·41｜⚠入口待找）
   报道 http://www.ccgp-beijing.gov.cn/yxgk/sjcgyx/2026/4/2050d7e8bccd45d1ba22ab2e6414bf2a.htm
+- 1.04亿元！云南省气象系统近期大批仪器采购意向|云南省_新浪财经_新浪网（采购意向·41｜⚠入口待找）
+  报道 https://finance.sina.com.cn/wm/2026-03-18/doc-inhrkskt7547021.shtml
 
 ## 投融资（9）
 - 🆕气象大数据服务商心知天气获A轮数千万人民币融资 | 界面新闻（融资情报·81｜⚠入口待找）
